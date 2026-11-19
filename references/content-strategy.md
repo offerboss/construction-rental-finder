@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-11-19 (Batch 9 + Resource Run 8 shipped; heroes deferred)
+Last updated: 2026-11-19 (Batch 9 + Resource Run 8 shipped; all 7 heroes added)
 
 ## Goal
 
@@ -19,7 +19,7 @@ city actually needs to know, instead of scaling thin template pages. Quality ove
 | 6 | Grapevine, Bedford, Cedar Hill, Burleson, Rockwall | Shipped 2026-10-29 with heroes |
 | 7 | Little Elm, Haltom City, Keller, The Colony, Coppell | Shipped `d6e78b5` with heroes |
 | 8 | Lancaster, Waxahachie, Duncanville, Hurst, Farmers Branch | Shipped 2026-11-12 with heroes |
-| 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19 (navy headers; heroes deferred) |
+| 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19; heroes added same day |
 
 ## Launch-city rebuilds (uniqueness rule, 2026-11-12)
 
@@ -52,8 +52,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/choosing-compaction-equipment` | Shipped `d6e78b5` (Resource Run 6) |
 | `/resources/wheel-loader-vs-skid-steer` | Shipped 2026-11-12 (Resource Run 7) with hero |
 | `/resources/choosing-concrete-equipment` | Shipped 2026-11-12 (Resource Run 7) with hero |
-| `/resources/how-to-choose-a-trencher` | Shipped 2026-11-19 (Resource Run 8; hero deferred) |
-| `/resources/what-size-telehandler-do-i-need` | Shipped 2026-11-19 (Resource Run 8; hero deferred) |
+| `/resources/how-to-choose-a-trencher` | Shipped 2026-11-19 (Resource Run 8; hero added 2026-11-19) |
+| `/resources/what-size-telehandler-do-i-need` | Shipped 2026-11-19 (Resource Run 8; hero added 2026-11-19) |
 
 How a guide works (no CMS):
 
@@ -194,7 +194,7 @@ template unchanged.
 
 ## Batch 9 notes — 2026-11-19
 
-- Heroes deferred: GenerateImage was not available to the unattended executor. Pages and guides ship with navy headers (Batch 4 precedent); prompts and alt text are ready for the next hero run (see hero-image-style.md).
+- Heroes: shipped with the pages as navy headers, then added the same day for all 5 cities and both guides (see hero-image-style.md).
 - Similarity gate run on the rendered box build against all 55 city pages: all five PASS (max cosine 0.381, Midlothian vs Lancaster). See published-pages.md.
 - Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
 - Next in line for Batch 10 (verify first): the next uncovered DFW places below Prosper 30,174 by 2020 Census.

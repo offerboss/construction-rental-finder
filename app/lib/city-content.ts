@@ -3119,6 +3119,10 @@ export const midlothian: CityEntry = {
     { question: "When can Midlothian thoroughfare lanes be closed?", answer: "Not on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m., except in emergencies. Closures follow the TMUTCD, need a lane closure exhibit and 24 hours' notice to police and fire, and all roads reopen by sunset." },
   ],
   nearbyCities: ["waxahachie", "cedar-hill", "mansfield", "grand-prairie", "cleburne", "dallas"],
+  heroImage: {
+    src: "/images/locations/midlothian-tx-construction-equipment-rental.webp",
+    alt: "Excavator and padfoot roller compacting clay fill in a utility trench on a new tract in Midlothian, Texas",
+  },
   guides: [trenchSafetyGuideLink, compactionGuideLink, sitePrepGuide],
 };
 
@@ -3186,6 +3190,10 @@ export const cleburne: CityEntry = {
     { question: "How long is a Cleburne ROW repair under warranty?", answer: "Two years. If backfill settles one-half inch or more within three feet during that period, the permittee must begin repairs within ten days of the City's notice." },
   ],
   nearbyCities: ["burleson", "mansfield", "midlothian", "fort-worth", "dallas"],
+  heroImage: {
+    src: "/images/locations/cleburne-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator digging a bore pit beside the curb of a tree-lined street in an older Cleburne, Texas neighborhood",
+  },
   guides: [utilityLocatesGuideLink, compactionGuideLink, trencherGuideLink],
 };
 
@@ -3253,6 +3261,10 @@ export const southlake: CityEntry = {
     { question: "How is a septic tank abandoned in Southlake?", answer: "After the house is connected to City sewer, a licensed pumper empties the tank, its top and bottom are broken, and it is collapsed and backfilled. The City then inspects the connection and the tank." },
   ],
   nearbyCities: ["grapevine", "keller", "flower-mound", "fort-worth", "dallas"],
+  heroImage: {
+    src: "/images/locations/southlake-tx-construction-equipment-rental.webp",
+    alt: "Walk-behind trencher in a fresh trench past orange tree-protection fencing on a wooded lot in Southlake, Texas",
+  },
   guides: [trencherGuideLink, utilityLocatesGuideLink, sitePrepGuide],
 };
 
@@ -3320,6 +3332,10 @@ export const weatherford: CityEntry = {
     { question: "How fast must a Weatherford street cut be covered?", answer: "In high traffic areas, within 24 hours, at least with asphalt. Temporary repairs are acceptable within 48 hours, and permanent repairs are due within 14 days." },
   ],
   nearbyCities: ["fort-worth", "dallas"],
+  heroImage: {
+    src: "/images/locations/weatherford-tx-construction-equipment-rental.webp",
+    alt: "Excavator digging an open-cut water line trench with a trench box near overhead lines in Weatherford, Texas",
+  },
   guides: [utilityLocatesGuideLink, trenchSafetyGuideLink, excavatorSizeGuide],
 };
 
@@ -3387,5 +3403,9 @@ export const prosper: CityEntry = {
     { question: "Can developer crews work Saturdays in Prosper?", answer: "Under the General Construction Notes, Saturday work from 8 a.m. to 5 p.m. is allowed with written notice to the construction inspector before noon the preceding Thursday. ROW permit work has no weekend hours." },
   ],
   nearbyCities: ["frisco", "mckinney", "little-elm", "dallas"],
+  heroImage: {
+    src: "/images/locations/prosper-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator on plywood potholing beside a tarped spoil pile in a new Prosper, Texas subdivision",
+  },
   guides: [utilityLocatesGuideLink, compactionGuideLink, trencherGuideLink],
 };

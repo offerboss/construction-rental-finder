@@ -514,7 +514,7 @@ Sources
 ## Batch 9 + Resource Run 8 (2026-11-19)
 
 Cities (next uncovered DFW below Farmers Branch 35,991 by 2020 Census via QuickFacts POP010220, fetched 2026-11-19): Midlothian 35,125; Cleburne 31,352; Southlake 31,265; Weatherford 30,854; Prosper 30,174. All five had readable official City/Town sources, so none was swapped.
-Sitemap target: 88 + 5 cities + 2 guides = 95. Heroes deferred (GenerateImage unavailable to the unattended executor); pages ship with navy headers. See hero-image-style.md.
+Sitemap target: 88 + 5 cities + 2 guides = 95. Heroes: all 7 shipped 2026-11-19 in a follow-up commit (Midlothian, Cleburne, Southlake, Weatherford, Prosper, how-to-choose-a-trencher, what-size-telehandler-do-i-need). See hero-image-style.md.
 
 Featured equipment: Midlothian excavator, compactor, wheel-loader, mini-excavator, concrete-equipment, skid-steer; Cleburne mini-excavator, compactor, trencher, excavator, concrete-equipment, skid-steer; Southlake mini-excavator, trencher, skid-steer, compactor, excavator, concrete-equipment; Weatherford excavator, mini-excavator, compactor, skid-steer, concrete-equipment, boom-lift; Prosper mini-excavator, compactor, skid-steer, excavator, concrete-equipment, wheel-loader.
 

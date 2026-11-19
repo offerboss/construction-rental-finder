@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-11-19 (standard unchanged; Batch 9 + Resource Run 8 heroes deferred)
+Last updated: 2026-11-19 (standard unchanged; Batch 9 + Resource Run 8 heroes shipped, all 7)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -137,6 +137,18 @@ Arizona and Colorado paths use `-az-` and `-co-` instead of the Texas `-tx-` pat
 
 A first Lancaster attempt was discarded (invented "DEAPSOOT" lettering on a smooth-drum roller). The shipped image has a padfoot drum and no lettering. Faint model stamps on the excavator house were clone-stamped from adjacent yellow paint before encoding. The Tempe telehandler door shows ordinary hardware (handles), not logos, at 1080×720.
 
-### Deferred (2026-11-19)
+### Batch 9 + Resource Run 8 (2026-11-19, unattended; supplied as final 1080x720 WebPs, checked by eye and zoomed for marks)
 
-Midlothian, Cleburne, Southlake, Weatherford, Prosper, how-to-choose-a-trencher, what-size-telehandler-do-i-need — pages live with navy headers. GenerateImage was not available to the unattended executor, so no heroes were generated or shipped. Target files when added: `public/images/locations/<slug>-tx-construction-equipment-rental.webp` and `public/images/resources/<slug>.webp` (1080x720, under 300 KB), wired through `heroImage`.
+| Slug | File | Size | Scene | Alt text |
+|---|---|---|---|---|
+| midlothian | public/images/locations/midlothian-tx-construction-equipment-rental.webp | 1080x720, 141 KB | Yellow excavator placing pale fill in a wide utility trench beside a padfoot roller on a large graded tract, white stockpiles and distant industrial stacks in haze, one small worker in hard hat and hi-vis | Excavator and padfoot roller compacting clay fill in a utility trench on a new tract in Midlothian, Texas |
+| cleburne | public/images/locations/cleburne-tx-construction-equipment-rental.webp | 1080x720, 176 KB | Mini excavator digging a bore pit in a parkway strip beside a street, cones and lighted barricades, older brick homes and mature trees, sidewalk open, no people | Mini excavator digging a bore pit beside the curb of a tree-lined street in an older Cleburne, Texas neighborhood |
+| southlake | public/images/locations/southlake-tx-construction-equipment-rental.webp | 1080x720, 232 KB | Walk-behind tracked trencher in a fresh trench running past orange tree-protection fencing at mature oaks toward a stone house on a large wooded lot, skid steer near the house, one small distant worker in hard hat and hi-vis | Walk-behind trencher in a fresh trench past orange tree-protection fencing on a wooded lot in Southlake, Texas |
+| weatherford | public/images/locations/weatherford-tx-construction-equipment-rental.webp | 1080x720, 150 KB | Excavator in an open-cut trench with a trench box and pipe, plate compactor, wooden poles with overhead lines, rolling grassy hills, no people | Excavator digging an open-cut water line trench with a trench box near overhead lines in Weatherford, Texas |
+| prosper | public/images/locations/prosper-tx-construction-equipment-rental.webp | 1080x720, 156 KB | Mini excavator on plywood sheets potholing in a new-subdivision lawn, tarped spoil pile, orange fence, staked young street tree, new two-story homes, no people | Mini excavator on plywood potholing beside a tarped spoil pile in a new Prosper, Texas subdivision |
+| how-to-choose-a-trencher | public/images/resources/how-to-choose-a-trencher.webp | 1080x720, 232 KB | Gray ride-on tracked trencher with chain boom in a fresh backyard trench beside a long spoil pile, mini excavator at a bore pit behind, one tiny worker in hi-vis in the background | Ride-on tracked trencher beside a fresh backyard trench and spoil pile, with a mini excavator at a bore pit behind |
+| what-size-telehandler-do-i-need | public/images/resources/what-size-telehandler-do-i-need.webp | 1080x720, 156 KB | Compact telehandler beside a larger telehandler with stabilizers down lifting a pallet of block to the upper floor of a wood-framed building, no people | Compact and high-reach telehandlers lifting materials at a framed building site |
+
+Inpainted before encoding (marks filled from adjacent paint): a small triangle logo badge and faint lettering on the high-reach telehandler's rear body panel; brand-style lettering on the Southlake skid steer's side panel plus a logo, lettering and a blue label on the walk-behind trencher's engine shroud; a lettering patch on the trencher guide's mini excavator boom.
+
+The first Southlake and trencher guide images (prominent operators in caps, no hard hats) failed the People rule and were replaced with regenerated images before shipping.

@@ -2167,6 +2167,10 @@ export const trencherGuide: Guide = {
     "A trencher cuts a long, narrow trench in one pass with a digging chain on a boom. It is the fast way to run irrigation, conduit, drain lines and small service lines, and the wrong tool for short, deep or wide holes.",
     "This guide compares walk-behind and ride-on trenchers using published manufacturer figures, shows when a mini excavator is the better rental, and covers the locate, trench safety and city rules that apply before the chain touches the ground. It does not publish prices.",
   ],
+  heroImage: {
+    src: "/images/resources/how-to-choose-a-trencher.webp",
+    alt: "Ride-on tracked trencher beside a fresh backyard trench and spoil pile, with a mini excavator at a bore pit behind",
+  },
   datePublished: "2026-11-19",
   dateModified: "2026-11-19",
   keyTakeaways: [
@@ -2335,6 +2339,10 @@ export const telehandlerSizeGuide: Guide = {
     "Telehandlers are marketed by two headline numbers, maximum capacity and maximum lift height, but neither tells you what the machine can place where you need it. Capacity falls as the boom rises and extends, and the bigger machines that solve that problem are heavier and longer and need more room to set up.",
     "This guide uses four Genie spec sheets to show common size classes, how to read capacity at height and reach, and the site and OSHA questions that change the choice. It does not publish prices.",
   ],
+  heroImage: {
+    src: "/images/resources/what-size-telehandler-do-i-need.webp",
+    alt: "Compact and high-reach telehandlers lifting materials at a framed building site",
+  },
   datePublished: "2026-11-19",
   dateModified: "2026-11-19",
   keyTakeaways: [
