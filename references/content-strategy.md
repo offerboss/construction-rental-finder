@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-11-13 (Mesa, Tempe, Fort Collins heroes added; Lancaster hero regenerated)
+Last updated: 2026-11-19 (Batch 9 + Resource Run 8 shipped; heroes deferred)
 
 ## Goal
 
@@ -19,6 +19,7 @@ city actually needs to know, instead of scaling thin template pages. Quality ove
 | 6 | Grapevine, Bedford, Cedar Hill, Burleson, Rockwall | Shipped 2026-10-29 with heroes |
 | 7 | Little Elm, Haltom City, Keller, The Colony, Coppell | Shipped `d6e78b5` with heroes |
 | 8 | Lancaster, Waxahachie, Duncanville, Hurst, Farmers Branch | Shipped 2026-11-12 with heroes |
+| 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19 (navy headers; heroes deferred) |
 
 ## Launch-city rebuilds (uniqueness rule, 2026-11-12)
 
@@ -51,6 +52,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/choosing-compaction-equipment` | Shipped `d6e78b5` (Resource Run 6) |
 | `/resources/wheel-loader-vs-skid-steer` | Shipped 2026-11-12 (Resource Run 7) with hero |
 | `/resources/choosing-concrete-equipment` | Shipped 2026-11-12 (Resource Run 7) with hero |
+| `/resources/how-to-choose-a-trencher` | Shipped 2026-11-19 (Resource Run 8; hero deferred) |
+| `/resources/what-size-telehandler-do-i-need` | Shipped 2026-11-19 (Resource Run 8; hero deferred) |
 
 How a guide works (no CMS):
 
@@ -116,6 +119,13 @@ template unchanged.
   - Hurst: built-out Mid-Cities; ROW permits for ground and aerial work (ROWay), construction permit covers private land disturbance, bonds for street/curb cuts, permit-number locates, floodplain permit includes equipment storage.
   - Farmers Branch: ROW 7–4 M–F, lanes 9–3:30, 3-business-day City locates, steerable bores, 95/90% backfill, street-cut restoration (3,600 psi in 72 h, plated), Ord. 3839 construction hours near homes.
 - Resource Run 7: wheel-loader-vs-skid-steer (Deere 318 P/334 P/244 P/344 P/644 P pages; OSHA 1926.602(a); TxDMV); choosing-concrete-equipment (Multiquip MC94P, Whiteman J36B65, Husqvarna K 770; OSHA 1926.701/.702 and 1926.1153 Table 1). Concrete equipment had no guide before this run; wheel loaders had one.
+- Batch 9 (2026-11-19; next uncovered DFW cities below Farmers Branch 35,991 by 2020 Census: Midlothian 35,125, Cleburne 31,352, Southlake 31,265, Weatherford 30,854, Prosper 30,174; no swaps):
+  - Midlothian: Eagle Ford clay standards (Ord. 2010-28: geotech report, heave limits, 8-in lifts, trench backfill testing), Escarpment Zone no-build rules (Ord. 2004-66), ROW Ord. 2019-02 hours (7 a.m. to 30 min before sundown, rush-hour limits, no work within 50 ft of City lines after hours, backfill before sunset).
+  - Cleburne: Johnson County seat; ROW permits, concrete streets/driveways bored not cut, 60-month no-cut rule on new asphalt, school-route sidewalks, 2-year maintenance; public infrastructure hours 7–7 weekdays, 8–6 Saturday.
+  - Southlake: tree protection before grading (Earth Disturbance + Tree Protection permits), septic-to-sewer conversions, City review of Texas811 tickets in ROW/easements, 7 a.m.–9 p.m. Mon–Sat, TxDOT roads (FM 1709, FM 1938, SH 114).
+  - Weatherford: Grading or Site Development Permit for any surface disturbance, detention first, no directional boring along 12-in+ mains, 24-hour cover on high-traffic streets, 42-in water cover, City-owned electric utility.
+  - Prosper: Town not on 811 (Town locate request with ROW number), contractor registration + ROW permit, precon rules (plywood under minis/bore rigs, tarps, 3 p.m. dig stop, no weekends, no missiles, 36-in bores), developer hours under the General Construction Notes.
+- Resource Run 8: how-to-choose-a-trencher (Toro TRX-16; Ditch Witch CX series and RT45 literature; OSHA 1926.651/.652; Texas811) — trenchers were the only equipment category without a dedicated guide; what-size-telehandler-do-i-need (Genie GTH-5519/636/844/1056 spec sheets; OSHA 1926.1400 scope; 1926.602(c)/(d); HS 752) — sizing guide parallel to what-size-excavator; telehandler-vs-forklift stays the comparison/load-chart/training guide and is linked, not repeated.
 
 - Batch 3 (chosen by 2020 Census size among uncovered DFW cities; Denton skipped because its site couldn't be verified):
   - Garland: a largely built-out first-ring suburb converting older industrial buildings and repositioning aging retail; forklifts, scissor lifts, compact equipment.
@@ -181,3 +191,10 @@ template unchanged.
 
 - Heroes shipped with the pages (GenerateImage, 1080x720 WebP, see hero-image-style.md).
 - Provider data (`provider-data.generated.ts`) was not regenerated; new pages get the DFW Metro regional fallback via `cityPageRegions`. Re-run `node scripts/import-providers.mjs` only when Adam updates the directory.
+
+## Batch 9 notes — 2026-11-19
+
+- Heroes deferred: GenerateImage was not available to the unattended executor. Pages and guides ship with navy headers (Batch 4 precedent); prompts and alt text are ready for the next hero run (see hero-image-style.md).
+- Similarity gate run on the rendered box build against all 55 city pages: all five PASS (max cosine 0.381, Midlothian vs Lancaster). See published-pages.md.
+- Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
+- Next in line for Batch 10 (verify first): the next uncovered DFW places below Prosper 30,174 by 2020 Census.

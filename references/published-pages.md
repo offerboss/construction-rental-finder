@@ -1,6 +1,6 @@
 # CRF Published Pages
 
-Last updated: 2026-11-12
+Last updated: 2026-11-19
 
 ## Batch Log
 
@@ -510,3 +510,49 @@ Sources
 
 ### Site-prep guide (2026-11-13)
 - John Deere 644 P row updated to deere.ca (39,537–40,135 lb; 4.00–4.25 cu yd); width and hinge pin height no longer listed on Deere's page, shown as "Not listed". Bucket comparison sentence and FAQ updated. dateModified 2026-11-13.
+
+## Batch 9 + Resource Run 8 (2026-11-19)
+
+Cities (next uncovered DFW below Farmers Branch 35,991 by 2020 Census via QuickFacts POP010220, fetched 2026-11-19): Midlothian 35,125; Cleburne 31,352; Southlake 31,265; Weatherford 30,854; Prosper 30,174. All five had readable official City/Town sources, so none was swapped.
+Sitemap target: 88 + 5 cities + 2 guides = 95. Heroes deferred (GenerateImage unavailable to the unattended executor); pages ship with navy headers. See hero-image-style.md.
+
+Featured equipment: Midlothian excavator, compactor, wheel-loader, mini-excavator, concrete-equipment, skid-steer; Cleburne mini-excavator, compactor, trencher, excavator, concrete-equipment, skid-steer; Southlake mini-excavator, trencher, skid-steer, compactor, excavator, concrete-equipment; Weatherford excavator, mini-excavator, compactor, skid-steer, concrete-equipment, boom-lift; Prosper mini-excavator, compactor, skid-steer, excavator, concrete-equipment, wheel-loader.
+
+City guides: Midlothian (trench safety, compaction, site prep); Cleburne (utility locates, compaction, trencher); Southlake (trencher, utility locates, site prep); Weatherford (utility locates, trench safety, excavator size); Prosper (utility locates, compaction, trencher).
+
+Nearby (reciprocal): Midlothian ↔ Waxahachie, Cedar Hill, Mansfield, Grand Prairie, Cleburne, Dallas; Cleburne ↔ Burleson, Mansfield, Midlothian, Fort Worth, Dallas; Southlake ↔ Grapevine, Keller, Flower Mound, Fort Worth, Dallas; Weatherford ↔ Fort Worth, Dallas (no covered city closer); Prosper ↔ Frisco, McKinney, Little Elm, Dallas.
+
+Guide links: How to choose a trencher — equipment cards trencher (first guide dedicated to it), mini-excavator, compactor, skid-steer (reciprocal blocks); inline Weatherford, Cleburne, Prosper, Midlothian, Southlake; utility locates, trench safety, skid/mini, excavator size, compaction guides; linked from Cleburne, Southlake and Prosper city pages. What size telehandler — equipment cards telehandler, forklift, boom-lift; inline Weatherford, Euless, Southlake, Cleburne; telehandler vs forklift, boom lift, rental checklist guides. No city in this batch features telehandlers, so no city page links it yet.
+
+### Sources (fetched 2026-11-19)
+- Census QuickFacts for all five; Handbook of Texas entries for Midlothian, Cleburne, Weatherford, Prosper.
+- Midlothian (scanned PDFs OCR'd): Engineering Ordinances page (/224); ROW Construction Ordinance 2019-02 (DocumentCenter 402: sec. 3.13.022 hours, 50-ft City-line rule, 3.13.048 lane closures, 3.13.055–.058 backfill/warranty/open trench/restoration); Eagle Ford Group Special Design and Construction Standards, Ord. 2010-28 (DocumentCenter 1089); Escarpment Development Regulations, Ord. 2004-66 (DID 374); City history page (/210); Public Works page (Texas 811 two days ahead).
+- Cleburne (cleburne.net 403 to curl; read via WebFetch): Construction Phase page (/1263); Right-of-Way and Easements page (/1212); Code ch. 157 secs. 157.08 and 157.10 (American Legal).
+- Southlake: ROW & Easement Inspections page (/4035); ROW Permit for Franchise Utilities form REV 12/2022 (DocumentCenter 38380); Commercial Construction Guidelines Feb. 2026 (DocumentCenter 45717); Septic to Sewer pages (/188, /704, /706, /707).
+- Weatherford: ROW ordinance, Code Title IX ch. 14 (Ord. 759-2016-05 as amended by 857-2017-41, council packet copy on weatherford.granicus.com); Engineering Design and Construction Manual (Jan. 14, 2020; DocumentCenter 17159); Drive Approach Permits (/114); Electric Utilities (/241); Utility Emergencies (/2941).
+- Prosper: Right-of-Way page (/560); ROW Pre-Construction Policy (DocumentCenter 2442); General Construction Notes rev. June 2020 (DocumentCenter 892).
+- Shared: Texas811; Utilities Code ch. 251; OSHA trenching; TCEQ TXR150000; HS ch. 752.
+- Resource Run 8: Toro TRX-16 (model 22972) page; Ditch Witch 2026 CX Series literature (C16X, C24X, C30X); Ditch Witch RT45 literature (2022); Genie GTH-5519, GTH-636, GTH-844, GTH-1056 spec sheets (current, 2026); eCFR 29 CFR 1926.1400 (scope, (a) and (c)(8)); existing OSHA 1926.651/.652/.602(c)/(d), TxDMV, USDA Houston Black, NWS DFW, HS 752, 14 CFR 77.9 sources.
+
+### Source conflicts and omissions (Batch 9 / Resource Run 8)
+- Midlothian Eagle Ford standards sec. 8(d) cites "95 percent of Standard Proctor, ASTM D 1557" (D 1557 is the Modified Proctor test). That compaction figure is omitted; the page uses only the D 698 ranges stated elsewhere in the same ordinance.
+- Cleburne weekend notice: the Construction Phase page asks for written notice 72 hours ahead (by noon Wednesday); Code sec. 157.08(N) says 48 hours for weekend ROW work. Notice periods omitted; page says written advance notice is required. The Construction Phase page still says to call "211 (Dig-Tess)"; the page cites Texas811 instead.
+- Southlake ROW permit review: the Inspections page says up to 10 business days, the franchise permit form says 5 working days. Review time omitted.
+- Weatherford Saturday work: ROW ordinance sec. 2.16 says request at least 24 hours ahead; another provision says approval by 9 a.m. the Thursday before. Timing omitted; page says Saturday needs the Director's advance approval.
+- Prosper lime stabilization: precon policy says 1 ft beyond back of curb, General Construction Notes say 2 ft. Width omitted; only the 1-ft no-dig rule is stated. The precon alley bore depth is garbled in one place ("2 \"") and 24 in in another; alley depth omitted, street/fire-lane 36 in stated.
+- Ditch Witch C30X operating weight is printed with inconsistent units in the CX literature; omitted. The RT45 literature gives two engine ratings; horsepower omitted.
+- Fees omitted under the no-prices rule: Southlake septic-to-sewer fees and contractor registration, Weatherford drive approach fees, Midlothian Saturday inspection fee, Cleburne hydrant meter deposit.
+- Employee counts on the Midlothian history page omitted.
+
+### Similarity gate (rendered box build, all 55 city pages; TF-IDF 1–2 gram cosine, 5-gram Jaccard, % of the page's 5-grams found on any other city page, after city/state normalization; `/workspace/crf1119/gate/gate.py` using `02_analyze.py` extraction; `03_guardrail.py` vs the 2026-11-12 audit corpus agrees within 0.006)
+| Page | Highest cosine | Closest page | Jaccard5 | Repeated copy | Main sections responsible | Result |
+|---|---|---|---|---|---|---|
+| Midlothian | 0.381 | Lancaster | 0.038 | 10.4% | Before You Rent (12.6%: section chrome, source labels, ROW phrasing) | PASS |
+| Cleburne | 0.338 | Lancaster | 0.026 | 13.0% | Before You Rent (16.4%: chrome, source labels, shared hour figures) | PASS |
+| Southlake | 0.359 | Hurst | 0.033 | 10.6% | Before You Rent (11.3%), FAQ (12.9%) | PASS |
+| Weatherford | 0.355 | Lancaster | 0.027 | 12.7% | Before You Rent (13.2%), FAQ (20.5%: repeats of the page's own rules in Q&A form plus shared question stems) | PASS |
+| Prosper | 0.353 | Frisco | 0.021 | 9.0% | Before You Rent (9.8%), Equipment cards (13.1%) | PASS |
+Repeated copy is the shared section chrome ("Local rules and conditions worth checking…", source labels, card headers) and common factual phrases (Texas811 notice, 7 a.m.–7 p.m. hours). No generic section was added to any page.
+
+### Word counts (rendered <main>, box build)
+Midlothian 1,676; Cleburne 1,470; Southlake 1,417; Weatherford 1,518; Prosper 1,452. How to choose a trencher 2,302; what size telehandler 1,859. Not padded.

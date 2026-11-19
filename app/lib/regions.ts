@@ -115,6 +115,11 @@ export const cityPageRegions: Record<string, RegionSlug> = {
   "texas/duncanville": "dfw-metro",
   "texas/hurst": "dfw-metro",
   "texas/farmers-branch": "dfw-metro",
+  "texas/midlothian": "dfw-metro",
+  "texas/cleburne": "dfw-metro",
+  "texas/southlake": "dfw-metro",
+  "texas/weatherford": "dfw-metro",
+  "texas/prosper": "dfw-metro",
 };
 
 export function getRegion(slug: string) {

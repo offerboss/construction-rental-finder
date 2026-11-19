@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-11-13 (standard unchanged; Mesa, Tempe, Fort Collins heroes added; Lancaster hero regenerated)
+Last updated: 2026-11-19 (standard unchanged; Batch 9 + Resource Run 8 heroes deferred)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -136,3 +136,7 @@ Arizona and Colorado paths use `-az-` and `-co-` instead of the Texas `-tx-` pat
 | lancaster (regen) | public/images/locations/lancaster-tx-construction-equipment-rental.webp | 1080x720, 205 KB | Same scene as the 2026-11-12 hero (excavator placing clay fill, padfoot roller, silt fence, tree-lined creek, cones) regenerated so the counterweight is clean unmarked paint; no people | Excavator placing clay fill beside a padfoot roller on a graded tract near a tree-lined creek in Lancaster, Texas |
 
 A first Lancaster attempt was discarded (invented "DEAPSOOT" lettering on a smooth-drum roller). The shipped image has a padfoot drum and no lettering. Faint model stamps on the excavator house were clone-stamped from adjacent yellow paint before encoding. The Tempe telehandler door shows ordinary hardware (handles), not logos, at 1080×720.
+
+### Deferred (2026-11-19)
+
+Midlothian, Cleburne, Southlake, Weatherford, Prosper, how-to-choose-a-trencher, what-size-telehandler-do-i-need — pages live with navy headers. GenerateImage was not available to the unattended executor, so no heroes were generated or shipped. Target files when added: `public/images/locations/<slug>-tx-construction-equipment-rental.webp` and `public/images/resources/<slug>.webp` (1080x720, under 300 KB), wired through `heroImage`.

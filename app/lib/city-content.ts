@@ -192,6 +192,33 @@ export const sources = {
   fortCollinsEngPermits: { label: "City of Fort Collins: Engineering Permits", url: "https://www.fortcollins.gov/Business/Permits-and-Licensing/Other-Licenses-and-Permits/Engineering-Permits" },
   fortCollinsCodeCompliance: { label: "City of Fort Collins: Code Compliance (construction noise, dust, required recycling, idling)", url: "https://www.fortcollins.gov/Services/Housing/In-Your-Neighborhood/Code-Compliance" },
   colorado811Excavators: { label: "Colorado 811: Professional Excavators", url: "https://www.colorado811.org/professional-excavators" },
+  tshaMidlothian: { label: "Handbook of Texas: Midlothian, TX", url: "https://www.tshaonline.org/handbook/entries/midlothian-tx" },
+  midlothianHistory: { label: "City of Midlothian: After World War II (Austin Escarpment and cement plants)", url: "https://midlothian.tx.us/210/After-World-War-II" },
+  midlothianEngOrdinances: { label: "City of Midlothian: Engineering Ordinances", url: "https://midlothian.tx.us/224/Engineering-Ordinances" },
+  midlothianRow: { label: "City of Midlothian Right-of-Way Construction Ordinance No. 2019-02 (PDF)", url: "https://midlothian.tx.us/DocumentCenter/View/402/Right-of-Way-Construction-Ordinance" },
+  midlothianEagleFord: { label: "City of Midlothian Ordinance No. 2010-28, Special Design and Construction Standards for the Eagle Ford Group (PDF)", url: "https://midlothian.tx.us/DocumentCenter/View/1089" },
+  midlothianEscarpment: { label: "City of Midlothian Escarpment Development Regulations, Ordinance No. 2004-66 (PDF)", url: "https://midlothian.tx.us/DocumentView.asp?DID=374" },
+  midlothianPublicWorks: { label: "City of Midlothian: Public Works (utility line location)", url: "https://midlothian.tx.us/19/Public-Works" },
+  tshaCleburne: { label: "Handbook of Texas: Cleburne, TX", url: "https://www.tshaonline.org/handbook/entries/cleburne-tx" },
+  cleburneConstruction: { label: "City of Cleburne Public Works: Construction Phase (working hours, contractor responsibilities)", url: "https://www.cleburne.net/1263/Construction-Phase" },
+  cleburneRow: { label: "City of Cleburne: Right-of-Way (ROW) and Easements", url: "https://www.cleburne.net/1212/Right-of-Way-ROW-and-Easements" },
+  cleburneRowCode: { label: "City of Cleburne Code ch. 157, Management of the Right-of-Way (secs. 157.08 and 157.10)", url: "https://codelibrary.amlegal.com/codes/cleburne/latest/cleburne_tx/0-0-0-14188" },
+  southlakeRowInspections: { label: "City of Southlake: Right of Way and Easement Inspections", url: "https://www.cityofsouthlake.com/4035/Right-of-Way-and-Easement-Inspections" },
+  southlakeRowPermit: { label: "City of Southlake Right of Way Permit for Franchise Utilities (rev. 12/2022, PDF)", url: "https://www.cityofsouthlake.com/DocumentCenter/View/38380/Right-of-Way-Permit-Form-Revision_201905231525411533" },
+  southlakeCommercialGuidelines: { label: "City of Southlake Commercial Construction Guidelines (Feb. 2026, PDF)", url: "https://www.cityofsouthlake.com/DocumentCenter/View/45717/Commercial-Construction-Guidelines" },
+  southlakeSepticToSewer: { label: "City of Southlake: Moving from Septic to Sewer", url: "https://www.cityofsouthlake.com/188/How-Do-I-Move-from-Septic-to-Sewer" },
+  southlakeSepticAbandon: { label: "City of Southlake: Step 3, Abandoning Your Existing Septic System", url: "https://www.cityofsouthlake.com/706/Step-3" },
+  tshaWeatherford: { label: "Handbook of Texas: Weatherford, TX", url: "https://www.tshaonline.org/handbook/entries/weatherford-tx" },
+  weatherfordRow: { label: "City of Weatherford Code Title IX, ch. 14, public rights-of-way (Ord. 759-2016-05 as amended by 857-2017-41, PDF)", url: "https://weatherford.granicus.com/MetaViewer.php?clip_id=1720&meta_id=93193&view_id=6" },
+  weatherfordEdcm: { label: "City of Weatherford Engineering Design and Construction Manual (Jan. 2020, PDF)", url: "https://weatherfordtx.gov/DocumentCenter/View/17159/Engineering-Design-and-Construction-Manual-Final" },
+  weatherfordDriveApproach: { label: "City of Weatherford: Drive Approach Permits", url: "https://weatherfordtx.gov/114/Drive-Approach-Permits" },
+  weatherfordElectric: { label: "City of Weatherford: Weatherford Electric", url: "https://www.weatherfordtx.gov/241/Electric-Utilities" },
+  weatherfordUtilityEmergencies: { label: "City of Weatherford: Utility Emergencies (electric and gas providers)", url: "https://weatherfordtx.gov/2941/Utility-Emergencies" },
+  prosperRow: { label: "Town of Prosper: Right-of-Way", url: "https://www.prospertx.gov/560/Right-of-Way" },
+  prosperRowPrecon: { label: "Town of Prosper ROW Pre-Construction Policy and permit conditions (PDF)", url: "https://www.prospertx.gov/DocumentCenter/View/2442/ROW-PRECON-HANDOUT" },
+  prosperGeneralNotes: { label: "Town of Prosper General Construction Notes, rev. June 2020 (PDF)", url: "https://www.prospertx.gov/DocumentCenter/View/892/General-Construction-Notes--Updated-July-2020-PDF" },
+  censusProsper: { label: "U.S. Census Bureau QuickFacts: Prosper town, Texas", url: "https://www.census.gov/quickfacts/fact/table/prospertowntexas/POP010220" },
+  tshaProsper: { label: "Handbook of Texas: Prosper, TX", url: "https://www.tshaonline.org/handbook/entries/prosper-tx" },
 } satisfies Record<string, SourceLink>;
 
 // Guide links render only once the guide is published in resources.ts.
@@ -527,7 +554,7 @@ export const frisco: CityEntry = {
     { question: "When can I close a lane in Frisco to deliver equipment?", answer: "Frisco's engineering general notes limit road closures to 9 a.m. to 3:30 p.m. on weekdays unless the City approves otherwise, with requests made through the Traffic Division at least 48 hours ahead. Lane closures in the right-of-way also need 24 hours' notice to police and fire." },
     { question: "Does my Frisco grading project need a stormwater permit?", answer: "If the project disturbs one acre or more, or is part of a larger plan of development that will, and its stormwater reaches surface waters, it falls under TCEQ's construction general permit, which requires a stormwater pollution prevention plan before construction. Frisco also requires erosion controls to be in place before any construction begins." },
   ],
-  nearbyCities: ["plano", "mckinney", "allen", "lewisville", "denton", "little-elm", "the-colony", "dallas"],
+  nearbyCities: ["plano", "mckinney", "allen", "lewisville", "denton", "little-elm", "the-colony", "prosper", "dallas"],
   heroImage: {
     src: "/images/locations/frisco-tx-construction-equipment-rental.webp",
     alt: "Excavator loading a dump truck beside a roller and wheel loader on a large graded development site in Frisco, Texas",
@@ -599,7 +626,7 @@ export const mckinney: CityEntry = {
     { question: "Can I pour concrete at night in McKinney?", answer: "Standard construction hours start at 6 a.m. on weekdays. The City considers overnight pours case by case, and a noise exception can be requested when the pour area is at least 500 feet from residential property. Confirm before you schedule a truck and a finishing crew." },
     { question: "Does the City mark its own lines when I call 811 in McKinney?", answer: "Yes. McKinney participates in the One Call system and marks City water, wastewater, drainage and traffic or fiber lines through Texas 811 requests. The City's right-of-way manual notes that the customer's section of a service line typically runs from the water meter or sewer cleanout to the building." },
   ],
-  nearbyCities: ["plano", "frisco", "allen", "dallas"],
+  nearbyCities: ["plano", "frisco", "allen", "prosper", "dallas"],
   heroImage: {
     src: "/images/locations/mckinney-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching beside concrete forms and a skid steer next to historic brick buildings in McKinney, Texas",
@@ -743,7 +770,7 @@ export const grandPrairie: CityEntry = {
     { question: "What equipment does a new warehouse build in Grand Prairie use?", answer: "Site work usually starts with excavators, wheel loaders and rollers for the pad and utilities. As the building goes up, telehandlers and boom lifts take over for walls and roofing, and forklifts handle racking and materials once the slab is in. Share the building height, yard surface and schedule with the provider." },
     { question: "Do I need FAA notice to use a boom lift or crane near the Grand Prairie airport?", answer: "It depends on height and distance. Because the municipal airport's runway is longer than 3,200 feet, FAA notice is required for anything that would exceed a 100:1 surface extending 20,000 feet from the runway, or that is more than 200 feet tall, and temporary cranes count. If you need to file, do it at least 45 days before work starts." },
   ],
-  nearbyCities: ["arlington", "irving", "mansfield", "desoto", "cedar-hill", "duncanville", "dallas"],
+  nearbyCities: ["arlington", "irving", "mansfield", "desoto", "cedar-hill", "duncanville", "midlothian", "dallas"],
   heroImage: {
     src: "/images/locations/grand-prairie-tx-construction-equipment-rental.webp",
     alt: "Telescopic boom lift and telehandler at a new tilt-wall concrete warehouse on a dirt pad in Grand Prairie, Texas",
@@ -1243,7 +1270,7 @@ export const flowerMound: CityEntry = {
     { question: "What equipment suits a Lakeside Business District build?", answer: "Plan excavators and rollers for the pad, then telehandlers, boom lifts and forklifts as the building and warehouse areas come online. Confirm gate width, slab capacity and delivery routes on landscaped campuses." },
     { question: "Can I start early to beat the summer heat in Flower Mound?", answer: "Weekday work may start at 7 a.m., which is the Town's limit. Earlier starts are not allowed under the published construction hours, even in summer heat." },
   ],
-  nearbyCities: ["lewisville", "carrollton", "denton", "grapevine", "keller", "coppell", "dallas"],
+  nearbyCities: ["lewisville", "carrollton", "denton", "grapevine", "keller", "coppell", "southlake", "dallas"],
   heroImage: {
     src: "/images/locations/flower-mound-tx-construction-equipment-rental.webp",
     alt: "Telehandler lifting lumber at a wood-frame house with tree-protection fencing around oaks in Flower Mound, Texas",
@@ -1314,7 +1341,7 @@ export const mansfield: CityEntry = {
     { question: "What equipment suits a new Mansfield subdivision?", answer: "Early phases usually need excavators, wheel loaders or skid steers, trenchers and rollers. Telehandlers and boom lifts arrive when framing and exterior finishes start. Share pad size, soil report and schedule with the provider." },
     { question: "Where is industrial construction concentrated in Mansfield?", answer: "The 2012 Land Use Plan places most industrial land south of downtown along S. Main Street and notes remaining industrial acreage whose readiness depends on water and sewer infrastructure. Confirm current zoning and utilities with the City before planning heavy equipment." },
   ],
-  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "dallas", "fort-worth"],
+  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "midlothian", "cleburne", "dallas", "fort-worth"],
   heroImage: {
     src: "/images/locations/mansfield-tx-construction-equipment-rental.webp",
     alt: "Motor grader and smooth-drum roller working a large graded clay site with two workers in hi-vis in Mansfield, Texas",
@@ -1742,7 +1769,7 @@ export const grapevine: CityEntry = {
     { question: "Do I need to pothole City lines in Grapevine?", answer: "Yes. City water, wastewater, drainage and telecom lines in the project area are potholed at 100-foot intervals and at every crossing, and each service or lateral is uncovered where it crosses. The contractor provides the potholing equipment." },
     { question: "Is Saturday work allowed in Grapevine?", answer: "For right-of-way work, only with 48 hours' notice to the Chief Construction Inspector. The public-improvement overtime policy allows 7 a.m. to 7 p.m. Monday through Saturday, and there is no Sunday work." },
   ],
-  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "dallas"],
+  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "southlake", "dallas"],
   heroImage: {
     src: "/images/locations/grapevine-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching along a curb beside a plate compactor and cones on a tree-lined street in Grapevine, Texas",
@@ -1884,7 +1911,7 @@ export const cedarHill: CityEntry = {
     { question: "What has to happen at the end of each day on a Cedar Hill ROW job?", answer: "Sweep the street, keep cleanup close behind the excavation crew, and put a temporary security fence around every open excavation with the contractor's contact information posted." },
     { question: "Why does terrain matter for equipment in Cedar Hill?", answer: "The City sits at the northern edge of the Balcones Escarpment, with limestone bluffs and the highest elevation in Dallas County. Slopes and rock can call for tracked loaders and excavators sized for harder digging." },
   ],
-  nearbyCities: ["desoto", "grand-prairie", "mansfield", "lancaster", "duncanville", "waxahachie", "dallas"],
+  nearbyCities: ["desoto", "grand-prairie", "mansfield", "lancaster", "duncanville", "waxahachie", "midlothian", "dallas"],
   heroImage: {
     src: "/images/locations/cedar-hill-tx-construction-equipment-rental.webp",
     alt: "Excavator cutting limestone and clay on a hillside lot beside a compact track loader in wooded hills in Cedar Hill, Texas",
@@ -1960,7 +1987,7 @@ export const burleson: CityEntry = {
     { question: "What forms come before grading in Burleson?", answer: "Development Engineering lists an Early Grading Notification, a Floodplain Development Permit where it applies, a letter of permission for grading or concentrating flow onto neighboring property, and SWPPP checklists for large and small sites." },
     { question: "What equipment fits a new Burleson subdivision?", answer: "Excavators, trenchers, rollers and wheel loaders for grading and utilities, then telehandlers and skid steers as houses go up. Share phase size, soil report and access with the provider." },
   ],
-  nearbyCities: ["fort-worth", "mansfield", "dallas"],
+  nearbyCities: ["mansfield", "cleburne", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/burleson-tx-construction-equipment-rental.webp",
     alt: "Excavator setting sewer pipe in a trench box beside a smooth-drum roller on a new subdivision street in Burleson, Texas",
@@ -2102,7 +2129,7 @@ export const littleElm: CityEntry = {
     { question: "When does Little Elm require a sealed drainage plan?", answer: "When land disturbance or platting is 1.0 acre or more, or when a smaller disturbance is part of a common plan of 1.0 acre or more. Plans must be sealed by a Texas licensed professional engineer." },
     { question: "What equipment fits a new Little Elm subdivision pad?", answer: "Excavators, trenchers, rollers and wheel loaders for grading and utilities, then skid steers and telehandlers as buildings go up. Share phase size, soil report and lake or floodplain adjacency with the provider." },
   ],
-  nearbyCities: ["lewisville", "frisco", "the-colony", "denton", "dallas"],
+  nearbyCities: ["lewisville", "frisco", "the-colony", "denton", "prosper", "dallas"],
   heroImage: {
     src: "/images/locations/little-elm-tx-construction-equipment-rental.webp",
     alt: "Excavator and smooth-drum roller grading a suburban building pad near a tree line in Little Elm, Texas",
@@ -2244,7 +2271,7 @@ export const keller: CityEntry = {
     { question: "Do I need a permit to work in a Keller sidewalk or parkway?", answer: "Yes. A right-of-way permit is required for work in the public right-of-way, typically from the curb through the sidewalk." },
     { question: "Do I need a separate permit for grading in Keller?", answer: "Tree removal and grading that are not completed with a building permit need their own permits before work starts." },
   ],
-  nearbyCities: ["north-richland-hills", "fort-worth", "grapevine", "flower-mound", "dallas"],
+  nearbyCities: ["north-richland-hills", "grapevine", "flower-mound", "southlake", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/keller-tx-construction-equipment-rental.webp",
     alt: "Compact track loader and mini excavator fine-grading a residential lot behind orange fencing in Keller, Texas",
@@ -2548,7 +2575,7 @@ export const waxahachie: CityEntry = {
     { question: "Can I fill land in a Waxahachie floodplain?", answer: "Only with permits. The City says any development in the floodplain without a permit is illegal and asks builders to contact Planning before building, filling or otherwise developing." },
     { question: "Can City inspectors work outside normal hours in Waxahachie?", answer: "Inspection after normal business hours can be arranged, but the developer is responsible for the City's additional inspection expense. Public Works lists a Saturday overtime inspection request for public infrastructure." },
   ],
-  nearbyCities: ["lancaster", "desoto", "cedar-hill", "dallas"],
+  nearbyCities: ["lancaster", "desoto", "cedar-hill", "midlothian", "dallas"],
   heroImage: {
     src: "/images/locations/waxahachie-tx-construction-equipment-rental.webp",
     alt: "Wheel loader and excavator on a large graded clay pad with wood-framed houses under construction in Waxahachie, Texas",
@@ -3020,4 +3047,345 @@ export const fortCollins: CityEntry = {
     alt: "Mini excavator and compact track loader beside sorted concrete and lumber piles on a jobsite in Fort Collins, Colorado",
   },
   guides: [sitePrepGuide, compactGuide, wheelLoaderGuideLink, trenchSafetyGuideLink],
+};
+
+// Batch 9 (2026-11-19): next uncovered DFW cities below Farmers Branch by 2020 Census.
+const trencherGuideLink: CityGuideLink = {
+  slug: "how-to-choose-a-trencher",
+  reason: "Walk-behind, ride-on or mini excavator: match the machine to trench depth, width and ground.",
+};
+
+export const midlothian: CityEntry = {
+  name: "Midlothian",
+  slug: "midlothian",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Midlothian is in northwest Ellis County on U.S. Highway 287, about nine miles northwest of Waxahachie.",
+  metaDescription:
+    "Construction equipment rentals in Midlothian, TX: excavators, loaders and compactors for Eagle Ford clay and escarpment sites, plus City ROW work hours.",
+  localIntro: [
+    "Midlothian sits in northwest Ellis County on U.S. Highway 287, nine miles northwest of Waxahachie. The City places it near the county's highest ground, atop the Austin Escarpment, a chalk ridge running northeast to southwest whose limestone drew three cement plants. The Handbook of Texas notes the town once called itself the \"Cement Capitol of Texas.\"",
+    "That geology shapes earthwork here more than in most DFW suburbs. The City treats the Eagle Ford shale clay west of the escarpment as a heave and settlement risk, and the escarpment slope itself is largely a no-build zone. The sections below cover those rules and the City's right-of-way hours.",
+  ],
+  useCaseContext: [
+    "Ordinance 2010-28 says the western part of the city is underlain by expansive clay derived from Eagle Ford Group shale, and that utility backfill made from those soils has settled significantly. Development there needs a geotechnical report, remedial earthwork designed to keep potential heave under two inches beneath homes and four inches beneath roads, and at least 8 inches of stabilized subgrade under paving.",
+    "Compaction sits at the center of most rentals as a result: excavators for utility trenches wide enough to compact and test in, rollers and rammers for clay fill placed in roughly 8-inch lifts, and loaders for moving and moisture-conditioning fill. The developer's geotechnical firm tests each 8-inch lift at one test per 5,000 square feet of mass fill and one per 100 linear feet of utility trench.",
+    "In existing streets, the right-of-way ordinance sets short weekday hours, keeps excavation off major thoroughfares at rush hour and limits how much open trench a crew can leave at sunset.",
+  ],
+  featuredEquipment: [
+    { slug: "excavator-rental", reason: "Utility trenches dug wide enough for mechanical compaction and testing under the Eagle Ford standards." },
+    { slug: "compactor-rental", reason: "Clay fill and trench backfill in about 8-inch lifts, compacted wet of optimum." },
+    { slug: "wheel-loader-rental", reason: "Moving and moisture-conditioning clay during remedial earthwork on new subdivisions." },
+    { slug: "mini-excavator-rental", reason: "Service connections in City streets inside the 7 a.m.-to-sundown weekday window." },
+    { slug: "concrete-equipment-rental", reason: "Saw cuts for perpendicular street excavations and full-panel pavement repairs." },
+    { slug: "skid-steer-rental", reason: "Clearing surplus spoil and rubble from the street within one working day." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Eagle Ford clay standards",
+      text: "Ordinance 2010-28 applies to development in the City and its extraterritorial jurisdiction where the Eagle Ford Group underlies the site; an attached map shows the approximate Austin Chalk and Eagle Ford contact. A geotechnical investigation is required, with borings at 250-foot spacing or on a 200-foot grid to at least 20 feet below finished subgrade. Remedial earthwork can mean excavating and recompacting clay at elevated moisture, pressure injection, or replacing part of the active clay, and the design engineer confirms the result to the City by letter.",
+      sources: [sources.midlothianEagleFord],
+    },
+    {
+      title: "Utility trenches and backfill in clay",
+      text: "In the special standards area, utilities must be excavated so the backfill can be mechanically compacted, tested and inspected, with sidewalls sloped at 1:1 or flatter where space allows. Vertical sidewalls are generally not allowed unless space dictates; trench boxes and shoring are then permitted with special provisions for testing during placement, and test pits dug after backfilling are not accepted. Utility fill less than 10 feet deep is generally compacted to 93 to 98% of standard Proctor (ASTM D 698) at 1 to 4 points above optimum moisture.",
+      sources: [sources.midlothianEagleFord, sources.oshaTrenching],
+    },
+    {
+      title: "The Escarpment Zone",
+      text: "Midlothian's Escarpment Development Regulations define a corridor along the contact between the Austin chalk and the Eagle Ford shale: the greater of 125 feet above the contact or 35 feet beyond the crest, and the greater of 85 feet below it or 35 feet beyond the toe. Inside the zone, construction, clearing of natural vegetation, excavation, storage, filling and dumping are prohibited except for listed exemptions or under an approved Escarpment Development Plan, which needs an engineer's grading plan and a sealed slope stability analysis. Check the zone before staging machines or stockpiling spoil on a slope.",
+      sources: [sources.midlothianEscarpment, sources.midlothianEngOrdinances, sources.midlothianHistory, sources.tshaMidlothian],
+    },
+    {
+      title: "ROW excavation hours",
+      text: "Under Ordinance 2019-02, excavation and boring in the right-of-way run from 7 a.m. to 30 minutes before sundown, Monday through Friday, and never on City holidays. Other inspected work keeps the same hours; Saturday work needs the right-of-way manager's approval and notice by noon on the Thursday before. Excavation and boring are barred from 7 to 9 a.m. and 4 to 6 p.m. on major arterials unless authorized, and no excavation is allowed within 50 feet of a City-owned utility line from 5 p.m. to 7 a.m. Monday through Thursday or from noon Friday to 7 a.m. Monday.",
+      sources: [sources.midlothianRow],
+    },
+    {
+      title: "Lane closures and open trench",
+      text: "Thoroughfare lane closures follow the TMUTCD with a lane closure exhibit, may need arrow or message boards, and are not allowed on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m. Every roadway reopens by sunset, and police and fire get 24 hours' notice. Crews may not open more trench than they can backfill before sunset that workday, or run trench more than 200 feet ahead of the pipe without written consent, and surplus material and rubble leave the street within one working day.",
+      sources: [sources.midlothianRow],
+    },
+    {
+      title: "Backfill and pavement repair",
+      text: "Tell the right-of-way manager at least one hour before permanent backfill starts, remove standing water and mud first, and compact backfill to 95% of standard Proctor (ASTM D698) at minus 2 to plus 4 points of optimum moisture. Street cuts should be perpendicular; other cuts need full-panel, curb-to-curb repair. Final pavement repairs are due within 7 days on major thoroughfares and 30 days on residential, local and alley streets, and the work carries a two-year warranty. Public Works asks diggers to contact Texas811 at least two days ahead.",
+      sources: [sources.midlothianRow, sources.midlothianPublicWorks, sources.texas811],
+    },
+  ],
+  faqs: [
+    { question: "What are right-of-way excavation hours in Midlothian?", answer: "7 a.m. to 30 minutes before sundown, Monday through Friday, with no excavation or boring on City holidays. Saturday inspected work needs the right-of-way manager's approval and notice by noon Thursday." },
+    { question: "What is Midlothian's Eagle Ford ordinance?", answer: "Ordinance 2010-28 sets special design and construction standards where Eagle Ford shale clay underlies the City and its ETJ: a geotechnical report, remedial earthwork to limit heave, utility backfill compacted and tested in lifts, and at least 8 inches of stabilized subgrade under paving." },
+    { question: "Can I dig on the Midlothian escarpment?", answer: "Generally not. The Escarpment Zone along the Austin chalk and Eagle Ford shale contact is a no-build area for construction, clearing, excavation, filling and storage, except for listed exemptions or an approved Escarpment Development Plan." },
+    { question: "When can Midlothian thoroughfare lanes be closed?", answer: "Not on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m., except in emergencies. Closures follow the TMUTCD, need a lane closure exhibit and 24 hours' notice to police and fire, and all roads reopen by sunset." },
+  ],
+  nearbyCities: ["waxahachie", "cedar-hill", "mansfield", "grand-prairie", "cleburne", "dallas"],
+  guides: [trenchSafetyGuideLink, compactionGuideLink, sitePrepGuide],
+};
+
+export const cleburne: CityEntry = {
+  name: "Cleburne",
+  slug: "cleburne",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Cleburne is the Johnson County seat on U.S. Highway 67, about thirty miles south of Fort Worth.",
+  metaDescription:
+    "Construction equipment rentals in Cleburne, TX: mini excavators, trenchers and compactors for utility and street work, plus City work hours and ROW cut rules.",
+  localIntro: [
+    "Cleburne is the Johnson County seat on U.S. Highway 67, about thirty miles south of Fort Worth. The Handbook of Texas traces its growth to the railroads, above all the Santa Fe central machine shops built in 1898 and 1899, and later to its proximity to Dallas–Fort Worth.",
+    "Equipment work splits two ways: public water, sewer and paving built for development, which City inspectors check against NCTCOG specifications, and franchise utility work in existing streets and easements under the right-of-way chapter of the City Code.",
+  ],
+  useCaseContext: [
+    "For public infrastructure, Cleburne publishes one set of working hours that includes Saturdays, and expects contractors to keep roads passable, keep access to drives and entrances open and let mail delivery and sanitation service continue during and after working hours. Residents and businesses get 24 hours' notice before water shut-offs, driveway or alley closures and access limits.",
+    "In existing streets, the City Code favors boring over open cuts. Concrete streets and driveways are bored, newly built or resurfaced asphalt streets are off-limits to cuts for 60 months, and settlement over a trench during the two-year maintenance period comes back to the permittee.",
+    "That points to compact machines that dig bore pits and tie-ins without wide surface damage, compactors that keep backfill from settling, and concrete tools for driveway and sidewalk restoration.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Bore pits and service tie-ins where concrete streets and driveways must be bored, not cut." },
+    { slug: "compactor-rental", reason: "Backfill that holds through the two-year maintenance period without settling." },
+    { slug: "trencher-rental", reason: "Shallow conduit and irrigation runs outside pavement, with damaged irrigation repaired the same day." },
+    { slug: "excavator-rental", reason: "Water and sewer mains for development, inspected against NCTCOG specifications." },
+    { slug: "concrete-equipment-rental", reason: "Sidewalk and driveway restoration, including school-route sidewalks kept open on school days." },
+    { slug: "skid-steer-rental", reason: "Final grading and seedbed prep to reach 70% vegetative cover before Final Acceptance." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Working hours and weekend notice",
+      text: "For public infrastructure construction, Cleburne's approved working hours are 7 a.m. to 7 p.m. Monday through Friday and 8 a.m. to 6 p.m. on Saturday, with no work on Sundays or City holidays; the holiday list includes the day after Thanksgiving and Christmas Eve. Construction inspectors work 7 a.m. to 4 p.m. on weekdays. Saturday work and weekend ROW permit work both need written notice to the City in advance.",
+      sources: [sources.cleburneConstruction, sources.cleburneRowCode],
+    },
+    {
+      title: "ROW permits",
+      text: "A right-of-way permit is required to disturb, excavate, block, obstruct or tamper with a City road, right-of-way or easement, or to place construction or other material there. Applications go through the City's Cityworks portal with a certificate of insurance. Keep the permit and accepted plans on site, and set TMUTCD barricades, warning signs and warning lights at open cuts and spoil.",
+      sources: [sources.cleburneRow, sources.cleburneRowCode],
+    },
+    {
+      title: "Bore, don't cut",
+      text: "Code sec. 157.08 requires concrete driveways and streets to be bored rather than open cut; the Director can grant an exception, for example when the street is due for reconstruction within two years. No pavement cuts are allowed in newly constructed, reconstructed or resurfaced (more than one inch) asphalt streets for 60 months after the street work, except under listed criteria, and the Director may require trenchless methods.",
+      sources: [sources.cleburneRowCode],
+    },
+    {
+      title: "Restoration and the two-year maintenance period",
+      text: "Temporary restoration may stay no more than ten business days after a repair or installation unless the Director extends it. ROW work carries a two-year maintenance period; if backfill settles one-half inch or more within any three feet, the permittee starts repairs within ten days of notice. Excavated material may not enter water or wastewater mains, drainage facilities or natural drainage features.",
+      sources: [sources.cleburneRowCode],
+    },
+    {
+      title: "Access, sidewalks and school routes",
+      text: "If a street or alley is fully closed, adjacent properties need reasonable alternative access at all times. A sidewalk closed longer than one day needs a pedestrian alternative, and sidewalks designated as school routes stay open on school days unless an alternative at least 36 inches wide is in place before work starts. Notify adjacent owners before altering trees or shrubs in the ROW.",
+      sources: [sources.cleburneRowCode, sources.cleburneConstruction],
+    },
+    {
+      title: "Water lines, waterways and final acceptance",
+      text: "Give the construction inspector 48 hours' notice before work near water or sewer mains that sit close to waterways or to storm drains that drain to them, with de-chlorination in place first, and don't operate water valves. City water during construction comes through a temporary construction meter. Disturbed ROW needs at least 70% vegetative cover before Final Acceptance. Contact the City and Texas811 before excavating.",
+      sources: [sources.cleburneConstruction, sources.texas811],
+    },
+  ],
+  faqs: [
+    { question: "What are construction working hours in Cleburne?", answer: "For public infrastructure work, 7 a.m. to 7 p.m. Monday through Friday and 8 a.m. to 6 p.m. Saturday, with no work on Sundays or City holidays. Saturday work needs written advance notice to the construction inspector." },
+    { question: "Can I open-cut a concrete street or driveway in Cleburne?", answer: "Generally no. City Code requires concrete driveways and streets to be bored rather than open cut. The Director can grant an exception, such as when the street will be reconstructed within two years." },
+    { question: "How long are new asphalt streets protected from cuts in Cleburne?", answer: "60 months after the street is newly built, reconstructed or resurfaced more than one inch, unless the Director grants an exception under the Code's listed criteria." },
+    { question: "How long is a Cleburne ROW repair under warranty?", answer: "Two years. If backfill settles one-half inch or more within three feet during that period, the permittee must begin repairs within ten days of the City's notice." },
+  ],
+  nearbyCities: ["burleson", "mansfield", "midlothian", "fort-worth", "dallas"],
+  guides: [utilityLocatesGuideLink, compactionGuideLink, trencherGuideLink],
+};
+
+export const southlake: CityEntry = {
+  name: "Southlake",
+  slug: "southlake",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Southlake is a Tarrant County city on State Highway 114 and Farm-to-Market Roads 1709 and 1938.",
+  metaDescription:
+    "Construction equipment rentals in Southlake, TX: mini excavators, trenchers and skid steers for septic-to-sewer and site work, plus tree protection and ROW rules.",
+  localIntro: [
+    "Southlake is a Tarrant County city whose main roads include State Highway 114 and Farm-to-Market Roads 1709 and 1938. All three are state highways, so driveway and utility work along them can need a TxDOT permit on top of City approval.",
+    "Much of the equipment work is residential and small commercial: grading lots that still have protected trees, converting older homes from septic systems to City sewer, and franchise utility work in easements and the right-of-way. Southlake's rules concentrate on what has to happen before the first bucket of dirt moves.",
+  ],
+  useCaseContext: [
+    "Southlake requires a Tree Protection Permit for any site with existing trees, and protection fencing at the drip line has to be in place before grading starts. A Grading 'Earth Disturbance' Permit can be issued ahead of the building permit, but only with the tree permit and a tree survey.",
+    "Where City sewer is available, homeowners can convert from septic. A licensed plumber connects the house to the sewer from the property line, and the old tank is pumped, broken at top and bottom, collapsed and backfilled before the City inspects. That is mini excavator, compact trencher and skid steer work on finished residential lots.",
+    "Work in public right-of-way and easements starts with a Texas811 ticket that the City's ROW Inspector reviews; crews begin after the inspector's approval email.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Sewer service connections and collapsing abandoned septic tanks on finished lots." },
+    { slug: "trencher-rental", reason: "Long, narrow service-line runs from the property line to the house on septic-to-sewer conversions." },
+    { slug: "skid-steer-rental", reason: "Backfilling collapsed tanks and restoring lawns, irrigation and grades afterward." },
+    { slug: "compactor-rental", reason: "Backfill over service lines and abandoned tanks before the City inspection." },
+    { slug: "excavator-rental", reason: "Water, sewer and storm work on commercial sites under Public Works-approved civil plans." },
+    { slug: "concrete-equipment-rental", reason: "Driveway approaches built 6 inches thick with No. 3 bars at 18 inches, inspected before the pour." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Tree protection before grading",
+      text: "A Tree Protection Permit is required for any site with existing trees. Protected trees are fenced at the outer limit of the drip line, with at least one tree preservation sign for every 20 feet of fencing, and all tree protection must be installed before grading or construction begins and kept up for the whole job. Inspections can be canceled or citations issued until it is in place.",
+      sources: [sources.southlakeCommercialGuidelines],
+    },
+    {
+      title: "Earth Disturbance permit and erosion control",
+      text: "No demolition, grading or other construction may begin until a building permit is issued, though a Grading 'Earth Disturbance' Permit can be requested earlier with a tree survey and Tree Protection Permit; it must be posted where the public can see it. Erosion control goes in before construction, follows the NCTCOG iSWM manual and the site SWPPP, and is maintained throughout the project.",
+      sources: [sources.southlakeCommercialGuidelines, sources.tceqConstructionStormwater],
+    },
+    {
+      title: "Construction hours",
+      text: "By ordinance, construction is allowed from 7 a.m. to 9 p.m. Monday through Saturday. On Sundays, only work that does not create noise audible at the property line is permitted. The Police Department handles variances.",
+      sources: [sources.southlakeCommercialGuidelines],
+    },
+    {
+      title: "ROW and easement inspections",
+      text: "The City says public ROW typically extends about 9.5 feet behind the back of curb. Any construction or maintenance in ROW or utility easements needs a Texas811 locate request, which the City's ROW Inspector reviews before emailing approval or asking for more information; keep that email to show on site. If you need City record drawings of the lines first, allow up to 15 business days for the records request.",
+      sources: [sources.southlakeRowInspections, sources.utilitiesCode251],
+    },
+    {
+      title: "Franchise utility permits, lane closures and state roads",
+      text: "Franchise utility work in the ROW, including road bores, uses the City's ROW permit with plans, a certificate of insurance and a MUTCD traffic control plan where traffic is affected. Approved lane closures run only from 9 a.m. to 3 p.m., with at least two business days' notice so the public can be told, and the permit is void if construction isn't finished within 30 days of approval. Attach a TxDOT permit for work on FM 1709, FM 1938 or SH 114, and repair any irrigation the work damages.",
+      sources: [sources.southlakeRowPermit],
+    },
+    {
+      title: "Septic-to-sewer conversions",
+      text: "Before converting, Public Works makes a site visit to confirm sewer is available. After the house is connected, a licensed pumper empties the septic tank, the top and bottom are broken, the tank is collapsed and the area backfilled, and the plumber calls the City to inspect the new connection and the inoperative tank. The homeowner notifies Tarrant County Public Health of the conversion.",
+      sources: [sources.southlakeSepticToSewer, sources.southlakeSepticAbandon],
+    },
+  ],
+  faqs: [
+    { question: "What are construction hours in Southlake?", answer: "7 a.m. to 9 p.m. Monday through Saturday. On Sundays, only work that isn't audible at the property line is allowed. Variances go through the Police Department." },
+    { question: "Do I need tree protection before grading in Southlake?", answer: "Yes, on any site with existing trees. A Tree Protection Permit is required, and drip-line fencing and tree preservation signs must be installed before any grading or construction." },
+    { question: "When can a Southlake lane be closed for utility work?", answer: "Approved lane closures can run only from 9 a.m. to 3 p.m., with at least two business days' notice so the public can be notified." },
+    { question: "How is a septic tank abandoned in Southlake?", answer: "After the house is connected to City sewer, a licensed pumper empties the tank, its top and bottom are broken, and it is collapsed and backfilled. The City then inspects the connection and the tank." },
+  ],
+  nearbyCities: ["grapevine", "keller", "flower-mound", "fort-worth", "dallas"],
+  guides: [trencherGuideLink, utilityLocatesGuideLink, sitePrepGuide],
+};
+
+export const weatherford: CityEntry = {
+  name: "Weatherford",
+  slug: "weatherford",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Weatherford is the Parker County seat at U.S. Highways 180 and 80, about thirty miles west of Fort Worth.",
+  metaDescription:
+    "Construction equipment rentals in Weatherford, TX: excavators, compactors and boom lifts for utility and site work, plus City ROW hours and boring limits.",
+  localIntro: [
+    "Weatherford is the Parker County seat, at the junction of U.S. Highways 180 and 80 about thirty miles west of Fort Worth, with Interstate 20 along its southern edge. The Handbook of Texas places it on the crest of the divide between the Trinity and Brazos valleys.",
+    "The City runs its own electric utility alongside water and sewer, and its right-of-way rules protect that infrastructure directly, including limits on where crews may bore. Grading of any size needs a City permit.",
+  ],
+  useCaseContext: [
+    "Weatherford's Engineering Design and Construction Manual says no one may fill, grade, excavate or otherwise disturb the surface of real property in the City without a Grading or Site Development Permit, and that required drainage systems such as detention ponds are built before any other facilities. Roadway geotechnical borings go to 20 feet or to competent rock, and heavily treed areas can need extra borings.",
+    "In the right-of-way, directional boring along City water and sewer mains 12 inches or larger is prohibited unless waived, so some installations go in by open excavation. Holes on state highways, farm-to-market roads and City collectors and arterials must be covered with at least asphalt within 24 hours.",
+    "That favors excavators and compactors for open-cut utility work, skid steers for site grading, and lift work planned around overhead distribution lines.",
+  ],
+  featuredEquipment: [
+    { slug: "excavator-rental", reason: "Open excavation where boring along 12-inch and larger water and sewer mains isn't allowed." },
+    { slug: "mini-excavator-rental", reason: "Service lines and short ROW cuts that must be covered within 24 hours on busy roads." },
+    { slug: "compactor-rental", reason: "Trench backfill and street repairs finished within the 14-day permanent repair window." },
+    { slug: "skid-steer-rental", reason: "Detention pond and lot grading done first under a Grading or Site Development Permit." },
+    { slug: "concrete-equipment-rental", reason: "Curb cuts and drive approaches, which need a City permit before any cut is made." },
+    { slug: "boom-lift-rental", reason: "Work near overhead lines from Weatherford Electric and other providers, within Texas clearance law." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Grading or site development permit",
+      text: "The Engineering Design and Construction Manual bars anyone from filling, grading, excavating or otherwise disturbing the surface of real property in the City without a Grading or Site Development Permit from the City Engineer, and owners may not knowingly let others do it. Erosion and sediment controls apply to any of that work, and required drainage systems, including detention ponds that protect neighboring properties, are built before any other facilities.",
+      sources: [sources.weatherfordEdcm],
+    },
+    {
+      title: "ROW work hours and lane closures",
+      text: "Under the City's ROW chapter, work in public rights-of-way is limited to 7 a.m. to 7 p.m. Monday through Friday, and directional boring is allowed only in those hours. Saturday or other off-hours work needs the Director's advance approval, and only emergencies are worked on Sundays and holidays. Lane closures on major thoroughfares are limited to 9 a.m. to 6 p.m. unless approved and may need arrow boards; work that blocks a street, alley or sidewalk for more than two hours needs an approved TMUTCD traffic control plan.",
+      sources: [sources.weatherfordRow],
+    },
+    {
+      title: "No-boring zones along large mains",
+      text: "No one may directionally bore longitudinally or vertically with City water and sewer mains 12 inches or larger unless the Director of Utilities waives the rule in writing; those facilities go in by open excavation. The City's mapping identifies the mains, and the owner is responsible for using it in design. Where boring is allowed, the locator marks the bore at each stem with a paint dot, and its depth at least every other stem, as the bore progresses.",
+      sources: [sources.weatherfordRow],
+    },
+    {
+      title: "Closing excavations",
+      text: "Holes, trenches and excavations in high traffic areas, meaning state highways, farm-to-market and ranch roads and collectors or arterials on the Thoroughfare Plan, must be covered with at least asphalt within 24 hours. Temporary repairs are acceptable within 48 hours, and permanent repairs everywhere are due within 14 days. Notify the Director 24 hours before ROW construction starts, with erosion control, signs, cones and barricades in place before work begins.",
+      sources: [sources.weatherfordRow],
+    },
+    {
+      title: "Locating utilities and electric providers",
+      text: "On design projects, the manual requires subsurface utility engineering: records and surface surveys (Quality Levels D and C) on every project, and geophysical designation or exposure (Levels B and A) where utilities are congested or a gas line is crossed. Electric service may come from Weatherford Electric, Oncor or Tri-County Electric Co-op, so confirm the provider before work near lines; Texas law keeps equipment at least 6 feet from lines over 600 volts unless protections are arranged. Request Texas811 locates at least two business days ahead.",
+      sources: [sources.weatherfordEdcm, sources.weatherfordUtilityEmergencies, sources.weatherfordElectric, sources.texasHighVoltage],
+    },
+    {
+      title: "Backfill, cover and curb cuts",
+      text: "Excavated soil may go back into water line trenches only after hard rock, stones and roots larger than 2 inches are removed and the City Inspector approves it; otherwise granular backfill is used. Water lines need 42 inches of cover. A permit is required before any street ROW cut, including curb cuts and drive approaches, and for temporary construction access to a public street.",
+      sources: [sources.weatherfordEdcm, sources.weatherfordDriveApproach],
+    },
+  ],
+  faqs: [
+    { question: "What are ROW work hours in Weatherford?", answer: "7 a.m. to 7 p.m. Monday through Friday. Saturday and other off-hours work needs advance approval from the Director, and only emergency work is allowed on Sundays and holidays." },
+    { question: "Can I directionally bore along a Weatherford water main?", answer: "Not along City water or sewer mains 12 inches or larger, unless the Director of Utilities waives the rule in writing. Those installations use open excavation." },
+    { question: "Do I need a permit to grade a lot in Weatherford?", answer: "Yes. The City's Engineering Design and Construction Manual says no one may fill, grade, excavate or disturb the surface of real property without a Grading or Site Development Permit." },
+    { question: "How fast must a Weatherford street cut be covered?", answer: "In high traffic areas, within 24 hours, at least with asphalt. Temporary repairs are acceptable within 48 hours, and permanent repairs are due within 14 days." },
+  ],
+  nearbyCities: ["fort-worth", "dallas"],
+  guides: [utilityLocatesGuideLink, trenchSafetyGuideLink, excavatorSizeGuide],
+};
+
+export const prosper: CityEntry = {
+  name: "Prosper",
+  slug: "prosper",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Prosper is a Collin and Denton County town near State Highway 289, about ten miles northwest of McKinney.",
+  metaDescription:
+    "Construction equipment rentals in Prosper, TX: mini excavators, compactors and skid steers for utility and new-street work, plus Town locates and ROW rules.",
+  localIntro: [
+    "Prosper is near State Highway 289, about ten miles northwest of McKinney in west central Collin County, and reaches into Denton County. The Handbook of Texas describes a railroad farm-market town founded in 1902, and the Census counted 9,423 residents in 2010 and 30,174 in 2020.",
+    "Most equipment work follows that growth: water, sewer and paving for new development, and franchise utilities threading fiber, gas and power through new streets and easements. The Town runs its own right-of-way program, and its conditions are unusually specific about how machines sit on the ground.",
+  ],
+  useCaseContext: [
+    "The Town of Prosper is not part of the 811 locate program for its own lines. Contractors register as ROW contractors, get an approved ROW permit and request Town water, sewer, utility and traffic locates using the permit's ROW number; no locates are provided without an approved permit.",
+    "Its ROW pre-construction policy reads like a site checklist: plywood under bore rigs and mini excavators at all times, no rut marks, tarps over backfill and spoil piles, orange fencing around unattended holes, and potholing of gas services and of water lines 16 inches and larger before boring.",
+    "Developer-built public infrastructure follows separate General Construction Notes, with longer weekday hours, Saturday work by notice and lime-stabilized street subgrade in the Austin Group formation.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Potholing gas crossings and 16-inch-plus water lines before boring, set on plywood." },
+    { slug: "compactor-rental", reason: "Mechanical compaction of ROW excavations to match the surrounding undisturbed ground." },
+    { slug: "skid-steer-rental", reason: "Daily backfill and cleanup of mud and debris from streets, sidewalks and lots." },
+    { slug: "excavator-rental", reason: "Water and sewer mains for new development, which must be finished before franchise work starts." },
+    { slug: "concrete-equipment-rental", reason: "Joint-to-joint replacement when a bore or cut breaks concrete pavement." },
+    { slug: "wheel-loader-rental", reason: "Moving subgrade and fill material on new street and fire lane builds." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Register, permit, then Town locates",
+      text: "Before construction in Town ROW or easements, the contractor and every subcontractor register as ROW contractors with a certificate of insurance naming the Town, obtain an approved ROW permit and complete all Town water, sewer, utility and traffic locates. Email the Town's locate request form; water and sewer locates need 48 hours, and only contractors listed on the permit can request them. Allow five business days for permit review, and call the assigned inspector 24 hours ahead for an on-site preconstruction meeting.",
+      sources: [sources.prosperRow, sources.prosperRowPrecon],
+    },
+    {
+      title: "How machines sit on the site",
+      text: "The pre-construction policy requires plywood under bore rigs and mini excavators at all times and prohibits rut marks. Backfill and spoil piles are tarped, unattended holes get orange fencing, and holes are backfilled within 48 hours, with no open holes or trenches left on or near sidewalks at the end of the day. Each truck carries a hard copy of the permit, parks in the direction of travel and shows door signs.",
+      sources: [sources.prosperRowPrecon],
+    },
+    {
+      title: "ROW work hours",
+      text: "No Saturday or Sunday work is allowed under a ROW permit, and none on Town holidays. All boring and digging must stop at 3 p.m. Monday through Friday; only cleanup may continue after that. Streets may not be closed without permission and an approved traffic control plan, and the Police Department enforces the noise ordinance outside working hours.",
+      sources: [sources.prosperRowPrecon],
+    },
+    {
+      title: "Boring depth, potholing and separation",
+      text: "Pothole all gas crossings before boring and all water lines 16 inches and larger, which should be visible to the inspector. Bores under streets and fire lanes are at least 36 inches deep, and shallow bores are filled with flowable cement and abandoned. New utilities stay at least 4 feet horizontally from water and sewer lines with 18 inches of vertical separation at crossings, and no digging is allowed within 1 foot behind curbs or pavement edges. Missiles may not be used for tunneling in any Town ROW, easement or HOA green space.",
+      sources: [sources.prosperRowPrecon],
+    },
+    {
+      title: "Restoration and neighbors",
+      text: "Excavations in Town ROW need mechanical compaction equal to the adjacent undisturbed material; uneven final grade that ponds water or leaves ruts can get a contractor removed from the approved franchise list. Concrete broken because of a noncompliant bore is replaced joint to joint. Residents and builders get 48 hours' notice by signage and door hangers before site work, and the final inspection on each street includes running residents' sprinklers.",
+      sources: [sources.prosperRowPrecon],
+    },
+    {
+      title: "Developer construction hours and closures",
+      text: "For public infrastructure under approved civil plans, the Town's General Construction Notes set normal hours of 7 a.m. to 7 p.m. Monday through Friday, with Saturday work from 8 a.m. to 5 p.m. when the construction inspector gets written notice before noon on the preceding Thursday. Road closures are requested 72 hours ahead; one that removes a building's second access point is limited to 48 hours and needs Fire Marshal approval. Earthwork and lime application on street subgrade start only with the inspector's authorization.",
+      sources: [sources.prosperGeneralNotes, sources.tshaProsper, sources.censusProsper],
+    },
+  ],
+  faqs: [
+    { question: "Does Prosper use Texas811 for Town water and sewer locates?", answer: "No. The Town is not part of the 811 program for its lines. Email the Town's locate request form with your approved ROW permit number, at least 48 hours before work." },
+    { question: "What hours can I work in Prosper's right-of-way?", answer: "Weekdays only, with no Saturday, Sunday or Town holiday work under a ROW permit. All boring and digging stops at 3 p.m.; only cleanup is allowed after that." },
+    { question: "How deep must bores be in Prosper?", answer: "At least 36 inches under streets and fire lanes. Pothole gas crossings and water lines 16 inches and larger before boring, and don't use missiles for tunneling." },
+    { question: "Can developer crews work Saturdays in Prosper?", answer: "Under the General Construction Notes, Saturday work from 8 a.m. to 5 p.m. is allowed with written notice to the construction inspector before noon the preceding Thursday. ROW permit work has no weekend hours." },
+  ],
+  nearbyCities: ["frisco", "mckinney", "little-elm", "dallas"],
+  guides: [utilityLocatesGuideLink, compactionGuideLink, trencherGuideLink],
 };

@@ -55,6 +55,14 @@ const sources = {
   osha701: { label: "OSHA 29 CFR 1926.701, concrete and masonry general requirements", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Q/section-1926.701" },
   osha702: { label: "OSHA 29 CFR 1926.702, requirements for concrete equipment and tools", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Q/section-1926.702" },
   osha1153: { label: "OSHA 29 CFR 1926.1153, respirable crystalline silica (Table 1)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1153" },
+  toroTrx16: { label: "Toro TRX-16 walk-behind trencher (model 22972) specifications", url: "https://www.toro.com/en/product/22972" },
+  ditchWitchCx: { label: "Ditch Witch CX Series walk-behind trencher literature (2026, PDF)", url: "https://www.ditchwitch.com/wp-content/uploads/2026/06/2026-Updated-CX-Series-Literature.pdf" },
+  ditchWitchRt45: { label: "Ditch Witch RT45 ride-on trencher literature (PDF)", url: "https://www.ditchwitch.com/wp-content/uploads/2022/08/RT45-Literature.pdf" },
+  genieGth5519: { label: "Genie GTH-5519 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth5519_en-us_na_lr.pdf" },
+  genieGth636: { label: "Genie GTH-636 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth636_en-us_na_lr.pdf?sfvrsn=ca38784e_4" },
+  genieGth844: { label: "Genie GTH-844 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth844_en-us_na_lr.pdf?sfvrsn=c7c55b28_4" },
+  genieGth1056: { label: "Genie GTH-1056 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth1056_en-us_na_lr.pdf?sfvrsn=aa12b95_4" },
+  osha1400: { label: "OSHA 29 CFR 1926.1400, cranes and derricks in construction: scope", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1400" },
 } satisfies Record<string, SourceLink>;
 
 const shared = {
@@ -2144,4 +2152,310 @@ export const concreteEquipmentGuide: Guide = {
     { slug: "skid-steer-rental", reason: "Moving materials and clearing debris around the pour." },
   ],
   relatedGuides: ["choosing-compaction-equipment", "jobsite-generator-sizing", "equipment-rental-checklist"],
+};
+
+export const trencherGuide: Guide = {
+  slug: "how-to-choose-a-trencher",
+  title: "How to Choose a Trencher: Walk-Behind, Ride-On or Mini Excavator",
+  shortTitle: "How to Choose a Trencher",
+  metaTitle: "How to Choose a Trencher Rental",
+  metaDescription:
+    "Choose a rental trencher by trench depth, width, ground and access, with manufacturer specs, Texas811 notice, OSHA trench rules and city boring limits.",
+  summary:
+    "Match a walk-behind, ride-on trencher or mini excavator to the trench, then line up locates and city rules before you dig.",
+  intro: [
+    "A trencher cuts a long, narrow trench in one pass with a digging chain on a boom. It is the fast way to run irrigation, conduit, drain lines and small service lines, and the wrong tool for short, deep or wide holes.",
+    "This guide compares walk-behind and ride-on trenchers using published manufacturer figures, shows when a mini excavator is the better rental, and covers the locate, trench safety and city rules that apply before the chain touches the ground. It does not publish prices.",
+  ],
+  datePublished: "2026-11-19",
+  dateModified: "2026-11-19",
+  keyTakeaways: [
+    "Walk-behind trenchers such as Toro's TRX-16 and Ditch Witch's C16X cut trenches 4 to 6 inches wide and 24 to 48 inches deep, depending on the boom.",
+    "Ride-on trenchers go deeper and wider: Ditch Witch lists 63 inches and 6 to 12 inches for the RT45's H516 trencher attachment.",
+    "Rent a mini excavator instead for short runs, wide trenches, bore pits, fittings and tie-ins, or spoil that has to be sorted.",
+    "Texas law requires notice to the one-call system at least 48 hours before digging, and some cities run their own locates and restrict boring.",
+  ],
+  sections: [
+    {
+      id: "what-trenchers-do",
+      heading: "What a Trencher Does Well",
+      blocks: [
+        { type: "p", text: "A trencher's chain cuts a trench of fixed width to a set depth and an auger moves the spoil to the side. Once it is set up, it keeps that width and depth for as long as the run lasts, which is why it beats an excavator on long lines. It cannot open a wide trench or a bell hole for a fitting." },
+        {
+          type: "columns",
+          columns: [
+            { title: "Walk-behind trencher", items: ["Irrigation, low-voltage and small conduit runs", "Yards and lots with gates and finished turf", "Trenches up to about 4 feet deep and 6 inches wide", "One operator, light trailer"] },
+            { title: "Ride-on trencher", items: ["Longer and deeper utility runs", "Wider chains, up to 12 inches on the cited example", "Attachments such as vibratory plows and backhoes", "Open sites with room for a larger machine"] },
+            { title: "Mini excavator", items: ["Short runs, wide trenches and bore pits", "Tie-ins, fittings and service connections", "Rocky ground where spoil must be sorted", "Backfilling and grading with the blade"] },
+          ],
+        },
+        { type: "p", text: "Most rental [trencher](/equipment/trencher-rental) orders are for walk-behind units. For anything that needs a wider hole, compare a [mini excavator](/equipment/mini-excavator-rental) and see [what size excavator you need](/resources/what-size-excavator-do-i-need)." },
+      ],
+      sources: [sources.toroTrx16, sources.ditchWitchCx, sources.ditchWitchRt45],
+    },
+    {
+      id: "spec-examples",
+      heading: "What Common Rental Trenchers Dig",
+      blocks: [
+        {
+          type: "table",
+          caption: "Illustrative trenchers from manufacturer spec pages (checked 2026-11-19)",
+          columns: ["Example", "Type", "Maximum trench", "Other published specs"],
+          rows: [
+            ["Toro TRX-16", "Tracked walk-behind", "24, 36 or 48 in deep by boom; 4 or 6 in wide", "14.5 hp; 1,114 lb; 33.8 in wide with 24 in boom; 4.1 to 4.4 psi ground pressure"],
+            ["Ditch Witch C16X", "Tracked walk-behind", "36 in deep; 6 in wide", "16 hp; up to 1,895 lb; 35.8 in transport width; 4.5 psi ground pressure"],
+            ["Ditch Witch C30X", "Tracked walk-behind", "48 in deep; 6 in wide", "31 hp; 35.8 in transport width; 5 psi ground pressure"],
+            ["Ditch Witch RT45 with H516 trencher", "Ride-on", "63 in deep; 6 to 12 in wide", "3,240 lb basic unit; 64 in transport width; backhoe and plow attachments available"],
+          ],
+          note: "Figures are as published on the cited pages on the date checked. Ditch Witch's CX literature lists the C30X operating weight with conflicting units, and its RT45 literature gives two different engine ratings, so those figures are omitted. Confirm the exact unit and boom with the provider.",
+        },
+        { type: "p", text: "Read the boom before the brand. A walk-behind with a 36-inch boom cannot reach 48 inches, and the same machine may come with a different boom from one rental yard to the next. Ground pressure matters on finished lawns: the walk-behinds above list 4.1 to 5 psi on rubber tracks." },
+      ],
+      sources: [sources.toroTrx16, sources.ditchWitchCx, sources.ditchWitchRt45],
+    },
+    {
+      id: "size-the-trench",
+      heading: "Size the Trench First",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Depth: the cover the line needs plus any bedding below it. Plans or the utility's standard set the cover; Weatherford, for example, requires 42 inches over City water lines.",
+            "Width: the pipe or conduit's outside diameter plus room for bedding. A 4-inch chain suits drip line and low-voltage wire; a 6-inch chain covers most small conduit.",
+            "Length: long, continuous runs favor a trencher; a run broken up by fittings, crossings and tie-ins favors a mini excavator.",
+            "Crossings: where the line passes under a driveway, sidewalk or street, plan a bore and a pit on each side rather than a cut.",
+          ],
+        },
+        { type: "p", text: "If the depth you need is beyond the walk-behind booms in the table, step up to a ride-on unit or an excavator, and plan trench protection for anyone who will enter it." },
+      ],
+      sources: [citySources.weatherfordEdcm, sources.toroTrx16, sources.ditchWitchCx],
+    },
+    {
+      id: "trencher-or-mini",
+      heading: "Trencher or Mini Excavator?",
+      blocks: [
+        {
+          type: "table",
+          caption: "Choosing between a trencher and a mini excavator",
+          columns: ["Job", "Better rental", "Why"],
+          rows: [
+            ["100+ ft of irrigation or conduit in open ground", "Walk-behind trencher", "Fixed width and depth in one pass, light surface footprint"],
+            ["Sewer service from property line to house", "Either", "A trencher for a straight, open run; a mini excavator where the route bends or meets a cleanout"],
+            ["Bore pits under a driveway or street", "Mini excavator", "Pits are short, wide and deep enough to set and receive the bore"],
+            ["Trench wider than 12 inches", "Mini excavator", "Beyond the chain widths on the cited trenchers"],
+            ["Rocky spoil to sort before backfill", "Mini excavator", "Bucket work lets the crew set rock aside"],
+          ],
+          note: "Illustrative planning only. Ground, access and the provider's fleet decide the final choice.",
+        },
+        { type: "p", text: "For a broader comparison of compact machines, see [skid steer vs mini excavator](/resources/skid-steer-vs-mini-excavator)." },
+      ],
+    },
+    {
+      id: "ground-and-chains",
+      heading: "Ground Conditions and Chains",
+      blocks: [
+        { type: "p", text: "Chains are set up for the ground. Toro lists two-pitch chains with soil teeth and with soil and rock teeth for the TRX series, and Ditch Witch specifies its own digging chains for the CX machines. Tell the provider what you expect to hit so the chain on the machine matches it." },
+        { type: "p", text: "North Texas clay behaves differently by season. USDA describes Houston Black, the Blackland Prairie's signature soil, as very high in shrink-swell: hard and cracked when dry, sticky when wet. NWS Fort Worth notes spring and fall are the wettest seasons. Wet clay packs a chain and auger, and dry clay slows the cut, so schedule long runs for workable moisture when you can." },
+        { type: "p", text: "Some cities also care about what goes back in the trench. In [Midlothian](/locations/texas/midlothian), utility backfill in Eagle Ford clay is compacted in lifts and tested, and [Weatherford](/locations/texas/weatherford) allows excavated soil back into water line trenches only after rocks and stones over 2 inches and roots are removed and the City Inspector approves." },
+      ],
+      sources: [sources.toroTrx16, sources.ditchWitchCx, shared.usdaHoustonBlack, shared.nwsDfw, citySources.midlothianEagleFord, citySources.weatherfordEdcm],
+    },
+    {
+      id: "locates",
+      heading: "Locates Before the First Cut",
+      blocks: [
+        { type: "p", text: "Texas law requires excavators to notify the one-call system at least 48 hours before digging, not counting weekends and legal holidays. A trencher digs fast, so a missed line is cut before anyone sees it. Mark the route before the call and keep the ticket on site." },
+        { type: "p", text: "City lines can need their own request. The Town of [Prosper](/locations/texas/prosper) is not part of the 811 program for its water and sewer lines; crews request Town locates at least 48 hours ahead, and the request needs the ROW permit number. In [Southlake](/locations/texas/southlake), any work in ROW or easements needs a Texas811 locate request, which the City's ROW Inspector reviews." },
+        { type: "p", text: "See [utility locates before digging](/resources/utility-locates-before-digging) for how Texas811 and City locates fit together." },
+      ],
+      sources: [shared.utilitiesCode251, shared.texas811, citySources.prosperRowPrecon, citySources.southlakeRowInspections],
+    },
+    {
+      id: "trench-safety",
+      heading: "Trench Depth and OSHA",
+      blocks: [
+        { type: "p", text: "OSHA's excavation rules apply to trenches no matter which machine dug them. Workers in a trench 5 feet deep or more need a protective system such as sloping, shoring or a trench box unless the excavation is entirely in stable rock, and trenches 4 feet or deeper need a ladder, ramp or other way out within 25 feet of lateral travel. Spoil and equipment stay at least 2 feet back from the edge." },
+        { type: "p", text: "Most walk-behind trenches are shallow and narrow enough that no one needs to enter them, but ride-on and excavator trenches can pass those depths quickly. See [trench safety basics](/resources/trench-safety-basics) before anyone climbs in." },
+      ],
+      sources: [sources.osha651, sources.osha652],
+    },
+    {
+      id: "city-rules",
+      heading: "City Rules That Change the Method",
+      blocks: [
+        { type: "p", text: "Right-of-way rules often decide whether a line is trenched, bored or dug. [Weatherford](/locations/texas/weatherford) bars directional boring along City water and sewer mains 12 inches or larger unless waived, so those installations are open cut. [Cleburne](/locations/texas/cleburne) requires concrete streets and driveways to be bored rather than cut. [Prosper](/locations/texas/prosper) requires bores at least 36 inches deep under streets, plywood under mini excavators and bore rigs, and bans missiles for tunneling." },
+        { type: "p", text: "Open trench is limited too. [Midlothian](/locations/texas/midlothian) won't let crews open more trench in the right-of-way than they can backfill before sunset that workday. On private lots, [Southlake](/locations/texas/southlake) septic-to-sewer conversions run a new service line from the property line to the house and end with the old tank collapsed and backfilled before City inspection." },
+      ],
+      sources: [citySources.weatherfordRow, citySources.cleburneRowCode, citySources.prosperRowPrecon, citySources.midlothianRow, citySources.southlakeSepticToSewer, citySources.southlakeSepticAbandon],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Trench depth and width, and the boom length and chain width that deliver them.",
+            "Run length, crossings and tie-ins, and whether a mini excavator handles part of the job better.",
+            "Soil and rock, so the chain teeth match the ground.",
+            "Gate width and turf: transport widths in the table run from 33.8 to 64 inches.",
+            "Locate tickets, City locate requests and any ROW permit.",
+            "How the trench will be backfilled and compacted; see [choosing compaction equipment](/resources/choosing-compaction-equipment).",
+          ],
+        },
+      ],
+      sources: [sources.toroTrx16, sources.ditchWitchRt45],
+    },
+  ],
+  faqs: [
+    { question: "How deep can a walk-behind trencher dig?", answer: "It depends on the boom. Toro offers 24, 36 and 48 inch booms for the TRX-16, Ditch Witch lists 36 inches for the C16X and 48 inches for the C30X. Ask the provider which boom is on the machine." },
+    { question: "How wide a trench does a rental trencher cut?", answer: "The walk-behind examples cited here cut 4 or 6 inches wide. Ditch Witch lists 6 to 12 inches for the RT45's H516 ride-on trencher attachment. Wider trenches usually call for a mini excavator." },
+    { question: "Should I rent a trencher or a mini excavator?", answer: "A trencher for long, continuous runs at a fixed depth and width, such as irrigation or conduit. A mini excavator for short or wide trenches, bore pits, fittings, tie-ins and rocky spoil." },
+    { question: "Do I need to call 811 before trenching in Texas?", answer: "Yes. Texas law requires notice to the one-call system at least 48 hours before digging, not counting weekends and legal holidays. Some cities, such as Prosper, take separate locate requests for their own water and sewer lines." },
+  ],
+  relatedEquipment: [
+    { slug: "trencher-rental", reason: "Walk-behind and ride-on trenchers for long, narrow runs." },
+    { slug: "mini-excavator-rental", reason: "Short or wide trenches, bore pits and tie-ins." },
+    { slug: "compactor-rental", reason: "Rammers and plates for trench backfill." },
+    { slug: "skid-steer-rental", reason: "Backfilling and cleanup along the trench line." },
+  ],
+  relatedGuides: ["utility-locates-before-digging", "trench-safety-basics", "skid-steer-vs-mini-excavator"],
+};
+
+export const telehandlerSizeGuide: Guide = {
+  slug: "what-size-telehandler-do-i-need",
+  title: "What Size Telehandler Do You Need? Capacity, Height and Reach",
+  shortTitle: "What Size Telehandler",
+  metaTitle: "What Size Telehandler Do I Need?",
+  metaDescription:
+    "Size a rental telehandler by capacity at height and reach, machine weight and site access, using Genie spec sheets and OSHA rules for suspended loads.",
+  summary:
+    "Read capacity at the height and reach you need, then check the machine's size, weight and setup on your site.",
+  intro: [
+    "Telehandlers are marketed by two headline numbers, maximum capacity and maximum lift height, but neither tells you what the machine can place where you need it. Capacity falls as the boom rises and extends, and the bigger machines that solve that problem are heavier and longer and need more room to set up.",
+    "This guide uses four Genie spec sheets to show common size classes, how to read capacity at height and reach, and the site and OSHA questions that change the choice. It does not publish prices.",
+  ],
+  datePublished: "2026-11-19",
+  dateModified: "2026-11-19",
+  keyTakeaways: [
+    "Genie's lineup shows the classes: 5,500 lb and 18 ft 10 in (GTH-5519), 6,000 lb and 36 ft (GTH-636), 8,000 lb and 43 ft 10 in (GTH-844), and 10,000 lb and 56 ft 7 in (GTH-1056).",
+    "Capacity at full forward reach is a fraction of the headline number: 1,500 to 3,000 lb on those four machines.",
+    "More reach means more machine: listed weight runs from 10,360 lb on the GTH-5519 to 31,900 lb on the GTH-1056.",
+    "A telehandler set up with a winch or hook to hoist and move a suspended load falls under OSHA's crane rules.",
+  ],
+  sections: [
+    {
+      id: "size-classes",
+      heading: "Four Common Size Classes",
+      blocks: [
+        {
+          type: "table",
+          caption: "Illustrative telehandlers from Genie specification sheets (checked 2026-11-19)",
+          columns: ["Model", "Max capacity", "Max lift height", "Max forward reach", "Capacity at max height", "Capacity at max reach", "Weight"],
+          rows: [
+            ["Genie GTH-5519", "5,500 lb", "18 ft 10 in", "11 ft 3 in", "4,400 lb", "1,900 lb", "10,360 lb"],
+            ["Genie GTH-636", "6,000 lb", "36 ft", "21 ft 11 in", "5,000 lb", "1,500 lb", "17,600 lb"],
+            ["Genie GTH-844", "8,000 lb", "43 ft 10 in", "28 ft 2 in", "6,000 lb", "2,000 lb", "22,600 lb"],
+            ["Genie GTH-1056", "10,000 lb", "56 ft 7 in", "42 ft", "5,000 lb", "3,000 lb", "31,900 lb"],
+          ],
+          note: "Figures are as published on the cited spec sheets on the date checked. Genie notes that weight varies with options and country standards. Other manufacturers' machines in each class differ; use the load chart for the exact unit and attachment.",
+        },
+        { type: "p", text: "The model names encode the headline numbers: capacity in hundreds of pounds, then height in feet. Those two figures are the start of the conversation, not the answer. The columns that decide most rentals are the last three." },
+      ],
+      sources: [sources.genieGth5519, sources.genieGth636, sources.genieGth844, sources.genieGth1056],
+    },
+    {
+      id: "capacity-at-reach",
+      heading: "Read Capacity at Height and Reach",
+      blocks: [
+        { type: "p", text: "Every machine in the table loses capacity as the boom goes out. The GTH-844 lifts 8,000 lb close in, 6,000 lb at full height, and 2,000 lb at its 28-foot maximum reach. The GTH-1056 handles 3,000 lb at full reach, but only because it is a much larger machine." },
+        {
+          type: "list",
+          items: [
+            "Measure the set point: how high the load lands and how far it is from the closest spot where the machine can stand on firm, level ground.",
+            "Weigh the heaviest pick, including the pallet, packaging and any attachment.",
+            "Find that height and distance on the load chart for the exact model and attachment, and confirm the load falls inside the rated zone.",
+            "Leave margin for setup: a machine that has to stand farther back than planned loses capacity.",
+          ],
+        },
+        { type: "p", text: "For how load charts and load centers work, and when a forklift is the better machine, see [telehandler vs forklift](/resources/telehandler-vs-forklift)." },
+      ],
+      sources: [sources.genieGth844, sources.genieGth1056, sources.osha602c],
+    },
+    {
+      id: "compact-class",
+      heading: "When a Compact Telehandler Fits",
+      blocks: [
+        { type: "p", text: "A compact machine like the GTH-5519 trades height for size. Genie lists it at 6 ft 6 in tall and 12 ft 3 in long stowed, with an 11-foot outside turning radius and two-wheel, four-wheel and crab steering. That suits residential lots, landscaping and material moves around buildings with low openings or tight side yards." },
+        { type: "p", text: "Its limit is reach: 11 ft 3 in forward and 1,900 lb at that reach. If the load has to go over a wall or onto an upper floor, the compact class usually isn't enough." },
+      ],
+      sources: [sources.genieGth5519],
+    },
+    {
+      id: "mid-and-high",
+      heading: "Mid-Size and High-Reach Machines",
+      blocks: [
+        { type: "p", text: "The 6,000 and 8,000 lb classes cover most commercial and multifamily placement. The GTH-844 reaches 43 ft 10 in and stows at 7 ft 10 in tall and 20 ft 3 in long, with a 13 ft 9 in turning radius. The GTH-636, GTH-844 and GTH-1056 list 10 degrees of side-to-side frame leveling for uneven ground." },
+        { type: "p", text: "High-reach machines like the GTH-1056 add stabilizers and reach 42 feet forward, which helps where the machine can't get close to the building. They are also 22 ft 6 in long stowed and weigh about 32,000 lb, so they need firm ground, a clear path and room to set the stabilizers." },
+      ],
+      sources: [sources.genieGth636, sources.genieGth844, sources.genieGth1056],
+    },
+    {
+      id: "transport-and-ground",
+      heading: "Weight, Delivery and Ground",
+      blocks: [
+        { type: "p", text: "The listed weights in the table range from about 5 to 16 tons. Heavier machines need larger trailers, and Texas sets size and weight limits and permits for oversize or overweight loads, so ask the provider what the delivery truck needs for access and unloading." },
+        { type: "p", text: "On site, the machine's weight plus the load has to be carried by the ground under the tires or stabilizers. North Texas clay loses strength when wet; USDA describes Houston Black as very high in shrink-swell, and NWS Fort Worth notes spring and fall are the wettest seasons. Plan gravel, mats or a paved setup pad for the heavier classes." },
+      ],
+      sources: [sources.txdmvSize, shared.usdaHoustonBlack, shared.nwsDfw],
+    },
+    {
+      id: "suspended-loads",
+      heading: "Hooks, Winches and OSHA's Crane Rules",
+      blocks: [
+        { type: "p", text: "OSHA's construction crane standard covers equipment that can hoist, lower and horizontally move a suspended load, including multi-purpose machines when configured to do that with a winch or hook. Powered industrial trucks, including forklifts, are excluded except when configured to hoist and lower by winch or hook and move a suspended load horizontally." },
+        { type: "p", text: "In practice, a telehandler on forks is a powered industrial truck, with operator training under 1926.602(d). Fit a jib with a hook or a winch and swing a suspended load, and the crane rules in Subpart CC can apply. Ask the provider which lifting attachments are approved for the model and get the matching load chart." },
+      ],
+      sources: [sources.osha1400, sources.osha602c, citySources.oshaMaterialHandling],
+    },
+    {
+      id: "site-limits",
+      heading: "Power Lines, Airspace and Local Hours",
+      blocks: [
+        { type: "p", text: "A 44- or 57-foot boom reaches overhead lines easily. Texas Health and Safety Code chapter 752 bars bringing equipment within 6 feet of lines over 600 volts unless protections are arranged with the line operator. In [Weatherford](/locations/texas/weatherford), electric service may come from the City's own utility, Oncor or a co-op, so confirm who owns the line." },
+        { type: "p", text: "Near airports, tall equipment can trigger FAA notice; [Euless](/locations/texas/euless) sits on the southwest side of DFW Airport. Local hours decide when lifts happen: [Southlake](/locations/texas/southlake) allows construction from 7 a.m. to 9 p.m. Monday through Saturday, and [Cleburne](/locations/texas/cleburne) sets public infrastructure hours of 7 a.m. to 7 p.m. on weekdays and 8 a.m. to 6 p.m. Saturday." },
+      ],
+      sources: [shared.texasHighVoltage, citySources.weatherfordUtilityEmergencies, shared.faaPart77, citySources.southlakeCommercialGuidelines, citySources.cleburneConstruction],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "The heaviest load, and the height and distance where it lands.",
+            "Capacity at that point on the load chart, with the attachment you'll use.",
+            "Stowed height, length and turning radius against gates, openings and the site path.",
+            "Ground under the setup point, and whether stabilizers or frame leveling are needed.",
+            "Any hook, jib or winch work, which can bring in crane rules.",
+            "Overhead lines, airspace and local work hours; see the [equipment rental checklist](/resources/equipment-rental-checklist).",
+          ],
+        },
+      ],
+      sources: [sources.genieGth5519, sources.osha1400],
+    },
+  ],
+  faqs: [
+    { question: "What size telehandler do I need for a two-story building?", answer: "Start from the set point, not the building. Measure how high the load lands and how far it is from where the machine can stand, then check that point on the load chart. A compact 19-foot machine rarely reaches over an upper-floor edge; mid-size 36- to 44-foot machines are more common." },
+    { question: "Why is a telehandler's capacity at reach so low?", answer: "Capacity falls as the boom extends. Genie lists the GTH-844 at 8,000 lb maximum, 6,000 lb at full height and 2,000 lb at its 28 ft 2 in maximum reach." },
+    { question: "How heavy is a rental telehandler?", answer: "Genie lists 10,360 lb for the compact GTH-5519, 17,600 lb for the GTH-636, 22,600 lb for the GTH-844 and 31,900 lb for the GTH-1056. Weight varies with options." },
+    { question: "Can I use a telehandler as a crane?", answer: "Only with attachments the manufacturer approves, and OSHA's crane standard can apply when a telehandler is set up with a winch or hook to hoist and horizontally move a suspended load." },
+  ],
+  relatedEquipment: [
+    { slug: "telehandler-rental", reason: "Compact, mid-size and high-reach material handlers." },
+    { slug: "forklift-rental", reason: "Vertical lifting on firm, paved surfaces when no reach is needed." },
+    { slug: "boom-lift-rental", reason: "Lifting people for work at height instead of materials." },
+  ],
+  relatedGuides: ["telehandler-vs-forklift", "how-to-choose-a-boom-lift", "equipment-rental-checklist"],
 };
