@@ -3499,6 +3499,10 @@ export const sanAntonio: CityEntry = {
     { question: "What does a SAWS tie-in need?", answer: "Upload the General Contractors Permit issued by SAWS with your City ROW permit; it is required before the permit can be paid for." },
     { question: "Is there a tree review before site clearing in San Antonio?", answer: "Yes. Submit a tree application before development; projects that remove trees or disturb vegetation also need a Tree Preservation Plan." },
   ],
+  heroImage: {
+    src: "/images/locations/san-antonio-tx-construction-equipment-rental.webp",
+    alt: "Ride-on trencher cutting a utility trench through pale caliche on a new subdivision lot in San Antonio, Texas",
+  },
   guides: [utilityLocatesGuideLink, trencherGuideLink, sitePrepGuide, trenchSafetyGuideLink],
 };
 
@@ -3574,6 +3578,10 @@ export const austin: CityEntry = {
     { question: "Can I load gravel at night on an Austin ROW job?", answer: "Not within 600 feet of a residence, church, hospital, hotel or motel between 7 p.m. and 6 a.m. Concrete placement may run under a separate non-peak concrete pour permit." },
     { question: "Which trees stop clearing work in Austin?", answer: "Trees 19 inches or more in diameter need a permit to remove or impact, and Heritage species at 24 inches or more need a variance." },
   ],
+  heroImage: {
+    src: "/images/locations/austin-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator at a street cut beside a fenced live oak on a residential street of older bungalows in Austin, Texas",
+  },
   guides: [utilityLocatesGuideLink, boomLiftGuide, compactionGuideLink, sitePrepGuide],
 };
 
@@ -3649,5 +3657,9 @@ export const houston: CityEntry = {
     { question: "Do I need a floodplain permit to grade a Houston site?", answer: "Any construction in the 100-year or 500-year floodplain or the floodway needs a floodplain development permit, and fill and grade permits require a mitigation plan and topographic survey." },
     { question: "What hours can construction run in Houston?", answer: "Chapter 30's construction defense covers work between 7 a.m. and 8 p.m. that stays at or below 85 dB(A) at the receiving residential property line." },
   ],
+  heroImage: {
+    src: "/images/locations/houston-tx-construction-equipment-rental.webp",
+    alt: "Excavator loading a dump truck beside a wheel loader at a detention pond dig on flat open ground in Houston, Texas",
+  },
   guides: [utilityLocatesGuideLink, excavatorSizeGuide, compactionGuideLink, trenchSafetyGuideLink],
 };

@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-11-19 (standard unchanged; Batch 9 + Resource Run 8 heroes shipped, all 7)
+Last updated: 2026-11-20 (standard unchanged; San Antonio, Austin and Houston heroes shipped)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -152,3 +152,13 @@ A first Lancaster attempt was discarded (invented "DEAPSOOT" lettering on a smoo
 Inpainted before encoding (marks filled from adjacent paint): a small triangle logo badge and faint lettering on the high-reach telehandler's rear body panel; brand-style lettering on the Southlake skid steer's side panel plus a logo, lettering and a blue label on the walk-behind trencher's engine shroud; a lettering patch on the trencher guide's mini excavator boom.
 
 The first Southlake and trencher guide images (prominent operators in caps, no hard hats) failed the People rule and were replaced with regenerated images before shipping.
+
+### San Antonio, Austin, Houston (2026-11-20, unattended; generated with GenerateImage, center-cropped 4:3 to 3:2, checked by eye and zoomed for marks)
+
+| Slug | File | Size | Scene | Alt text |
+|---|---|---|---|---|
+| san-antonio | public/images/locations/san-antonio-tx-construction-equipment-rental.webp | 1080x720, 244 KB | Yellow ride-on tracked trencher with chain boom cutting a utility trench through pale caliche, mini excavator by a stack of PVC pipe, live oaks and mesquite, framed houses in the distance, one small distant worker in hard hat and hi-vis | Ride-on trencher cutting a utility trench through pale caliche on a new subdivision lot in San Antonio, Texas |
+| austin | public/images/locations/austin-tx-construction-equipment-rental.webp | 1080x720, 207 KB | Yellow mini excavator at a street cut in an asphalt residential street, cones and striped barricades, plate compactor and bagged base, orange tree-protection fencing around a mature live oak, older bungalows, one tiny distant worker in hi-vis | Mini excavator at a street cut beside a fenced live oak on a residential street of older bungalows in Austin, Texas |
+| houston | public/images/locations/houston-tx-construction-equipment-rental.webp | 1080x720, 114 KB | Yellow excavator loading dark clay spoils into a white dump truck while a wheel loader works a spoil pile at a detention pond dig, concrete outfall structure, flat grassland, distant low warehouses, one small worker in hard hat and hi-vis | Excavator loading a dump truck beside a wheel loader at a detention pond dig on flat open ground in Houston, Texas |
+
+Inpainted before encoding (marks filled from adjacent paint): a small badge above the San Antonio trencher's front window, faint lettering on the San Antonio mini excavator's boom and cab, and a logo-style badge on the Austin plate compactor.
