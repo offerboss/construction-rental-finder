@@ -43,6 +43,9 @@ import {
   mesa,
   tempe,
   fortCollins,
+  sanAntonio,
+  austin,
+  houston,
 } from "./city-content";
 import type { Faq } from "./seo";
 
@@ -206,9 +209,9 @@ export const states: State[] = [
       "Rain and summer heat can shift schedules, so it helps to confirm flexible delivery and pickup windows.",
     cities: cities("texas", [
       { name: "Dallas", slug: "dallas", region: "the Dallas–Fort Worth area", shortDescription: "Dallas is a major North Texas city at the heart of the Dallas–Fort Worth metroplex.", nearbyCities: ["arlington", "irving", "plano", "frisco", "mckinney", "garland", "grand-prairie", "mesquite", "carrollton", "richardson", "denton", "lewisville", "allen", "flower-mound", "mansfield", "north-richland-hills", "rowlett", "euless", "wylie", "desoto", "grapevine", "bedford", "cedar-hill", "burleson", "rockwall", "fort-worth", "little-elm", "haltom-city", "keller", "the-colony", "coppell", "lancaster", "waxahachie", "duncanville", "hurst", "farmers-branch", "midlothian", "cleburne", "southlake", "weatherford", "prosper"] },
-      { name: "Houston", slug: "houston", region: "the Greater Houston area", shortDescription: "Houston is the largest city in Texas, near the Gulf Coast." },
-      { name: "Austin", slug: "austin", region: "Central Texas", shortDescription: "Austin is the Texas state capital, in the heart of Central Texas." },
-      { name: "San Antonio", slug: "san-antonio", region: "the San Antonio area", shortDescription: "San Antonio is one of the largest cities in Texas, in South-Central Texas." },
+      houston,
+      austin,
+      sanAntonio,
       { name: "Fort Worth", slug: "fort-worth", region: "the Dallas–Fort Worth area", shortDescription: "Fort Worth anchors the western side of the Dallas–Fort Worth metroplex.", nearbyCities: ["arlington", "irving", "mansfield", "north-richland-hills", "bedford", "burleson", "dallas", "haltom-city", "keller", "hurst", "cleburne", "southlake", "weatherford"] },
       arlington,
       irving,

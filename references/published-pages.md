@@ -556,3 +556,23 @@ Repeated copy is the shared section chrome ("Local rules and conditions worth ch
 
 ### Word counts (rendered <main>, box build)
 Midlothian 1,676; Cleburne 1,470; Southlake 1,417; Weatherford 1,518; Prosper 1,452. How to choose a trencher 2,302; what size telehandler 1,859. Not padded.
+
+## Friday QA 2026-11-20: San Antonio, Austin, Houston legacy rebuilds
+San Antonio, Austin and Houston moved from the shared simple template to the rich layout (`localIntro` etc. in `city-content.ts`; inline entries in `locations.ts` replaced). No heroes yet (none before either); hero follow-up per hero-image-style.md.
+
+| Page | Before (live): cosine vs closest, Jaccard5, repeated | After (box build) |
+|---|---|---|
+| San Antonio | 0.956 vs Austin, 0.871, 77.9% | 0.372 vs Hurst, 0.031, 3.1% |
+| Austin | 0.956 vs San Antonio, 0.871, 78.5% | 0.355 vs Hurst, 0.034, 3.0% |
+| Houston | 0.955 vs San Antonio, 0.889, 77.7% | 0.323 vs Hurst, 0.032, 3.1% |
+
+Sources:
+- San Antonio: Public Works ROW Permits page (RoWM registration, $50 fee, insurance/bond, SAWS General Contractors Permit, 50-ft/30-day project rule, $750/day violations, sec. 29-142, UECM); ROW Permit Types page (simple vs project permits, KMZ/PIF, lane/sidewalk closure scope); DSD Tree Preservation page; SAWS Aquifer Protection and Evaluation page; TCEQ EAPP; Texas811 / Utilities Code 251. sa.gov returns 403 to plain curl (bot filter) but loads in a browser.
+- Austin: TPW Right-of-Way Permits page (EX per street, daily fees to final restoration, protected streets, PE bore profile, TURP scope and fee basis, DAPCZ/AULCC 25 ft and 300 ft, TCP/TMUTCD/TCM, MMC two weeks, 10:30 p.m.–7 a.m. and 600-ft sand/gravel 7 p.m.–6 a.m. rule, 9-2-21 concrete pour permit, APWA marks); ROW Contractors page (insurance/$10K bond/license table); City Arborist page (19 in Protected, 24 in Heritage species, 30 in public process, not ETJ).
+- Houston: Permitting Center Scheduled Excavation Permit page (scope, 14-day validity, 36x36 sign, Lane Closure Permit first, vault/manhole exception); SCPS help (pavement age/CBD/MTP check, 48-hour notice two business days, Certificate of Restoration, suspension); Roadway and Sidewalk Obstructions page (mobility permit, priced per block per week, up to 10 business days); Obstruction Rules PDF (revised 4-13-11: PE-signed TCP for multi-lane, 5-ft walkway, coordination areas); Floodplain Management Office and Fill & Grade pages; Code ch. 30 sec. 30-16(5).
+
+Conflicts / omissions (flag for Adam):
+- Houston street cut fees: the Permitting Center page lists $219.31 / $156.64 (boring) with a $33.56 admin fee and $31.32/$62.66 extensions; the SCPS fee schedule says effective Jan 1, 2026: $234.99 / $167.84, $33.56 extension, $67.13 steel plate. No street cut fees stated on the page.
+- Houston obstruction fees: the Permitting Center page and the 2011 rules PDF list different per-block rates. Page states only the pricing basis.
+- San Antonio construction hours: City Code sec. 21-52(a)(6) text (elaws copy) says construction "other than during the daytime on week days" is a noise nuisance; DSD Information Bulletin 244 (titled a draft, 2022) lists 7 a.m.–8 p.m. weekdays, 8–8 Saturday, 9–5 Sunday with a waiver process. Adoption not verified; no hours stated. Only sources agree on 80 dBA at the property boundary, also omitted.
+- Houston ch. 30 text verified via secondary copies quoting sec. 30-16(5) (municode blocks the box); wording matches across sources.

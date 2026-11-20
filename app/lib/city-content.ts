@@ -219,6 +219,21 @@ export const sources = {
   prosperGeneralNotes: { label: "Town of Prosper General Construction Notes, rev. June 2020 (PDF)", url: "https://www.prospertx.gov/DocumentCenter/View/892/General-Construction-Notes--Updated-July-2020-PDF" },
   censusProsper: { label: "U.S. Census Bureau QuickFacts: Prosper town, Texas", url: "https://www.census.gov/quickfacts/fact/table/prospertowntexas/POP010220" },
   tshaProsper: { label: "Handbook of Texas: Prosper, TX", url: "https://www.tshaonline.org/handbook/entries/prosper-tx" },
+  saRowPermits: { label: "City of San Antonio Public Works: Right-of-Way (ROW) Permits", url: "https://www.sa.gov/Directory/Departments/PWD/ROW-Permits" },
+  saRowPermitTypes: { label: "City of San Antonio Public Works: ROW Permit Types", url: "https://www.sa.gov/Directory/Departments/PWD/ROW-Permits/Types" },
+  saTreePreservation: { label: "City of San Antonio Development Services: Tree Preservation", url: "https://www.sa.gov/Directory/Departments/DSD/Constructing/Preservation-Conservation/Tree-Preservation" },
+  sawsAquiferProtection: { label: "San Antonio Water System: Aquifer Protection and Evaluation", url: "https://www.saws.org/protecting-our-environment/water-resource-compliance-protection/aquifer_protection/" },
+  tceqEdwardsAquifer: { label: "TCEQ: Edwards Aquifer Protection Program", url: "https://www.tceq.texas.gov/permitting/eapp" },
+  austinRowPermits: { label: "Austin Transportation and Public Works: Right-of-Way Permits", url: "https://www.austintexas.gov/transportation-public-works/right-way-row-permits" },
+  austinRowContractors: { label: "Austin Transportation and Public Works: Right-of-Way Contractors (insurance, bond, license)", url: "https://www.austintexas.gov/transportation-public-works/right-way-contractors" },
+  austinCityArborist: { label: "Austin Development Services: City Arborist (Protected and Heritage trees)", url: "https://www.austintexas.gov/development-services/city-arborist" },
+  houstonStreetCut: { label: "Houston Permitting Center: Scheduled Excavation Permit (Street Cut Permit/Steel Plate)", url: "https://www.houstonpermittingcenter.org/hpwoce1001" },
+  houstonScpsHelp: { label: "Houston Public Works: Street Cut Permit System help", url: "https://geopermit.houstontx.gov/scps2/scpshelp/scpshelp.html" },
+  houstonObstructions: { label: "Houston Permitting Center: Roadway and Sidewalk Obstructions (mobility permit)", url: "https://www.houstonpermittingcenter.org/hpwmp1001" },
+  houstonObstructionRules: { label: "City of Houston Sidewalk and Roadway Obstructions and Impairments Ordinance Rules and Regulations (PDF)", url: "https://www.houstonpermittingcenter.org/media/1236/download?inline=" },
+  houstonFloodplainOffice: { label: "Houston Public Works: Floodplain Management Office", url: "https://www.houstonpermittingcenter.org/office-city-engineer/floodplain-management-office" },
+  houstonFillGrade: { label: "Houston Permitting Center: Fill & Grade permit (HPWFMO1020)", url: "https://www.houstonpermittingcenter.org/hpwfmo1020" },
+  houstonNoiseCode: { label: "Houston Code of Ordinances Ch. 30, Noise and Sound Level Regulation (sec. 30-16)", url: "https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=COOR_CH30NOSOLERE" },
 } satisfies Record<string, SourceLink>;
 
 // Guide links render only once the guide is published in resources.ts.
@@ -3408,4 +3423,231 @@ export const prosper: CityEntry = {
     alt: "Mini excavator on plywood potholing beside a tarped spoil pile in a new Prosper, Texas subdivision",
   },
   guides: [utilityLocatesGuideLink, compactionGuideLink, trencherGuideLink],
+};
+
+// Friday QA 2026-11-20: San Antonio, Austin and Houston rebuilt from the shared
+// launch template onto the rich local-research layout. Each fact is from the linked page.
+export const sanAntonio: CityEntry = {
+  name: "San Antonio",
+  slug: "san-antonio",
+  region: "the San Antonio area",
+  shortDescription: "San Antonio is one of the largest cities in Texas, in South-Central Texas.",
+  metaDescription:
+    "Construction equipment rentals in San Antonio, TX: excavators, trenchers and skid steers, plus City ROW registration, excavation and lane closure permits, SAWS and aquifer rules.",
+  localIntro: [
+    "In San Antonio, digging or closing a lane in a City street runs through Public Works' Right-of-Way Management Division. A contractor's company has to be registered, insured and bonded in the City's RoWM system before it can submit its first permit.",
+    "Parts of Bexar County sit over the Edwards Aquifer Recharge Zone, where SAWS reviews development and building permits under the City's Aquifer Protection Ordinance. Both reviews affect when a machine can start digging.",
+  ],
+  useCaseContext: [
+    "Utility work is sorted by length. Excavation or boring of 49 feet or less is a simple permit with a site plan, while 50 feet or more becomes a project permit that has to be filed at least 30 days before work starts, with a Project Information Form, a KMZ file and a traffic control plan. A trencher or mini excavator booked for a long service run should line up with that 30-day window.",
+    "Water and sewer tie-ins add a second agency. Any company connecting to San Antonio Water System infrastructure uploads the General Contractors Permit issued by SAWS before the City ROW permit can be paid for.",
+    "Site clearing starts with trees. The Development Services Department requires a tree application before any development, and projects that remove trees or disturb vegetation file a Tree Preservation Plan with it, so clearing equipment is best scheduled after that review.",
+  ],
+  featuredEquipment: [
+    { slug: "trencher-rental", reason: "Utility runs that cross the 50-foot line into a City project permit and its 30-day lead time." },
+    { slug: "mini-excavator-rental", reason: "Short point repairs and SAWS tie-ins under a simple excavation permit." },
+    { slug: "skid-steer-rental", reason: "Clearing and grading once the tree application or Tree Preservation Plan is approved." },
+    { slug: "excavator-rental", reason: "Mass excavation on larger subdivision and commercial sites, including those over the Recharge Zone." },
+    { slug: "compactor-rental", reason: "Backfill in City streets, inspected under the Utility Excavation Criteria Manual." },
+    { slug: "concrete-equipment-rental", reason: "Sidewalk, curb, driveway approach and turn lane work under a Lane/Sidewalk Closure Permit." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Register before the first ROW permit",
+      text: "Before submitting any permit request, a company registers in the City's Right of Way Management (RoWM) system, pays the $50 registration fee and meets the insurance and bond requirements: $5 million combined general liability and umbrella, $1 million auto liability, $1 million workers' compensation, and either a $100,000 bond covering unlimited permits or a $10,000 bond per permit address.",
+      sources: [sources.saRowPermits],
+    },
+    {
+      title: "Simple versus project excavation permits",
+      text: "Utility excavation and street boring of 49 feet or less, and non-excavation permits, use the simple permit with site plans and a traffic control plan if traffic is affected. Runs of 50 feet or more, pipe bursting and CIPP manhole work use a project permit billed by a daily tier based on the expected number of days, filed at least 30 days ahead with plans, a Project Information Form and a KMZ file.",
+      sources: [sources.saRowPermitTypes, sources.saRowPermits],
+    },
+    {
+      title: "Lane and sidewalk closures",
+      text: "A Lane/Sidewalk Closure Permit covers temporary full or partial closures, including removing, repairing or installing sidewalks, driveway approaches, curbs and gutters, medians, turn lanes and traffic signals. Its daily fee is calculated from the square footage of the closed area.",
+      sources: [sources.saRowPermitTypes],
+    },
+    {
+      title: "SAWS connections",
+      text: "Companies performing tie-ins to SAWS water or sewer infrastructure must upload the General Contractors Permit issued by SAWS with the ROW permit, and provide it before paying for the permit.",
+      sources: [sources.saRowPermits, sources.saRowPermitTypes],
+    },
+    {
+      title: "Restoration violations",
+      text: "ROW inspectors can assess violations at $750 per day per violation until the City's infrastructure is put back in line with its guidelines. Backfill is governed by City Code sec. 29-142 and the Utility Excavation Criteria Manual.",
+      sources: [sources.saRowPermits],
+    },
+    {
+      title: "Tree application before clearing",
+      text: "A tree application must be submitted before any development of property. Development that removes trees and disturbs vegetation needs a Tree Preservation Plan; in some cases a tree permit or tree affidavit can be used instead. The City also enforces an Oak Wilt Control Ordinance.",
+      sources: [sources.saTreePreservation],
+    },
+    {
+      title: "Edwards Aquifer Recharge Zone",
+      text: "Over the Recharge Zone in Bexar County, SAWS assigns Category 1, 2 or 3 designations, reviews Aquifer Protection Plans for Category 2 and 3 properties, and reviews building permits before release under the Aquifer Protection Ordinance (City Code ch. 34). Water Pollution Abatement Plans are filed with the Texas Commission on Environmental Quality, and SAWS comments on them.",
+      sources: [sources.sawsAquiferProtection, sources.tceqEdwardsAquifer],
+    },
+    {
+      title: "Locates before digging",
+      text: "Public Works directs excavators to Texas811 and SAWS before digging or looking for utilities. Under Texas law, the one-call notice has to go in at least 48 hours ahead, not counting weekends and holidays.",
+      sources: [sources.saRowPermits, sources.texas811, sources.utilitiesCode251],
+    },
+  ],
+  faqs: [
+    { question: "How far ahead do I file a San Antonio excavation permit?", answer: "Excavation of 50 linear feet or more needs a project permit submitted at least 30 days before work starts, with project plans and a Project Information Form. Shorter utility cuts and bores use the simple permit." },
+    { question: "Do I need to register before pulling a San Antonio ROW permit?", answer: "Yes. Register the company in the City's RoWM system, pay the $50 registration fee and have the required insurance and bond on file before submitting a permit." },
+    { question: "What does a SAWS tie-in need?", answer: "Upload the General Contractors Permit issued by SAWS with your City ROW permit; it is required before the permit can be paid for." },
+    { question: "Is there a tree review before site clearing in San Antonio?", answer: "Yes. Submit a tree application before development; projects that remove trees or disturb vegetation also need a Tree Preservation Plan." },
+  ],
+  guides: [utilityLocatesGuideLink, trencherGuideLink, sitePrepGuide, trenchSafetyGuideLink],
+};
+
+export const austin: CityEntry = {
+  name: "Austin",
+  slug: "austin",
+  region: "Central Texas",
+  shortDescription: "Austin is the Texas state capital, in the heart of Central Texas.",
+  metaDescription:
+    "Construction equipment rentals in Austin, TX: excavators, cranes, lifts and loaders, plus City EX and TURP permits, ROW work hours and Protected and Heritage tree rules.",
+  localIntro: [
+    "Austin issues right-of-way permits through Transportation and Public Works and its Austin Build + Connect portal. Any soil disturbance in the ROW needs an Excavation (EX) permit, and above-ground work that closes or barricades the street, such as a crane set for a roof job, needs a Temporary Use of Right-of-Way (TURP) permit.",
+    "Trees are the other early check. The City regulates trees on private property by trunk diameter, and Protected and Heritage trees can stop a clearing job until a permit or variance is in hand.",
+  ],
+  useCaseContext: [
+    "Excavation fees run by the day from the first cut until an inspector approves final restoration, and each street cut needs its own EX permit. That makes quick restoration part of the rental plan: a compactor and a concrete crew ready when the trench is backfilled shorten the billing period.",
+    "Crane and lift work counts as ROW use whenever the machine or its traffic control sits in the street, even if the job is entirely on private property. The TURP fee is based on the active work area, so the application lists the crane's footprint with outriggers extended.",
+    "Material handling has its own clock. Within 600 feet of a residence, church, hospital, hotel or motel, ROW work may not run machines that load or unload sand, rock or gravel between 7 p.m. and 6 a.m.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Utility cuts permitted street by street under separate EX permits." },
+    { slug: "compactor-rental", reason: "Backfill and base work that ends daily ROW usage fees once restoration is approved." },
+    { slug: "boom-lift-rental", reason: "Building repairs where the lift or its traffic control occupies the ROW under a TURP." },
+    { slug: "telehandler-rental", reason: "Upper-floor material lifts planned so the machine stays off the street or under a TURP." },
+    { slug: "wheel-loader-rental", reason: "Aggregate handling that has to stop overnight near homes and other sensitive uses." },
+    { slug: "skid-steer-rental", reason: "Clearing work planned around Protected and Heritage tree root zones." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Excavation (EX) permits",
+      text: "Any excavation in the ROW needs an EX permit, and a separate permit is required for each street cut. Daily ROW usage fees apply from the first cut until an inspector approves final restoration. Protected streets need a Restoration/Paving Plan, and utility crossings may need a bore profile sealed by a Texas Professional Engineer.",
+      sources: [sources.austinRowPermits],
+    },
+    {
+      title: "Temporary Use of Right-of-Way (TURP)",
+      text: "A TURP covers above-ground construction that closes or barricades part of the ROW, and is also required when the work is on private property but the traffic control is placed in the City's ROW. Fees are based on the length and width of the active work area, not the cones and advance signs.",
+      sources: [sources.austinRowPermits],
+    },
+    {
+      title: "Bond, insurance and contractor license",
+      text: "Dumpster, TURP, sidewalk café, driveway/sidewalk and excavation permits all require insurance and a $10,000 bond. Excavation and driveway/sidewalk work also require a ROW Contractor License, issued after the City reviews the bond, insurance, a resolution of authority and an authorized agent form. Subcontractors who affect the ROW must be named on the permit.",
+      sources: [sources.austinRowContractors, sources.austinRowPermits],
+    },
+    {
+      title: "Downtown and large-area coordination",
+      text: "Excavations affecting 25 feet or more inside the Downtown Austin Project Coordination Zone need DAPCZ and Austin Utility Location and Coordination Committee approval, and those affecting 300 feet or more anywhere in the City need AULCC approval.",
+      sources: [sources.austinRowPermits],
+    },
+    {
+      title: "Traffic control",
+      text: "Traffic control must follow the Texas MUTCD and Austin's Transportation Criteria Manual, be set by trained personnel or a barricade company, and be removed after approved work hours. When a signalized intersection is inside the traffic control area, the contractor contacts the Mobility Management Center two weeks before installing devices.",
+      sources: [sources.austinRowPermits],
+    },
+    {
+      title: "ROW work hours and noise",
+      text: "ROW work may not make noise audible to an adjacent business or residence between 10:30 p.m. and 7 a.m., and may not run machines that separate, load or unload sand, rock or gravel within 600 feet of a residence, church, hospital, hotel or motel between 7 p.m. and 6 a.m., except concrete work under a separate non-peak concrete pour permit (City Code sec. 9-2-21).",
+      sources: [sources.austinRowPermits],
+    },
+    {
+      title: "Protected and Heritage trees",
+      text: "Trees 19 inches or more in diameter, measured 4.5 feet above the ground, are Protected and need a permit to remove or impact. Trees of listed species such as oaks, pecans, cedar elms and bald cypress at 24 inches or more are Heritage trees and need a variance, and variances for Heritage trees 30 inches and larger go through a public process. The ordinance applies in the City's full and limited purpose jurisdictions, not the ETJ.",
+      sources: [sources.austinCityArborist],
+    },
+    {
+      title: "Locates",
+      text: "Before excavation in the ROW, underground utilities must be located and marked using the APWA uniform color codes. Texas law requires the one-call notice at least 48 hours before digging, excluding weekends and holidays.",
+      sources: [sources.austinRowPermits, sources.texas811, sources.utilitiesCode251],
+    },
+  ],
+  faqs: [
+    { question: "Do I need a permit to park a crane in an Austin street?", answer: "Yes. Above-ground work that closes or barricades the ROW needs a TURP, with the crane's dimensions with outriggers extended listed as the active work area." },
+    { question: "How many excavation permits does an Austin utility job need?", answer: "One per street cut. Several blocks of the same street can share a permit, but separate streets or an alley each need their own." },
+    { question: "Can I load gravel at night on an Austin ROW job?", answer: "Not within 600 feet of a residence, church, hospital, hotel or motel between 7 p.m. and 6 a.m. Concrete placement may run under a separate non-peak concrete pour permit." },
+    { question: "Which trees stop clearing work in Austin?", answer: "Trees 19 inches or more in diameter need a permit to remove or impact, and Heritage species at 24 inches or more need a variance." },
+  ],
+  guides: [utilityLocatesGuideLink, boomLiftGuide, compactionGuideLink, sitePrepGuide],
+};
+
+export const houston: CityEntry = {
+  name: "Houston",
+  slug: "houston",
+  region: "the Greater Houston area",
+  shortDescription: "Houston is the largest city in Texas, near the Gulf Coast.",
+  metaDescription:
+    "Construction equipment rentals in Houston, TX: excavators, loaders and compactors, plus Street Cut and mobility permits, floodplain fill rules and construction noise hours.",
+  localIntro: [
+    "Houston Public Works handles street cuts through its online Street Cut Permit System, and lane or sidewalk closures through a separate mobility permit. Before filing a cut, the contractor has to know the pavement age, whether the street is in the Central Business District and whether it is on the Major Thoroughfare Plan.",
+    "Flooding shapes the rest. Construction in the 100-year or 500-year floodplain or the floodway needs a floodplain development permit, and grading there is reviewed as excavation and fill.",
+  ],
+  useCaseContext: [
+    "A Scheduled Excavation Permit is valid for up to 14 days, and a 48 Hour Notice to Commence Work goes in two business days before the first cut. Restoration is reported with a Certificate of Restoration; missing it suspends the contractor's ability to file new applications, so the compactor and paving crew are part of closing the job.",
+    "Steel plating is permitted separately. If a trench will be covered with steel plate as a temporary surface, the street cut application routes to a Steel Plate Permit for the number of days the plate stays down.",
+    "On floodplain sites, inspections before construction, before fill and at final may ask for evidence that spoils were removed and placed outside the floodplain, which affects how many trucks and loaders a site needs.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Street cuts under a 14-day Scheduled Excavation Permit." },
+    { slug: "compactor-rental", reason: "Backfill that must pass inspection before a Certificate of Restoration." },
+    { slug: "excavator-rental", reason: "Detention and mitigation excavation on floodplain sites." },
+    { slug: "wheel-loader-rental", reason: "Loading spoils that have to leave the floodplain." },
+    { slug: "skid-steer-rental", reason: "Fine grading to an approved grading and drainage plan." },
+    { slug: "boom-lift-rental", reason: "Facade and building work where closures near the Galleria, Medical Center or light rail need extra coordination." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Street cut permits",
+      text: "Any excavation that cuts, penetrates or bores under paved public way, including sidewalks and drainage, needs a Scheduled Excavation Permit through the Street Cut Permit System. Applicants register, show proof of liability insurance, submit the 48 Hour Notice to Commence Work two business days before excavating, and file a Certificate of Restoration when done. The permit is posted at the site on a sign at least 36 by 36 inches, and a Lane Closure Permit must be in place before excavation begins.",
+      sources: [sources.houstonStreetCut, sources.houstonScpsHelp],
+    },
+    {
+      title: "Before filing a street cut",
+      text: "The pavement age of the street, whether it lies in the Central Business District or on the Major Thoroughfare Plan, and the address and nearest cross street all have to be determined before filing; the SCPS map shows each. Steel plate used as a temporary surface needs its own Steel Plate Permit.",
+      sources: [sources.houstonScpsHelp, sources.houstonStreetCut],
+    },
+    {
+      title: "Mobility permits for lane and sidewalk closures",
+      text: "Obstructing a public roadway or sidewalk is unlawful without a permit. The mobility permit is priced per lane or sidewalk, per block, per week, with higher rates on major thoroughfares and collectors and during peak hours, and processing can take up to 10 business days.",
+      sources: [sources.houstonObstructions],
+    },
+    {
+      title: "Traffic control plans",
+      text: "Under the City's obstruction rules, closing more than one lane may require a traffic control plan signed by a registered professional engineer, while single-lane closures follow the Texas MUTCD without a signed plan. Full sidewalk closures may need a sealed pedestrian plan; partial closures don't if a 5-foot walkway stays open.",
+      sources: [sources.houstonObstructionRules],
+    },
+    {
+      title: "Extra coordination areas",
+      text: "Closures in the Central Business District, the Galleria, METRO light rail and transit corridors, the Texas Medical Center and Greenway Plaza require coordination with other agencies before approval, which can add review time.",
+      sources: [sources.houstonObstructionRules],
+    },
+    {
+      title: "Floodplain development and fill",
+      text: "The Floodplain Management Office issues floodplain development permits for any construction activity in the 500-year floodplain, 100-year floodplain and floodway. Fill and grade permits need a mitigation plan, a topographic survey, a grading and drainage plan and, in a conveyance zone, a conveyance analysis; the approved plans and permit stay on site in public view.",
+      sources: [sources.houstonFloodplainOffice, sources.houstonFillGrade],
+    },
+    {
+      title: "Construction noise",
+      text: "Chapter 30 gives construction, excavation and demolition an affirmative defense only between 7 a.m. and 8 p.m., and only when the sound does not exceed 85 dB(A) at the property line of the residential property receiving it.",
+      sources: [sources.houstonNoiseCode],
+    },
+    {
+      title: "Locates",
+      text: "Texas law requires excavators to give one-call notice at least 48 hours before digging, excluding weekends and holidays. Utilities in existing vaults or conduits reached through a manhole are outside the street cut permit.",
+      sources: [sources.texas811, sources.utilitiesCode251, sources.houstonStreetCut],
+    },
+  ],
+  faqs: [
+    { question: "How long is a Houston street cut permit good for?", answer: "A Scheduled Excavation Permit is valid for up to 14 days. Submit the 48 Hour Notice to Commence Work two business days before excavating, and get a Lane Closure Permit before work starts." },
+    { question: "What happens if I don't file a Certificate of Restoration in Houston?", answer: "It is a Street Cut Ordinance violation, and your ability to submit new applications is suspended until it is corrected." },
+    { question: "Do I need a floodplain permit to grade a Houston site?", answer: "Any construction in the 100-year or 500-year floodplain or the floodway needs a floodplain development permit, and fill and grade permits require a mitigation plan and topographic survey." },
+    { question: "What hours can construction run in Houston?", answer: "Chapter 30's construction defense covers work between 7 a.m. and 8 p.m. that stays at or below 85 dB(A) at the receiving residential property line." },
+  ],
+  guides: [utilityLocatesGuideLink, excavatorSizeGuide, compactionGuideLink, trenchSafetyGuideLink],
 };
