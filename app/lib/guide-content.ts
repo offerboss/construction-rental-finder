@@ -63,6 +63,10 @@ const sources = {
   genieGth844: { label: "Genie GTH-844 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth844_en-us_na_lr.pdf?sfvrsn=c7c55b28_4" },
   genieGth1056: { label: "Genie GTH-1056 telehandler specifications (PDF)", url: "https://www.genielift.com/docs/default-source/product-specifications/telehandlers/en/current/gthspec_gth1056_en-us_na_lr.pdf?sfvrsn=aa12b95_4" },
   osha1400: { label: "OSHA 29 CFR 1926.1400, cranes and derricks in construction: scope", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1400" },
+  osha200: { label: "OSHA 29 CFR 1926.200 (accident prevention signs and tags)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-G/section-1926.200" },
+  osha201: { label: "OSHA 29 CFR 1926.201 (signaling)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-G/section-1926.201" },
+  txdotTmutcd: { label: "TxDOT: Texas Manual on Uniform Traffic Control Devices (2025 TMUTCD, Revision 1)", url: "https://www.txdot.gov/business/resources/traffic-design-standards/tmutcd.html" },
+  tmutcdPart6: { label: "TMUTCD Part 6, Temporary Traffic Control (PDF)", url: "https://www.txdot.gov/content/dam/docs/division/trf/tmutcd/part-6-temporary-traffic-control.pdf" },
 } satisfies Record<string, SourceLink>;
 
 const shared = {
@@ -2466,4 +2470,384 @@ export const telehandlerSizeGuide: Guide = {
     { slug: "boom-lift-rental", reason: "Lifting people for work at height instead of materials." },
   ],
   relatedGuides: ["telehandler-vs-forklift", "how-to-choose-a-boom-lift", "equipment-rental-checklist"],
+};
+
+export const boringVsOpenCutGuide: Guide = {
+  slug: "boring-vs-open-cut",
+  title: "Boring vs Open Cut: How Utility Lines Cross Streets, Driveways and Trees",
+  shortTitle: "Boring vs Open Cut",
+  metaTitle: "Boring vs Open Cut for Utility Crossings",
+  metaDescription:
+    "When DFW cities require a bore instead of an open cut, what each method needs from a rental fleet, and the potholing, pit and restoration rules that apply.",
+  summary:
+    "Which crossings cities make you bore, where open cut still applies, and the equipment, potholing and restoration each method needs.",
+  intro: [
+    "A new water service, sewer lateral, conduit or gas line has to get from one side of a street, driveway or tree root zone to the other. Crews either open cut, trenching across and restoring the surface, or bore, digging a pit on each side and pushing the line underneath.",
+    "Across Dallas–Fort Worth, city right-of-way rules often make that choice before the crew does. This guide covers what each method asks of a rental fleet, the crossings local codes say must be bored, the places where open excavation is still required, and the potholing, pit and restoration rules that apply either way. It covers methods and rules, not prices or bore rig specifications.",
+  ],
+  heroImage: {
+    src: "/images/resources/boring-vs-open-cut.webp",
+    alt: "Mini excavator digging a bore pit beside a concrete driveway while a compact directional drill works across the street",
+  },
+  datePublished: "2026-12-03",
+  dateModified: "2026-12-03",
+  keyTakeaways: [
+    "Several DFW cities require concrete streets and driveways to be bored rather than cut, including Greenville, Cleburne and McKinney; University Park's stated policy is not to cut streets or sidewalks.",
+    "Open cut is still required in some places: Weatherford bars directional boring along City water and sewer mains 12 inches or larger unless the Director of Utilities waives it.",
+    "Expose what you will cross before you bore. OSHA requires the exact location of underground installations once excavation approaches them, and cities such as Greenville and Grapevine spell out where to pothole.",
+    "Impact tools are restricted: Greenville bans missiles and jetting, Grapevine and Prosper ban missiles, and Duncanville prohibits missile or similar impact boring.",
+  ],
+  sections: [
+    {
+      id: "two-methods",
+      heading: "Two Ways Across",
+      blocks: [
+        { type: "p", text: "An open cut is a trench straight across the surface. The pavement is saw cut, the trench is dug, the line is bedded, and the backfill goes back in compacted lifts before the surface is rebuilt. A bore leaves the surface in place: crews dig an entry pit and an exit pit, push or drill the line between them, then backfill the pits." },
+        {
+          type: "columns",
+          columns: [
+            {
+              title: "Open cut",
+              items: [
+                "Concrete saw for pavement and curb",
+                "Mini excavator or [trencher](/equipment/trencher-rental) for the trench",
+                "Rammer or plate [compactor](/equipment/compactor-rental) for lifts",
+                "Concrete or asphalt restoration crew and materials",
+                "Longer lane closure while the street is open",
+              ],
+            },
+            {
+              title: "Bore",
+              items: [
+                "[Mini excavator](/equipment/mini-excavator-rental) for entry and exit pits and potholes",
+                "Directional drill or other trenchless tool, as the city allows",
+                "Locating equipment to track the bore head",
+                "Compactor to backfill the pits",
+                "Smaller work zone, usually at the pits",
+              ],
+            },
+          ],
+        },
+        { type: "p", text: "The choice changes more than the trench. A bore shifts the rental list from a saw and a long dig toward pits, potholes and tracking, and it usually shortens the time a lane is closed. An open cut needs a restoration plan the city will accept, which in some places means full panels, specific materials or a warranty." },
+      ],
+    },
+    {
+      id: "where-cities-require-a-bore",
+      heading: "Where Cities Require a Bore",
+      blocks: [
+        { type: "p", text: "Most of the bore requirements below apply to concrete pavement, newly built streets or protected trees. Check the rule for the city you are working in; exceptions usually take written approval before work starts." },
+        {
+          type: "table",
+          caption: "Bore requirements in DFW right-of-way rules",
+          columns: ["City", "What must be bored", "Related limits"],
+          rows: [
+            ["[Greenville](/locations/texas/greenville)", "Concrete driveways and streets", "Bore spans the street's full planned width; no missiles or jetting"],
+            ["[Cleburne](/locations/texas/cleburne)", "Concrete driveways and streets (Code sec. 157.08)", "No cuts in new or resurfaced asphalt for 60 months, with listed exceptions"],
+            ["[McKinney](/locations/texas/mckinney)", "Concrete driveways and streets", "No cuts in streets built or resurfaced within 36 months"],
+            ["[Grapevine](/locations/texas/grapevine)", "Directional boring is the required method under pavement", "Missiles prohibited; call the City before any pavement cut"],
+            ["[University Park](/locations/texas/university-park)", "City policy is not to cut streets or sidewalks", "A cut needs Public Works approval first"],
+            ["[Colleyville](/locations/texas/colleyville)", "Utilities under a protected tree's critical root zone", "Unless pre-approved; irrigation isn't trenched across the zone"],
+          ],
+          note: "Summarized from each city's rules as cited on its city page. Confirm the current rule and permit conditions before you schedule.",
+        },
+        { type: "p", text: "Some cities rule out the cut instead of requiring a particular method. Cedar Hill's pre-construction packet states that open cutting of public streets is prohibited, and Burleson's ROW application says street cuts are not permitted." },
+      ],
+      sources: [citySources.greenvilleRowPolicy, citySources.cleburneRowCode, citySources.mckinneyRowManual, citySources.grapevineRowNotes, citySources.upRowCode, citySources.colleyvilleForestry, citySources.cedarHillPreCon, citySources.burlesonRowApplication],
+    },
+    {
+      id: "when-open-cut",
+      heading: "When Open Cut Is the Answer",
+      blocks: [
+        { type: "p", text: "Boring isn't always allowed. In [Weatherford](/locations/texas/weatherford), no one may directionally bore longitudinally or vertically with City water and sewer mains 12 inches or larger unless the Director of Utilities waives the rule in writing, so those facilities go in by open excavation. The City's mapping shows where those mains are." },
+        { type: "p", text: "Away from pavement, open cut is often the simplest option. A service or conduit run across a yard or easement is ordinary [trencher](/resources/how-to-choose-a-trencher) work, as long as it stays out of protected root zones and the locates are marked." },
+        { type: "p", text: "Where a street cut is allowed, cities shape how it is made. [Midlothian](/locations/texas/midlothian) wants street cuts perpendicular, requires full-panel, curb-to-curb repair for other cuts, and won't let crews open more trench in the right-of-way than they can backfill before sunset. [Grand Prairie](/locations/texas/grand-prairie) doesn't let street cuts stay open overnight without approval." },
+      ],
+      sources: [citySources.weatherfordRow, citySources.midlothianRow, citySources.grandPrairieFranchisePermit],
+    },
+    {
+      id: "find-what-you-cross",
+      heading: "Find Every Line You Will Cross",
+      blocks: [
+        { type: "p", text: "A bore can't be watched as it advances, so the lines it crosses are exposed first. Texas law requires notice to a one-call center at least 48 hours before excavating, not counting weekends and holidays. Under OSHA 29 CFR 1926.651(b), the estimated location of underground installations is determined before excavation, and once excavation approaches them, their exact location is found by safe and acceptable means." },
+        { type: "p", text: "Some cities locate their own lines outside Texas811: [Colleyville](/locations/texas/colleyville) and [Prosper](/locations/texas/prosper) for City water and sewer, [University Park](/locations/texas/university-park) for water, sewer, traffic signal and fiber, and the Benbrook Water Authority in [Benbrook](/locations/texas/benbrook). City potholing rules go further:" },
+        {
+          type: "list",
+          items: [
+            "Greenville: a test hole at every City water, sanitary sewer and storm main and lateral the bore crosses, with at least 36 inches of separation; a bore within 10 feet of a parallel City line needs that line located at intervals.",
+            "Grapevine: City water, wastewater, drainage and telecom lines potholed at 100-foot intervals and at each crossing, with the contractor supplying the potholing equipment.",
+            "Prosper: pothole all gas crossings and water lines 16 inches and larger before boring, where the inspector can see them.",
+            "Garland and Mesquite: confirm each line's horizontal and vertical location before excavating or boring; Garland names potholing or hand digging.",
+            "Benbrook: new franchise utilities go at least 2 feet below existing public utilities, which only works if those depths are known.",
+          ],
+        },
+        { type: "p", text: "Potholing is mini excavator or vacuum excavation work, so plan it into the schedule before the bore crew arrives. Our [utility locates guide](/resources/utility-locates-before-digging) covers the 811 process in more detail." },
+      ],
+      sources: [citySources.utilitiesCode251, citySources.texas811, sources.osha651, citySources.greenvilleRowPolicy, citySources.grapevineRowNotes, citySources.prosperRowPrecon, citySources.garlandRowDirectives, citySources.mesquiteRow, citySources.benbrookRowPermit],
+    },
+    {
+      id: "pits-tracking-tools",
+      heading: "Bore Pits, Tracking and Tools",
+      blocks: [
+        { type: "p", text: "Pits are where a bore touches the surface, and that is where most city rules land." },
+        {
+          type: "list",
+          items: [
+            "Setbacks: Greenville keeps bore pits at least 5 feet from the roadway so curb, gutter and shoulder aren't undermined.",
+            "Backfill timing: Greenville backfills pits and test holes immediately after use, and University Park backfills bore pits, potholes and trenches in the right-of-way daily.",
+            "Open time: Grand Prairie requires bore pits to be fenced and closed within 48 hours.",
+            "Depth: bores under streets and fire lanes in Prosper are at least 36 inches deep, and Duncanville puts bores at least 36 inches below top of curb.",
+            "Tracking: in Greenville, University Park and Weatherford, the bore gets a paint mark at each stem and its depth at least every other stem as it progresses.",
+            "Voids and damage checks: Greenville pressure grouts voids for the full bore length and can require a camera run of sewer or storm lines within 3 feet of a bore.",
+          ],
+        },
+        { type: "p", text: "Tool limits matter when picking equipment. Greenville bans missiles and jetting, Grapevine and Prosper prohibit missiles, and Duncanville prohibits missile or similar impact boring. Timing rules also apply to bores specifically: Grand Prairie allows no boring of any type on Fridays, University Park limits directional boring to weekdays from 7 a.m. to 6 p.m. unless approved, and Greenville stops boring within 10 feet of a City main by noon Friday." },
+      ],
+      sources: [citySources.greenvilleRowPolicy, citySources.upRowCode, citySources.grandPrairieFranchisePermit, citySources.prosperRowPrecon, citySources.duncanvilleRowInspections, citySources.weatherfordRow, citySources.grapevineRowNotes],
+    },
+    {
+      id: "restoring-an-open-cut",
+      heading: "Restoring an Open Cut",
+      blocks: [
+        { type: "p", text: "An approved cut is only finished when the city accepts the repair. In [Benbrook](/locations/texas/benbrook), the cut and repair follow Items 402 and 504 of the NCTCOG Standard Specifications for Public Works Construction once the Public Services Inspector authorizes the work. Midlothian compacts backfill to 95 percent of standard Proctor and wants final pavement repairs within 7 days on major thoroughfares and 30 days on residential streets, with a two-year warranty. Cleburne's right-of-way work carries a two-year maintenance period." },
+        { type: "p", text: "Density testing is common. University Park's ROW permit has the contractor verify that backfill densities were met, and McKinney compacts right-of-way backfill in lifts of 8 inches or less to at least 95 percent of Standard Proctor. Our [compaction guide](/resources/choosing-compaction-equipment) covers matching the compactor to the lift, and the [concrete equipment guide](/resources/choosing-concrete-equipment) covers saws and pavement repair." },
+      ],
+      sources: [citySources.benbrookDesignStandards, citySources.midlothianRow, citySources.cleburneRowCode, citySources.upRowPermit, citySources.mckinneyRowManual],
+    },
+    {
+      id: "trees-and-yards",
+      heading: "Yards, Easements and Tree Roots",
+      blocks: [
+        { type: "p", text: "Tree rules often decide the method on residential lots. Colleyville sizes a preserved tree's critical root zone at one foot of radius per inch of trunk diameter, bars digging inside it, and bores utilities underneath unless an alternative is pre-approved. McKinney fences protected trees 12 inches outside the drip line with no equipment or materials inside, and Southlake requires drip-line fencing before grading or construction begins." },
+        { type: "p", text: "In practice that means routing a trencher around fenced zones, keeping mini excavators and loaders outside them, and setting bore pits beyond the fence when a line has to pass under a tree." },
+      ],
+      sources: [citySources.colleyvilleForestry, citySources.mckinneyRowManual, citySources.southlakeCommercialGuidelines],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Read the city's right-of-way rules for bore requirements, banned tools, depth minimums and Friday or holiday limits.",
+            "Mark the route and request locates from Texas811 and from any city or water authority that locates its own lines.",
+            "List every crossing and plan a pothole or test hole at each one the city requires.",
+            "Size the mini excavator for the pits and potholes, and add a compactor for daily or immediate backfill.",
+            "If a cut is allowed, line up the saw, the backfill compaction and the restoration the city will inspect.",
+            "Check the lane closure window, since a bore pit or cut in the street needs traffic control. See our [lane closure guide](/resources/lane-closures-and-traffic-control).",
+          ],
+        },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "Do I have to bore under a driveway in DFW?", answer: "Often, if it is concrete. Greenville, Cleburne and McKinney require concrete driveways and streets to be bored, and University Park's policy is not to cut streets or sidewalks. Check the rules for the city you are working in." },
+    { question: "What equipment does a bore need besides the drill?", answer: "A mini excavator for the entry and exit pits and any potholes, a compactor to backfill the pits, and locating equipment to track the bore head. Some cities also require marks at every stem." },
+    { question: "Can I use a missile to bore under a sidewalk?", answer: "Not everywhere. Greenville bans missiles and jetting, Grapevine and Prosper prohibit missiles, and Duncanville prohibits missile or similar impact boring." },
+    { question: "Why do cities require potholing before a bore?", answer: "A bore can't be seen as it advances, so the lines it crosses are exposed first to confirm their location and depth. OSHA also requires the exact location of underground installations once excavation approaches them." },
+  ],
+  relatedEquipment: [
+    { slug: "mini-excavator-rental", reason: "Bore pits, potholes and test holes at each crossing." },
+    { slug: "trencher-rental", reason: "Open-cut runs in yards and easements where cutting is allowed." },
+    { slug: "concrete-equipment-rental", reason: "Saw cuts and pavement repair when a city approves an open cut." },
+    { slug: "compactor-rental", reason: "Backfilling bore pits and open-cut trenches in lifts." },
+  ],
+  relatedGuides: ["utility-locates-before-digging", "how-to-choose-a-trencher", "lane-closures-and-traffic-control"],
+};
+
+export const laneClosureGuide: Guide = {
+  slug: "lane-closures-and-traffic-control",
+  title: "Lane Closures and Traffic Control for Equipment Work in the Street",
+  shortTitle: "Lane Closures and Traffic Control",
+  metaTitle: "Lane Closures and Traffic Control for Street Work",
+  metaDescription:
+    "How Texas MUTCD Part 6 and DFW city rules shape a lane closure for equipment work: traffic control plans, taper lengths, closure windows, pedestrians and flaggers.",
+  summary:
+    "What a traffic control plan covers, how long tapers run, when DFW cities allow closures, and the apparel and flagger rules for street work.",
+  intro: [
+    "Any rental that works in or beside a street, from a mini excavator on a bore pit to a boom lift on a storefront, needs a plan for traffic. In Texas, the rules come from Part 6 of the Texas Manual on Uniform Traffic Control Devices (TMUTCD), which OSHA also points to for signs, devices and flaggers on construction sites.",
+    "On top of that, cities set their own permit steps and closure windows. This guide explains the parts of Part 6 that shape an equipment job, compares closure rules across DFW cities, and lists what to settle before the machine is delivered. It is a planning overview, not a substitute for a site-specific plan.",
+  ],
+  heroImage: {
+    src: "/images/resources/lane-closures-and-traffic-control.webp",
+    alt: "Cones and a trailer-mounted arrow board closing one lane beside a skid steer working at a curb on a suburban arterial",
+  },
+  datePublished: "2026-12-03",
+  dateModified: "2026-12-03",
+  keyTakeaways: [
+    "OSHA requires construction traffic control signs and devices, and flagging, to follow Part VI of the MUTCD; in Texas that is TMUTCD Part 6. The 2025 TMUTCD Revision 1 took effect Nov. 18, 2026.",
+    "A merging taper at 35 mph with a 12-foot offset is at least 245 feet under Table 6B-4A; at 45 mph it is 540 feet.",
+    "City windows differ: Sachse, University Park, Frisco and Richardson allow closures from 9 a.m. to 3:30 p.m., Southlake from 9 a.m. to 3 p.m., and Greenville and McKinney cap major-thoroughfare closures at two hours per daylight period.",
+    "Workers in a temporary traffic control zone wear Class 2 or 3 high-visibility apparel, and Class 3 is recommended for flaggers at night.",
+  ],
+  sections: [
+    {
+      id: "which-rules-apply",
+      heading: "Which Rules Apply",
+      blocks: [
+        { type: "p", text: "OSHA's construction standards tie street work to the MUTCD. Under 29 CFR 1926.200(g)(2), construction traffic control signs and devices conform to Part VI of the MUTCD, and under 1926.201(a), flagging signals and flagger garments follow Part VI as well. In excavations, 1926.651(d) requires employees exposed to public vehicular traffic to wear warning vests or other high-visibility garments." },
+        { type: "p", text: "Texas publishes its own version. TxDOT says the 2025 TMUTCD Revision 1 became effective on Nov. 18, 2026, and stays in force until a new edition is adopted. City permits then layer on their own requirements: who prepares the plan, how far ahead it is due, and which hours a lane may be closed." },
+      ],
+      sources: [sources.osha200, sources.osha201, sources.osha651, sources.txdotTmutcd],
+    },
+    {
+      id: "traffic-control-plans",
+      heading: "The Traffic Control Plan",
+      blocks: [
+        { type: "p", text: "TMUTCD Section 6B.01 describes a temporary traffic control (TTC) plan as the measures used to move road users through a work zone. Plans range from detailed drawings to references to the manual's typical applications, and the level of detail depends on how complex the situation is. The manual recommends a plan for any planned activity that affects road users, including minor maintenance and utility work, prepared by people trained in TTC principles." },
+        { type: "p", text: "DFW cities often ask for more than a typical drawing:" },
+        {
+          type: "list",
+          items: [
+            "[Greenville](/locations/texas/greenville): a closure permit application at least five days ahead, with a barricading layout and a traffic control plan sealed by a professional engineer.",
+            "[Sachse](/locations/texas/sachse): a site-specific plan sealed by a Texas professional engineer at least 10 business days before work on a City street.",
+            "[Cedar Hill](/locations/texas/cedar-hill) and [DeSoto](/locations/texas/desoto): plans signed and sealed by a Texas professional engineer with the ROW application.",
+            "[Plano](/locations/texas/plano): a plan when work is within 12 inches of a sidewalk, 2 feet of a road posted 40 mph or less or 6 feet of a faster road, or when it detours traffic.",
+            "[Lancaster](/locations/texas/lancaster): a TMUTCD plan when working closer than 36 inches to the edge of pavement or back of curb.",
+            "[Weatherford](/locations/texas/weatherford): an approved TMUTCD plan for work that blocks a street, alley or sidewalk for more than two hours.",
+          ],
+        },
+      ],
+      sources: [sources.tmutcdPart6, citySources.greenvilleStreetClosings, citySources.sachseConstructionDetails, citySources.cedarHillPreCon, citySources.desotoRowApplication, citySources.planoTcp, citySources.lancasterRowInfo, citySources.weatherfordRow],
+    },
+    {
+      id: "zone-and-tapers",
+      heading: "Zone Areas and Taper Lengths",
+      blocks: [
+        { type: "p", text: "Part 6 divides a work zone into four areas: an advance warning area that tells drivers what is ahead, a transition area where tapers move traffic out of its normal path, the activity area where the work, equipment and buffer space sit, and a termination area that returns traffic to normal. The equipment's footprint, with its swing radius and any outriggers, has to fit in the activity area." },
+        {
+          type: "table",
+          caption: "Taper types (TMUTCD Table 6B-3)",
+          columns: ["Taper", "Length"],
+          rows: [
+            ["Merging taper", "At least L"],
+            ["Shifting taper", "At least 0.5 L"],
+            ["Shoulder taper", "At least 0.33 L"],
+            ["One-lane, two-way traffic taper", "50 ft minimum, 100 ft maximum"],
+            ["Downstream taper", "50 ft minimum, 100 ft maximum"],
+          ],
+        },
+        {
+          type: "table",
+          caption: "Merging taper lengths and device spacing at urban speeds (TMUTCD Table 6B-4A)",
+          columns: ["Posted speed", "10 ft offset", "11 ft offset", "12 ft offset", "Spacing on taper", "Spacing on tangent"],
+          rows: [
+            ["30 mph", "150 ft", "165 ft", "180 ft", "30 ft", "60 ft"],
+            ["35 mph", "205 ft", "225 ft", "245 ft", "35 ft", "70 ft"],
+            ["40 mph", "265 ft", "295 ft", "320 ft", "40 ft", "80 ft"],
+            ["45 mph", "450 ft", "495 ft", "540 ft", "45 ft", "90 ft"],
+          ],
+          note: "L = WS²/60 at 40 mph and below and L = WS at 45 mph and above, where W is the offset width in feet and S is the posted speed in mph. Spacings are suggested maximums for channelizing devices; taper lengths are rounded.",
+        },
+        { type: "p", text: "The jump at 45 mph matters on suburban arterials. Closing a 12-foot lane on a 45 mph road takes a 540-foot merging taper before the work space, which can be longer than the work itself, so sidewalk access, driveways and side streets inside that distance need to be part of the plan." },
+      ],
+      sources: [sources.tmutcdPart6],
+    },
+    {
+      id: "work-duration",
+      heading: "Work Duration Changes the Setup",
+      blocks: [
+        { type: "p", text: "Section 6N.01 sorts work into five durations, and the category drives which devices are used." },
+        {
+          type: "list",
+          items: [
+            "Long-term stationary: more than 3 days at a location. Retroreflective or illuminated devices are required because the zone stays up overnight.",
+            "Intermediate-term stationary: more than one daylight period up to 3 days, or night work lasting more than an hour. Retroreflective or illuminated devices are required here too.",
+            "Short-term stationary: daytime work at one location for more than an hour within a single daylight period. The manual notes that most maintenance and utility operations fall here.",
+            "Short duration: work at a location for up to an hour.",
+            "Mobile: work that moves continuously or stops for up to about 15 minutes.",
+          ],
+        },
+        { type: "p", text: "A one-day service repair with a mini excavator is usually short-term stationary. A bore pit left overnight, or a trench that stays open for a week, moves into the longer categories, along with the devices, lighting and plates or fencing the city requires for open excavations." },
+      ],
+      sources: [sources.tmutcdPart6],
+    },
+    {
+      id: "city-closure-windows",
+      heading: "City Closure Windows",
+      blocks: [
+        { type: "p", text: "Most DFW cities keep closures out of the morning and evening peaks, and some add school-zone and Friday limits. Book deliveries and pickups inside the window, since a lowboy unloading in a live lane is part of the closure." },
+        {
+          type: "table",
+          caption: "Lane closure windows in DFW right-of-way rules",
+          columns: ["City", "Closure window", "Other limits"],
+          rows: [
+            ["[Sachse](/locations/texas/sachse)", "9 a.m. to 3:30 p.m. weekdays", "Not during school zone times; arrow boards for arterial closures into the night"],
+            ["[University Park](/locations/texas/university-park)", "9 a.m. to 3:30 p.m. on major thoroughfares", "Arrow boards and 36-inch cones"],
+            ["[Frisco](/locations/texas/frisco)", "9 a.m. to 3:30 p.m. weekdays", "Request 48 hours ahead; 24 hours' notice to police and fire"],
+            ["[Richardson](/locations/texas/richardson)", "9 a.m. to 3:30 p.m.", "Detailed TMUTCD plan for lane or sidewalk closures"],
+            ["[Coppell](/locations/texas/coppell)", "9:30 a.m. to 3:30 p.m.", "Flashing arrow board"],
+            ["[Southlake](/locations/texas/southlake)", "9 a.m. to 3 p.m.", "At least two business days' notice"],
+            ["[Plano](/locations/texas/plano)", "9 a.m. to 4 p.m.", "Contact Public Works 48 hours ahead"],
+            ["[Weatherford](/locations/texas/weatherford)", "9 a.m. to 6 p.m. on major thoroughfares", "May need arrow boards"],
+            ["[Bedford](/locations/texas/bedford)", "After 8:30 a.m., before 4 p.m. on major thoroughfares", "No longer than four hours unless the permit says otherwise"],
+            ["[Mesquite](/locations/texas/mesquite)", "8:30 a.m. to 4 p.m. on major thoroughfares", "Unless the City approves otherwise"],
+            ["[Garland](/locations/texas/garland)", "After 8 a.m., before 4 p.m. off residential streets", "None in school zones; closures end at noon Friday"],
+            ["[Midlothian](/locations/texas/midlothian)", "Not 6:30 to 9 a.m. or 3:30 to 7 p.m. weekdays on thoroughfares", "Every roadway reopens by sunset"],
+            ["[Greenville](/locations/texas/greenville) and [McKinney](/locations/texas/mckinney)", "Two hours per daylight period on major thoroughfares", "No interference near schools 6 to 9 a.m. and 3 to 6 p.m. on school days"],
+          ],
+          note: "Summarized from each city's rules as cited on its city page. Most windows can be changed only with the city's written approval.",
+        },
+      ],
+      sources: [citySources.sachseConstructionDetails, citySources.upRowCode, citySources.friscoGeneralNotes, citySources.friscoRowOrdinance, citySources.richardsonRow, citySources.coppellRowPermit, citySources.southlakeRowPermit, citySources.planoTcp, citySources.weatherfordRow, citySources.bedfordRowOrdinance, citySources.mesquiteRow, citySources.garlandRowChecklist, citySources.midlothianRow, citySources.greenvilleRowPolicy, citySources.mckinneyRowManual],
+    },
+    {
+      id: "pedestrians",
+      heading: "Sidewalks and Pedestrians",
+      blocks: [
+        { type: "p", text: "Section 6C.02 requires adequate pedestrian access and walkways whenever a TTC zone affects pedestrian movement, and recommends advising users before a sidewalk closes. Pedestrians shouldn't be routed into conflicts with vehicles, equipment or the work itself, and the alternate path should replicate the existing sidewalk as closely as practical. For short work that crews attend, pedestrians may be held briefly while equipment moves out of the way." },
+        { type: "p", text: "Cities add their own limits. Sachse requires developments within half a mile of a school to build temporary sidewalks connecting to the school site, Plano requires a plan for work within 12 inches of a sidewalk, and University Park bars construction fences from public walks." },
+      ],
+      sources: [sources.tmutcdPart6, citySources.sachseConstructionDetails, citySources.planoTcp, citySources.upJobSite],
+    },
+    {
+      id: "staging",
+      heading: "Equipment and Materials in the Street",
+      blocks: [
+        { type: "p", text: "Where the machine and its spoil sit is part of traffic control. Greenville can require equipment, materials and dirt to stay out of traffic lanes and excavations to be covered or filled during peak periods or at night. Sachse doesn't allow stockpiling or staging in the right-of-way without authorization, University Park bars deliveries that block lanes or alleys, and Duncanville keeps dirt and debris off traveled lanes and hauls excavated material away the same day." },
+        { type: "p", text: "Plan the footprint of the rental itself. A [boom lift](/equipment/boom-lift-rental) with its outriggers or a [mini excavator](/equipment/mini-excavator-rental) with its tail swing needs room inside the activity area, and a [skid steer](/equipment/skid-steer-rental) moving spoil adds trips across the buffer." },
+      ],
+      sources: [citySources.greenvilleStreetClosings, citySources.sachseConstructionDetails, citySources.upJobSite, citySources.duncanvilleRowInspections],
+    },
+    {
+      id: "apparel-and-flaggers",
+      heading: "High-Visibility Apparel and Flaggers",
+      blocks: [
+        { type: "p", text: "Under Section 6C.05, all workers within the right-of-way who are inside the TTC zone wear high-visibility apparel meeting Performance Class 2 or 3 of ANSI/ISEA 107-2015, day or night, with the class chosen by a person the employer makes responsible for worker safety. For flaggers working at night, the manual recommends Class 3." },
+        { type: "p", text: "Section 6D.01 recommends that flaggers be trained in traffic control and public contact, and be able to communicate clearly, move quickly out of danger, control paddles and flags, apply traffic control practices under stress, and warn workers of dangerous traffic in time. The STOP/SLOW paddle is the preferred hand-signaling device." },
+      ],
+      sources: [sources.tmutcdPart6, sources.osha201],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Confirm the posted speed and lane width, then size the taper and device spacing from Table 6B-4A.",
+            "Find out who must prepare the plan, how far ahead it is due, and whether it needs a professional engineer's seal.",
+            "Schedule delivery, work and pickup inside the city's closure window, with school-zone and Friday limits in mind.",
+            "Decide the work duration category and whether the zone stays up overnight.",
+            "Plan the pedestrian route and where spoil and materials will sit off the traveled lanes.",
+            "Line up arrow boards, cones, barricades and apparel, along with trained flaggers if the plan uses them.",
+          ],
+        },
+        { type: "p", text: "For street crossings, our [boring vs open cut guide](/resources/boring-vs-open-cut) covers how the method changes the work zone." },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "How long is a taper for a lane closure on a 40 mph street?", answer: "Under TMUTCD Table 6B-4A, a merging taper on a 40 mph road is 265, 295 or 320 feet for a 10, 11 or 12-foot offset, with channelizing devices about 40 feet apart on the taper." },
+    { question: "When can I close a lane in DFW?", answer: "It depends on the city. Sachse, University Park, Frisco and Richardson allow 9 a.m. to 3:30 p.m., Southlake 9 a.m. to 3 p.m. and Plano 9 a.m. to 4 p.m.; Greenville and McKinney cap major-thoroughfare closures at two hours." },
+    { question: "Does a traffic control plan need an engineer's seal?", answer: "Some cities require it. Greenville, Sachse, Cedar Hill and DeSoto ask for plans sealed by a professional engineer, while others accept plans based on TMUTCD typical applications." },
+    { question: "What vest class do street crews need in Texas?", answer: "TMUTCD Section 6C.05 requires Class 2 or 3 high-visibility apparel for workers in the right-of-way inside the work zone, and recommends Class 3 for flaggers at night." },
+  ],
+  relatedEquipment: [
+    { slug: "mini-excavator-rental", reason: "Pits and service repairs that fit a single closure window." },
+    { slug: "skid-steer-rental", reason: "Moving spoil and materials off the traveled lanes." },
+    { slug: "concrete-equipment-rental", reason: "Street and curb repairs that need a lane closed while they cure." },
+    { slug: "boom-lift-rental", reason: "Work at height over a sidewalk or travel lane." },
+  ],
+  relatedGuides: ["boring-vs-open-cut", "utility-locates-before-digging", "trench-safety-basics"],
 };

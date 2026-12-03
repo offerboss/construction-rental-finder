@@ -120,6 +120,11 @@ export const cityPageRegions: Record<string, RegionSlug> = {
   "texas/southlake": "dfw-metro",
   "texas/weatherford": "dfw-metro",
   "texas/prosper": "dfw-metro",
+  "texas/greenville": "dfw-metro",
+  "texas/sachse": "dfw-metro",
+  "texas/colleyville": "dfw-metro",
+  "texas/university-park": "dfw-metro",
+  "texas/benbrook": "dfw-metro",
 };
 
 export function getRegion(slug: string) {

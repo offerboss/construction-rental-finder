@@ -234,6 +234,39 @@ export const sources = {
   houstonFloodplainOffice: { label: "Houston Public Works: Floodplain Management Office", url: "https://www.houstonpermittingcenter.org/office-city-engineer/floodplain-management-office" },
   houstonFillGrade: { label: "Houston Permitting Center: Fill & Grade permit (HPWFMO1020)", url: "https://www.houstonpermittingcenter.org/hpwfmo1020" },
   houstonNoiseCode: { label: "Houston Code of Ordinances Ch. 30, Noise and Sound Level Regulation (sec. 30-16)", url: "https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=COOR_CH30NOSOLERE" },
+  tshaGreenville: { label: "Handbook of Texas: Greenville, TX (Hunt County)", url: "https://www.tshaonline.org/handbook/entries/greenville-tx-hunt-county" },
+  censusGreenville: { label: "U.S. Census Bureau QuickFacts: Greenville city, Texas", url: "https://www.census.gov/quickfacts/fact/table/greenvillecitytexas/POP010220" },
+  greenvilleRowPolicy: { label: "City of Greenville ROW Construction Policy, v1.0, Aug. 2026 (PDF)", url: "https://www.greenvilletx.gov/DocumentCenter/View/29450/ROW-Construction-Policy" },
+  greenvilleStreetClosings: { label: "Greenville City Code Art. 22.09, Street Closings and Barricades", url: "https://ecode360.com/39598594" },
+  tshaSachse: { label: "Handbook of Texas: Sachse, TX", url: "https://www.tshaonline.org/handbook/entries/sachse-tx" },
+  censusSachse: { label: "U.S. Census Bureau QuickFacts: Sachse city, Texas", url: "https://www.census.gov/quickfacts/fact/table/sachsecitytexas/POP010220" },
+  sachseRowPacket: { label: "City of Sachse ROW permit packet (PDF)", url: "https://www.cityofsachse.com/DocumentCenter/View/3908/ROW-Packet" },
+  sachseConstructionDetails: { label: "City of Sachse Standard Construction Details, general notes (PDF)", url: "https://www.cityofsachse.com/DocumentCenter/View/11450/City-of-Sachse---Standard-Construction-Details" },
+  sachseDesignManual: { label: "City of Sachse Engineering Design Manual 2026 (PDF)", url: "https://www.cityofsachse.com/DocumentCenter/View/12610/Engineering-Design-Manual-2026" },
+  sachseNoise: { label: "Sachse City Code Ch. 6, noise provisions", url: "https://ecode360.com/39969238" },
+  tshaColleyville: { label: "Handbook of Texas: Colleyville, TX", url: "https://www.tshaonline.org/handbook/entries/colleyville-tx" },
+  censusColleyville: { label: "U.S. Census Bureau QuickFacts: Colleyville city, Texas", url: "https://www.census.gov/quickfacts/fact/table/colleyvillecitytexas/POP010220" },
+  colleyvilleRow: { label: "City of Colleyville: Public Right-of-Way", url: "https://www.colleyville.com/367/Public-Right-of-Way" },
+  colleyvilleRowTutorial: { label: "City of Colleyville tutorial for contractors working in the right-of-way (PDF)", url: "https://www.colleyville.com/DocumentCenter/View/673/Tutorial-for-Contractors-Working-in-the-Right-of-Way-PDF" },
+  colleyvilleDwelling: { label: "City of Colleyville New Dwelling Guidelines 2025 (PDF)", url: "https://www.colleyville.com/DocumentCenter/View/242/New-Dwelling-Guidelines-2025-PDF" },
+  colleyvilleForestry: { label: "City of Colleyville Urban Forestry Review Packet (PDF)", url: "https://www.colleyville.com/DocumentCenter/View/418/Urban-Forestry-Review-Packet-PDF" },
+  colleyvilleDemolition: { label: "City of Colleyville Demolition Guidelines 2025 (PDF)", url: "https://www.colleyville.com/DocumentCenter/View/230/Demolition-Guidelines-2025-PDF" },
+  colleyvilleFees: { label: "City of Colleyville permit fees (PDF)", url: "https://www.colleyville.com/DocumentCenter/View/146/Permit-Fees-PDF" },
+  tshaUniversityPark: { label: "Handbook of Texas: University Park, TX", url: "https://www.tshaonline.org/handbook/entries/university-park-tx" },
+  censusUniversityPark: { label: "U.S. Census Bureau QuickFacts: University Park city, Texas", url: "https://www.census.gov/quickfacts/fact/table/universityparkcitytexas/POP010220" },
+  upJobSite: { label: "City of University Park: Job Site Rules", url: "https://www.uptexas.org/172/Job-Site-Rules" },
+  upBuildingPermits: { label: "City of University Park: Building Permits", url: "https://www.uptexas.org/164/Building-Permits" },
+  upDemolition: { label: "City of University Park Demolition Requirements (PDF)", url: "https://www.uptexas.org/DocumentCenter/View/120/Demolition-Requirements-PDF" },
+  upRowCode: { label: "University Park Code Sec. 3.14.081 to 3.14.089, right-of-way construction", url: "https://ecode360.com/40047105" },
+  upRowPermit: { label: "City of University Park ROW permit application, 2025 (PDF)", url: "https://www.uptexas.org/DocumentCenter/View/2854/UP-ROW-Permit-Application-2025" },
+  upCallBeforeYouDig: { label: "City of University Park: Call Before You Dig", url: "https://www.uptexas.org/214/Call-Before-You-Dig" },
+  tshaBenbrook: { label: "Handbook of Texas: Benbrook, TX", url: "https://www.tshaonline.org/handbook/entries/benbrook-tx" },
+  censusBenbrook: { label: "U.S. Census Bureau QuickFacts: Benbrook city, Texas", url: "https://www.census.gov/quickfacts/fact/table/benbrookcitytexas/POP010220" },
+  benbrookHours: { label: "City of Benbrook: Construction Hours", url: "https://www.benbrook-tx.gov/783/Construction-Hours" },
+  benbrookRowPermit: { label: "City of Benbrook ROW excavation permit application (PDF)", url: "https://www.benbrook-tx.gov/DocumentCenter/View/5995/ROW-PERMIT-Application-082017" },
+  benbrookDesignStandards: { label: "City of Benbrook Design Standards and Criteria (PDF)", url: "https://www.benbrook-tx.gov/DocumentCenter/View/14/Design_Standards_and_Criteria" },
+  benbrookIswm: { label: "City of Benbrook iSWM Criteria Manual, Oct. 2026 (PDF)", url: "https://www.benbrook-tx.gov/DocumentCenter/View/10491/iSWM-Criteria-Manual" },
+  benbrookPlanReview: { label: "City of Benbrook: Engineering Plan Review, private projects", url: "https://www.benbrook-tx.gov/756/Engineering-Plan-Review---Private-Projec" },
 } satisfies Record<string, SourceLink>;
 
 // Guide links render only once the guide is published in resources.ts.
@@ -425,7 +458,7 @@ export const irving: CityEntry = {
     { question: "Do I need to call 811 for yard and dock work in Irving?", answer: "Yes, if you'll dig, trench or set anything below grade. Texas law requires notice to a one-call center no later than 48 hours before excavation, not counting weekends and holidays, and no earlier than 14 days before. Texas811 takes requests by phone at 811 or online." },
     { question: "Can I get a lift into a finished office or retail space?", answer: "Usually, with the right machine. Ask for an electric slab scissor or compact boom with non-marking tires, check door widths, ramp or elevator limits and floor load ratings, and plan delivery around tenant hours." },
   ],
-  nearbyCities: ["arlington", "grand-prairie", "carrollton", "euless", "grapevine", "coppell", "farmers-branch", "fort-worth", "dallas"],
+  nearbyCities: ["arlington", "grand-prairie", "carrollton", "euless", "grapevine", "coppell", "farmers-branch", "university-park", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/irving-tx-construction-equipment-rental.webp",
     alt: "Telehandler and forklift moving pallets in the gravel yard of a new tilt-wall warehouse in Irving, Texas",
@@ -497,7 +530,7 @@ export const plano: CityEntry = {
     { question: "How does clay soil affect equipment in Plano-area projects?", answer: "Expansive clay like Houston Black is very hard when dry and sticky when wet. Rubber tracks keep traction better than tires on soft ground, ground mats protect drives and lawns, and padfoot rollers are a common choice for compacting clay fill." },
     { question: "Should I rent a mini excavator or a full-size excavator for a teardown?", answer: "For most residential teardowns, utility tie-ins and footing work, a mini excavator fits the lot and leaves less surface damage. A larger excavator makes sense for commercial demolition or deep cuts where there's room to stage it and load trucks. Share the depth, access width and what has to be hauled off." },
   ],
-  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "dallas"],
+  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "sachse", "dallas"],
   heroImage: {
     src: "/images/locations/plano-tx-construction-equipment-rental.webp",
     alt: "Mini excavator digging a footing trench beside a compact track loader on an infill lot between homes in Plano, Texas",
@@ -713,7 +746,7 @@ export const garland: CityEntry = {
     { question: "What hours can I work next to homes in Garland?", answer: "Garland's building code amendments allow outside work adjacent to occupied homes or apartments from 7 a.m. to 8 p.m., seven days a week. Right-of-way work has its own limits on lane closures and holidays, so check your permit as well." },
     { question: "What equipment suits converting an older industrial building in Garland?", answer: "Plan for material handling and work at height first: a forklift or telehandler for materials, electric scissor lifts for ceilings and overhead systems, and concrete saws and a mini excavator if new utilities go under the slab. Measure door openings and check the floor before choosing machine sizes." },
   ],
-  nearbyCities: ["richardson", "mesquite", "rowlett", "wylie", "rockwall", "dallas"],
+  nearbyCities: ["richardson", "mesquite", "rowlett", "wylie", "rockwall", "sachse", "dallas"],
   heroImage: {
     src: "/images/locations/garland-tx-construction-equipment-rental.webp",
     alt: "Forklift carrying a pallet beside a scissor lift at the open warehouse bay of an older masonry building in Garland, Texas",
@@ -1001,7 +1034,7 @@ export const richardson: CityEntry = {
     { question: "Can I work on a Saturday near homes in Richardson?", answer: "Within a residential district or 300 feet of an occupied home, weekend construction violates the City's noise ordinance if it exceeds the octave-band noise limits in the zoning ordinance. Quiet interior work may stay within them, but plan loud exterior work, demolition and excavation for weekdays between 7 a.m. and 6 p.m." },
     { question: "Which lift should I rent for an office renovation in Richardson?", answer: "For interior ceilings and systems on a finished floor, an electric slab scissor lift with non-marking tires is usually the fit. For facades, windows and roof edges, an articulating boom lift reaches up and over landscaping and entries. Check door widths, floor load limits and overhead lines before you book." },
   ],
-  nearbyCities: ["plano", "garland", "dallas"],
+  nearbyCities: ["plano", "garland", "sachse", "university-park", "dallas"],
   heroImage: {
     src: "/images/locations/richardson-tx-construction-equipment-rental.webp",
     alt: "Articulating boom lift behind safety cones at a glass office building at golden hour in Richardson, Texas",
@@ -1356,7 +1389,7 @@ export const mansfield: CityEntry = {
     { question: "What equipment suits a new Mansfield subdivision?", answer: "Early phases usually need excavators, wheel loaders or skid steers, trenchers and rollers. Telehandlers and boom lifts arrive when framing and exterior finishes start. Share pad size, soil report and schedule with the provider." },
     { question: "Where is industrial construction concentrated in Mansfield?", answer: "The 2012 Land Use Plan places most industrial land south of downtown along S. Main Street and notes remaining industrial acreage whose readiness depends on water and sewer infrastructure. Confirm current zoning and utilities with the City before planning heavy equipment." },
   ],
-  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "midlothian", "cleburne", "dallas", "fort-worth"],
+  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "midlothian", "cleburne", "benbrook", "dallas", "fort-worth"],
   heroImage: {
     src: "/images/locations/mansfield-tx-construction-equipment-rental.webp",
     alt: "Motor grader and smooth-drum roller working a large graded clay site with two workers in hi-vis in Mansfield, Texas",
@@ -1429,7 +1462,7 @@ export const northRichlandHills: CityEntry = {
     { question: "What are construction hours in North Richland Hills?", answer: "Outdoor construction is not allowed from 7 p.m. to 7 a.m. during Central Standard Time or 8 p.m. to 6 a.m. during daylight saving time, on Sundays, or on six listed holidays. Appeals go to the building official in writing." },
     { question: "What equipment suits work near the TEXRail station districts?", answer: "Compact machines for utilities and flatwork, plus telehandlers and boom lifts for multi-story mixed-use buildings. Share lot size, staging space and street access with the provider, since both station areas are planned around pedestrians." },
   ],
-  nearbyCities: ["euless", "arlington", "bedford", "haltom-city", "keller", "hurst", "fort-worth", "dallas"],
+  nearbyCities: ["euless", "arlington", "bedford", "haltom-city", "keller", "hurst", "colleyville", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/north-richland-hills-tx-construction-equipment-rental.webp",
     alt: "Yellow telehandler lifting a lumber pallet onto a 3-story wood-framed building, mini excavator by a new sidewalk",
@@ -1500,7 +1533,7 @@ export const rowlett: CityEntry = {
     { question: "What are Rowlett's construction hours?", answer: "City sources give different figures, so confirm current hours for your permit type with Development Engineering or Building Inspections before planning early, late or Saturday work." },
     { question: "What equipment fits Rowlett's form-based districts?", answer: "Downtown and gateway districts lean toward telehandlers, boom lifts and compact utility equipment for mixed-use buildings. Larger North Shore and commerce district sites add excavators, wheel loaders and rollers." },
   ],
-  nearbyCities: ["garland", "wylie", "rockwall", "dallas"],
+  nearbyCities: ["garland", "wylie", "rockwall", "greenville", "sachse", "dallas"],
   heroImage: {
     src: "/images/locations/rowlett-tx-construction-equipment-rental.webp",
     alt: "Excavator and smooth-drum roller on a graded clay pad with silt fence, lake and tree line behind, overcast sky",
@@ -1571,7 +1604,7 @@ export const euless: CityEntry = {
     { question: "Can I use Euless utility maps instead of calling 811?", answer: "No. Engineering's water and sewer locator maps show general locations for planning. Texas law still requires one-call notice before excavating, at least 48 hours ahead excluding weekends and holidays." },
     { question: "What equipment suits commercial work near DFW Airport?", answer: "Telehandlers, boom lifts and forklifts for shell and fit-out work, plus scissor lifts inside. Share building height, lot layout and airport proximity with the provider." },
   ],
-  nearbyCities: ["irving", "arlington", "north-richland-hills", "grapevine", "bedford", "haltom-city", "hurst", "dallas"],
+  nearbyCities: ["irving", "arlington", "north-richland-hills", "grapevine", "bedford", "haltom-city", "hurst", "colleyville", "dallas"],
   heroImage: {
     src: "/images/locations/euless-tx-construction-equipment-rental.webp",
     alt: "Telehandler and forklift staging materials at a steel building frame on a paved lot, jet overhead",
@@ -1642,7 +1675,7 @@ export const wylie: CityEntry = {
     { question: "Where do I file engineering and ROW permits in Wylie?", answer: "Online through the City's CitizenServe portal. Construction Permit and Contractor Registration applications for the right-of-way are filed there, registration is good for one year, and the old ROW permit email has been discontinued." },
     { question: "What equipment suits a new Wylie subdivision?", answer: "Excavators, trenchers, rollers and compact track loaders for early site work, then telehandlers for framing and roofing. Share pad size, soil report and delivery windows with the provider." },
   ],
-  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "dallas"],
+  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "greenville", "sachse", "dallas"],
   heroImage: {
     src: "/images/locations/wylie-tx-construction-equipment-rental.webp",
     alt: "Trencher and compact track loader beside a fresh utility trench in a subdivision with framed houses at golden hour",
@@ -1784,7 +1817,7 @@ export const grapevine: CityEntry = {
     { question: "Do I need to pothole City lines in Grapevine?", answer: "Yes. City water, wastewater, drainage and telecom lines in the project area are potholed at 100-foot intervals and at every crossing, and each service or lateral is uncovered where it crosses. The contractor provides the potholing equipment." },
     { question: "Is Saturday work allowed in Grapevine?", answer: "For right-of-way work, only with 48 hours' notice to the Chief Construction Inspector. The public-improvement overtime policy allows 7 a.m. to 7 p.m. Monday through Saturday, and there is no Sunday work." },
   ],
-  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "southlake", "dallas"],
+  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "southlake", "colleyville", "dallas"],
   heroImage: {
     src: "/images/locations/grapevine-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching along a curb beside a plate compactor and cones on a tree-lined street in Grapevine, Texas",
@@ -1855,7 +1888,7 @@ export const bedford: CityEntry = {
     { question: "How far ahead should I apply for a Bedford ROW permit?", answer: "At least ten working days before the work starts, unless the City waives it. Give Public Works-Engineering at least 48 hours' notice before starting work in the right-of-way." },
     { question: "What compaction does Bedford require under pavement?", answer: "95% of Standard Proctor density in lifts no thicker than 6 inches, unless the approved geotechnical report recommends otherwise." },
   ],
-  nearbyCities: ["euless", "north-richland-hills", "grapevine", "haltom-city", "hurst", "fort-worth", "dallas"],
+  nearbyCities: ["euless", "north-richland-hills", "grapevine", "haltom-city", "hurst", "colleyville", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/bedford-tx-construction-equipment-rental.webp",
     alt: "Compact track loader spreading gravel base inside silt fence beside an older brick commercial building in Bedford, Texas",
@@ -2002,7 +2035,7 @@ export const burleson: CityEntry = {
     { question: "What forms come before grading in Burleson?", answer: "Development Engineering lists an Early Grading Notification, a Floodplain Development Permit where it applies, a letter of permission for grading or concentrating flow onto neighboring property, and SWPPP checklists for large and small sites." },
     { question: "What equipment fits a new Burleson subdivision?", answer: "Excavators, trenchers, rollers and wheel loaders for grading and utilities, then telehandlers and skid steers as houses go up. Share phase size, soil report and access with the provider." },
   ],
-  nearbyCities: ["mansfield", "cleburne", "fort-worth", "dallas"],
+  nearbyCities: ["mansfield", "cleburne", "benbrook", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/burleson-tx-construction-equipment-rental.webp",
     alt: "Excavator setting sewer pipe in a trench box beside a smooth-drum roller on a new subdivision street in Burleson, Texas",
@@ -2073,7 +2106,7 @@ export const rockwall: CityEntry = {
     { question: "Can I deliver a rental on Saturday in Rockwall?", answer: "Deliveries fall under the same hours as the work: 8 a.m. to 7 p.m. on Saturday. If the job needs a City Engineering inspection that day, request it in writing by noon Thursday." },
     { question: "What do I need before building a seawall on Lake Ray Hubbard in Rockwall?", answer: "A takeline lease from Building Inspections, then a seawall permit from the Engineering Department with a sealed structural design before any boat-related structure is permitted." },
   ],
-  nearbyCities: ["rowlett", "garland", "wylie", "dallas"],
+  nearbyCities: ["rowlett", "garland", "wylie", "greenville", "dallas"],
   heroImage: {
     src: "/images/locations/rockwall-tx-construction-equipment-rental.webp",
     alt: "Padfoot roller and skid steer compacting a fenced fill pad on a lakeside lot in Rockwall, Texas",
@@ -2737,7 +2770,7 @@ export const hurst: CityEntry = {
     { question: "Does storing equipment in a Hurst floodplain need a permit?", answer: "It can. The City requires a floodplain permit before any development in the mapped flood zone, and its definition of development includes the storage of equipment or materials." },
     { question: "When does Hurst require a bond for ROW work?", answer: "When the work cuts public streets, curbs, sidewalks or drive approaches, or makes taps on public utilities. The bond is required in addition to the ROW permit." },
   ],
-  nearbyCities: ["bedford", "euless", "north-richland-hills", "haltom-city", "fort-worth", "dallas"],
+  nearbyCities: ["bedford", "euless", "north-richland-hills", "haltom-city", "colleyville", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/hurst-tx-construction-equipment-rental.webp",
     alt: "Compact articulating boom lift with outriggers down and a skid steer on a commercial lot in Hurst, Texas",
@@ -2813,7 +2846,7 @@ export const farmersBranch: CityEntry = {
     { question: "How fast must a Farmers Branch street cut be repaired?", answer: "Temporary repairs within two business days and permanent pavement within 14 working days, using concrete that reaches 3,600 psi within 72 hours and stays plated until it does." },
     { question: "What are construction hours near homes in Farmers Branch?", answer: "Within a residential district or 500 feet of an occupied home, construction is prohibited before 7 a.m. or after 7 p.m. on weekdays and Saturday. Sunday hours are shorter and end at 5 p.m." },
   ],
-  nearbyCities: ["carrollton", "irving", "coppell", "dallas"],
+  nearbyCities: ["carrollton", "irving", "coppell", "university-park", "dallas"],
   heroImage: {
     src: "/images/locations/farmers-branch-tx-construction-equipment-rental.webp",
     alt: "Scissor lift and forklift carrying a lumber pallet at an open warehouse bay in Farmers Branch, Texas",
@@ -3275,7 +3308,7 @@ export const southlake: CityEntry = {
     { question: "When can a Southlake lane be closed for utility work?", answer: "Approved lane closures can run only from 9 a.m. to 3 p.m., with at least two business days' notice so the public can be notified." },
     { question: "How is a septic tank abandoned in Southlake?", answer: "After the house is connected to City sewer, a licensed pumper empties the tank, its top and bottom are broken, and it is collapsed and backfilled. The City then inspects the connection and the tank." },
   ],
-  nearbyCities: ["grapevine", "keller", "flower-mound", "fort-worth", "dallas"],
+  nearbyCities: ["grapevine", "keller", "flower-mound", "colleyville", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/southlake-tx-construction-equipment-rental.webp",
     alt: "Walk-behind trencher in a fresh trench past orange tree-protection fencing on a wooded lot in Southlake, Texas",
@@ -3346,7 +3379,7 @@ export const weatherford: CityEntry = {
     { question: "Do I need a permit to grade a lot in Weatherford?", answer: "Yes. The City's Engineering Design and Construction Manual says no one may fill, grade, excavate or disturb the surface of real property without a Grading or Site Development Permit." },
     { question: "How fast must a Weatherford street cut be covered?", answer: "In high traffic areas, within 24 hours, at least with asphalt. Temporary repairs are acceptable within 48 hours, and permanent repairs are due within 14 days." },
   ],
-  nearbyCities: ["fort-worth", "dallas"],
+  nearbyCities: ["benbrook", "fort-worth", "dallas"],
   heroImage: {
     src: "/images/locations/weatherford-tx-construction-equipment-rental.webp",
     alt: "Excavator digging an open-cut water line trench with a trench box near overhead lines in Weatherford, Texas",
@@ -3662,4 +3695,369 @@ export const houston: CityEntry = {
     alt: "Excavator loading a dump truck beside a wheel loader at a detention pond dig on flat open ground in Houston, Texas",
   },
   guides: [utilityLocatesGuideLink, excavatorSizeGuide, compactionGuideLink, trenchSafetyGuideLink],
+};
+
+const boringGuideLink: CityGuideLink = {
+  slug: "boring-vs-open-cut",
+  reason: "When cities require a bore under a street or driveway, and what each method needs on site.",
+};
+
+const laneClosureGuideLink: CityGuideLink = {
+  slug: "lane-closures-and-traffic-control",
+  reason: "Traffic control plans, tapers, closure windows and flaggers for equipment work in the street.",
+};
+
+export const greenville: CityEntry = {
+  name: "Greenville",
+  slug: "greenville",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Greenville is the Hunt County seat on Interstate 30, about sixty miles northeast of Dallas.",
+  metaDescription:
+    "Construction equipment rentals in Greenville, TX: mini excavators, trenchers and saws for utility and street work under the City's 2026 ROW policy and bore rules.",
+  localIntro: [
+    "Greenville is the Hunt County seat, sixty miles northeast of Dallas on Interstate 30 at the eastern edge of the Dallas–Fort Worth area. The Handbook of Texas traces it from a blackland cotton and railroad town to an industrial center built around Majors Field, the World War II airfield that later housed aircraft overhaul and defense electronics work. The 2020 Census counted 28,164 residents.",
+    "The City has run its own utilities for a long time: in 1891 it bought an electric plant, the first municipally owned system of its kind in Texas. Crews still draw construction water from hydrants through City meters issued by GEUS, and most rental questions here come back to the right-of-way policy the City adopted in August 2026.",
+  ],
+  useCaseContext: [
+    "Greenville's ROW Construction Policy covers every kind of work in public right-of-way: installing, repairing or relocating facilities, changing the surface or subsurface, and cutting or restoring pavement. Each permit also calls for a third-party inspector who certifies that the right-of-way wasn't damaged.",
+    "The policy is written around boring. Concrete streets and driveways are bored rather than cut, every City water, sewer and storm line a bore crosses gets a test hole first, and the bore is tracked and marked as it advances. That puts mini excavators on bore pits and test holes, with trenchers and rammers on the open runs in yards and easements.",
+    "Right-of-way work runs on a short weekday schedule, 7 a.m. to 4 p.m., and stops early on Fridays near City mains. Lane closures on highways, arterials and collectors are held to two hours per daylight period without advance approval, so time deliveries and setup around that limit.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Bore pits set at least 5 feet back from the roadway, and test holes at each City line a bore crosses." },
+    { slug: "trencher-rental", reason: "Open-cut service and conduit runs in yards and easements, away from concrete that must be bored." },
+    { slug: "compactor-rental", reason: "Backfilling bore pits and test holes right after the work in them is finished." },
+    { slug: "concrete-equipment-rental", reason: "Saw cuts and pavement restoration where Public Works approves a cut or repair." },
+    { slug: "skid-steer-rental", reason: "Moving spoil and materials so nothing sits in a traffic lane during a closure." },
+    { slug: "excavator-rental", reason: "Larger water, sewer and storm installs for new development under approved plans." },
+  ],
+  siteConsiderations: [
+    {
+      title: "ROW permit and third-party inspection",
+      text: "A ROW construction permit from Community Development is required to install, excavate, repair or relocate facilities, change the surface or subsurface, or cut or repair pavement in public right-of-way. The contractor engages a third-party inspector, who submits a signed report certifying that no damage was caused; Public Works may waive that for a residential home that isn't part of a multi-property development. Work by City crews, and some repairs with no cutting, boring, excavation or traffic obstruction, typically don't need a permit.",
+      sources: [sources.greenvilleRowPolicy],
+    },
+    {
+      title: "Locate requests and white lining",
+      text: "Request the permit at least a week before construction so locates can be completed. Locate and record-drawing requests should name the street, the side of the street and limits no more than 50 feet beyond the planned work. White-line the excavation path, bore pits, trench limits, drilling routes and work boundaries, and keep the marks visible until locating is done; requests without proper white lining can be delayed, denied or marked from the ticket alone.",
+      sources: [sources.greenvilleRowPolicy, sources.texas811],
+    },
+    {
+      title: "Boring under concrete",
+      text: "Concrete driveways and streets are bored, not open cut, and the bore must span the street's full ultimate width under the Future Thoroughfare Development Plan. Missiles and jetting aren't allowed. Dig a test hole at every City water, sanitary sewer and storm main and lateral the bore will cross and keep at least 36 inches of separation; a bore running within 10 feet of a parallel City line needs that line physically located at intervals Public Works accepts. Voids are pressure grouted for the full length, and the locator marks each stem with a white dot and the depth at every other stem.",
+      sources: [sources.greenvilleRowPolicy],
+    },
+    {
+      title: "Bore pits and damaged lines",
+      text: "Bore pits stay at least 5 feet from the roadway so curb, gutter and shoulder aren't undermined, and pits and test holes are backfilled and compacted immediately after use. Public Works can require a camera run of sewer or storm lines within 3 feet of a bore, with the recording due within 24 hours. If a City line is hit, report it to TX811 first, then to the owner and the Engineering Construction Inspector; only City Public Works repairs City mains and service laterals.",
+      sources: [sources.greenvilleRowPolicy],
+    },
+    {
+      title: "Work hours and holidays",
+      text: "Permitted ROW work runs 7 a.m. to 4 p.m. Monday through Friday unless Public Works authorizes another schedule in writing. Boring and excavation within 10 feet of a City main or lateral stop by noon Friday, and all work stops by noon on the last business day before a City holiday. Public Works can also require night work for safety or to limit traffic disruption.",
+      sources: [sources.greenvilleRowPolicy, sources.tshaGreenville, sources.censusGreenville],
+    },
+    {
+      title: "Lane closures and barricades",
+      text: "On highways, arterials and collectors, a lane closure is limited to two hours in a single daylight period unless approved in advance, and streets at or next to schools can't have traffic interference from 6 to 9 a.m. or 3 to 6 p.m. on school days. Under the City Code, a closure permit application goes in at least five days ahead with a barricading layout and a traffic control plan sealed by a professional engineer, and the City can require equipment, materials and dirt to stay out of traffic lanes and excavations to be covered or filled during peak periods or at night.",
+      sources: [sources.greenvilleRowPolicy, sources.greenvilleStreetClosings],
+    },
+  ],
+  faqs: [
+    { question: "What are right-of-way work hours in Greenville?", answer: "7 a.m. to 4 p.m., Monday through Friday, unless Public Works approves another schedule in writing. Boring and digging within 10 feet of a City main or lateral stop at noon Friday, and all work stops at noon before a City holiday." },
+    { question: "Can I open cut a driveway or street in Greenville?", answer: "Not a concrete one. The ROW policy requires concrete driveways and streets to be bored, without missiles or jetting, and the bore has to cover the street's full planned width." },
+    { question: "Do I need test holes before boring in Greenville?", answer: "Yes. Dig one at every City water, sewer and storm main and lateral the bore crosses to confirm location and depth, and keep at least 36 inches of separation from those lines." },
+    { question: "How far ahead should I apply for a Greenville ROW permit?", answer: "At least a week before construction so locates can be finished. Keep the requested limits tight and white-line the route, pits and work area before the locators arrive." },
+  ],
+  nearbyCities: ["rockwall", "rowlett", "wylie", "garland", "dallas"],
+  heroImage: {
+    src: "/images/locations/greenville-tx-construction-equipment-rental.webp",
+    alt: "Tracked trencher and mini excavator on a white-lined utility route in a grassy easement in Greenville, Texas",
+  },
+  guides: [boringGuideLink, utilityLocatesGuideLink, laneClosureGuideLink],
+};
+
+export const sachse: CityEntry = {
+  name: "Sachse",
+  slug: "sachse",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Sachse is on State Highway 78 northeast of Garland, spanning far northeastern Dallas County and southern Collin County.",
+  metaDescription:
+    "Construction equipment rentals in Sachse, TX: excavators, loaders and rollers for clay subgrade and street work, plus the City's closure windows and locate rules.",
+  localIntro: [
+    "Sachse is on State Highway 78, three miles northeast of Garland and seventeen miles northeast of Dallas, and it straddles the line between Dallas and Collin counties. The Handbook of Texas describes a railroad stop dating to 1886 that had become a residential suburb of Garland by the 1980s; the town counted 9,751 residents in 2000 and the 2020 Census counted 27,103.",
+    "That growth means streets, utilities and subdivisions built on expansive North Texas clay. Sachse's Engineering Design Manual and standard construction notes spell out how deep that clay gets treated before paving and when crews may close a lane.",
+  ],
+  useCaseContext: [
+    "For arterial streets, the design manual calls for a geotechnical report and sets moisture conditioning depth by measured swell, from 60 inches at moderate swell to 96 inches at the high end. Soils with high sulfate content get lime in two applications, and a moisture barrier goes behind the curb wherever soils are conditioned.",
+    "That is excavator, loader and roller work long before concrete arrives. Fill and lime-treated subgrade go down in lifts no thicker than 8 inches, and subgrade work can't begin until the City has verified utility trench backfill testing and authorized it.",
+    "In existing streets, the work is mostly franchise utilities, service repairs and driveway approaches under a ROW permit, with lane closures held to late morning and early afternoon.",
+  ],
+  featuredEquipment: [
+    { slug: "excavator-rental", reason: "Utility trenches and deep moisture-conditioning cuts on arterial and subdivision streets." },
+    { slug: "wheel-loader-rental", reason: "Moving and mixing clay during moisture conditioning and lime treatment." },
+    { slug: "compactor-rental", reason: "Fill and lime subgrade in 8-inch lifts to 95 percent of standard Proctor." },
+    { slug: "mini-excavator-rental", reason: "Service repairs and pits in the right-of-way that fit inside a single closure window." },
+    { slug: "concrete-equipment-rental", reason: "Streets, alleys, sidewalks and approaches poured to the City's 4,000 psi mix." },
+    { slug: "skid-steer-rental", reason: "Cleanup that keeps neighboring streets and driveways free of mud and debris." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Subgrade design on arterials",
+      text: "Arterial streets need a geotechnical investigation and pavement design, with borings at no more than 500-foot spacing to at least 20 feet below finished subgrade. Moisture conditioning depth follows measured average swell: none below 2 percent, 60 inches from 2 to 6 percent, 72 inches from 6 to 8 percent, 84 inches from 8 to 10 percent and 96 inches at 10 percent or more, with potential vertical rise held to 4.5 inches. If more than two months pass between moisture conditioning and liming, the subgrade is re-evaluated.",
+      sources: [sources.sachseDesignManual],
+    },
+    {
+      title: "Lime, sulfates and compaction",
+      text: "Where soils are moisture conditioned, a moisture barrier extends 3 feet behind the back of curb, and formations above 6,000 ppm sulfates get lime in a double application. Fill and lime subgrade are placed in compacted lifts of 8 inches or less at 95 percent of standard Proctor density and 0 to 6 percent above optimum moisture. No earthwork, lime or subgrade preparation for streets, alleys, sidewalks, trails or fire lanes starts without City authorization, which follows verified utility trench backfill testing.",
+      sources: [sources.sachseDesignManual, sources.sachseConstructionDetails],
+    },
+    {
+      title: "ROW permits and City locates",
+      text: "ROW permit applications are submitted to the City electronically with two plan sets, including traffic control, erosion control and construction details, and work along SH 78 or the President George Bush Turnpike also needs the TxDOT or NTTA permit. Call the Public Works coordinator at least 48 hours ahead for City line locates and use Texas811 for other utilities. Traffic and water locates are done in increments, and no work is allowed until all locates are marked.",
+      sources: [sources.sachseRowPacket, sources.texas811],
+    },
+    {
+      title: "Lane closure windows",
+      text: "Requests to close a street, alley or fire lane go through the City construction inspector at least 48 hours ahead, and closures aren't allowed before 9 a.m. or after 3:30 p.m. on weekdays without City approval, or during school zone times. A site-specific traffic control plan sealed by a Texas professional engineer is due at least 10 business days before work on a City street. Overnight lane closures need City approval, and an arterial lane or shoulder closure that runs into the night needs arrow boards.",
+      sources: [sources.sachseConstructionDetails],
+    },
+    {
+      title: "Trench safety and staging",
+      text: "Under the City's general construction notes, the contractor submits a trench safety plan sealed by a Texas professional engineer before excavation, names the OSHA competent person, and keeps a copy on the job. Materials can't be stockpiled or staged in the right-of-way without authorization, adjacent streets and driveways stay clear of mud and debris, and the notes call for a construction site notice on disturbance over 1 acre and a notice of intent at 5 acres or more.",
+      sources: [sources.sachseConstructionDetails, sources.oshaTrenching, sources.tceqConstructionStormwater],
+    },
+    {
+      title: "Concrete and noise hours",
+      text: "Concrete paving in City right-of-way needs a 28-day strength of 4,000 psi, isn't placed when the air temperature is below 40°F and falling, and stays closed to traffic for seven days or until it reaches 3,000 psi. Under the City's noise chapter, construction sound is a defense only between 7 a.m. and 9 p.m.",
+      sources: [sources.sachseConstructionDetails, sources.sachseNoise, sources.tshaSachse, sources.censusSachse],
+    },
+  ],
+  faqs: [
+    { question: "When can lanes be closed in Sachse?", answer: "Weekdays from 9 a.m. to 3:30 p.m. unless the City approves otherwise, and not during school zone times. Request the closure through the construction inspector at least 48 hours ahead." },
+    { question: "How deep is subgrade moisture conditioning in Sachse?", answer: "It depends on measured swell. For arterials, the design manual calls for none below 2 percent average swell and 60 to 96 inches above that, with a moisture barrier 3 feet behind the curb." },
+    { question: "Who locates City water and sewer lines in Sachse?", answer: "The City's Public Works coordinator, with at least 48 hours' notice. Use Texas811 for other utilities; no work is allowed until all locates are marked." },
+    { question: "Do I need a trench safety plan in Sachse?", answer: "On work under the City's construction notes, yes. A plan sealed by a Texas professional engineer, naming the competent person, goes to the City before excavation and stays on site." },
+  ],
+  nearbyCities: ["garland", "wylie", "rowlett", "richardson", "plano", "dallas"],
+  heroImage: {
+    src: "/images/locations/sachse-tx-construction-equipment-rental.webp",
+    alt: "Wheel loader spreading lime-treated clay beside a smooth-drum roller on a new street subgrade in Sachse, Texas",
+  },
+  guides: [compactionGuideLink, laneClosureGuideLink, trenchSafetyGuideLink],
+};
+
+export const colleyville: CityEntry = {
+  name: "Colleyville",
+  slug: "colleyville",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Colleyville is a northeast Tarrant County city on State Highway 26, bordered by Southlake, Grapevine, Euless, Bedford and Hurst.",
+  metaDescription:
+    "Construction equipment rentals in Colleyville, TX: mini excavators, loaders and trenchers for rebuilds on wooded lots, with tree root zone and City locate rules.",
+  localIntro: [
+    "Colleyville is a northeast Tarrant County suburb on State Highway 26, bordered by Southlake, Grapevine, Euless, Bedford and Hurst. The Handbook of Texas notes that in the 1980s the town divided over growth, between residents who wanted only expensive single-family homes on large lots and those who favored smaller lots. The 2020 Census counted 26,057 residents.",
+    "Much of today's equipment work happens on established residential lots with mature trees: demolitions, new houses, additions, pools and service lines. Colleyville's rules concentrate on protecting trees and drainage before machines arrive, and the City handles its own water and sewer locates outside Texas811.",
+  ],
+  useCaseContext: [
+    "Urban Forestry review applies to tree removal, new buildings, additions, demolition and any site work that grades, fills, excavates or clears. Protected trees are mapped with a critical root zone sized to the trunk, and protection fencing has to be in place and inspected before grading, tree removal or building permits are issued.",
+    "That shapes the rental list: compact loaders and mini excavators that can work outside fenced root zones, trenchers routed around them, and bores under a root zone where a line has to cross it. On teardown lots, no equipment can even be staged until the demolition permit is issued.",
+    "Construction is allowed from 7 a.m. to 6 p.m. Monday through Saturday, holidays included. Sunday construction needs a variance from City Council.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Footings, pool digs and service connections outside fenced critical root zones." },
+    { slug: "skid-steer-rental", reason: "Lot grading to the engineered drainage plan and spreading topsoil for final vegetation." },
+    { slug: "trencher-rental", reason: "Irrigation and service runs laid out so they don't cross a protected tree's root zone." },
+    { slug: "excavator-rental", reason: "House demolition and haul-off on teardown lots once the permit is issued." },
+    { slug: "compactor-rental", reason: "Backfill around new foundations and utility trenches before the lot grading inspection." },
+    { slug: "concrete-equipment-rental", reason: "Driveways and flatwork on new homes, poured after the grading plan is approved." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Urban Forestry review",
+      text: "Review is required for tree removal, new buildings and additions, demolition, and grading, filling, excavating or clearing. Submit a tree survey and plan with the permit. Protected trees are at least 6 inches in diameter and 15 feet tall, with listed species excluded, and removals need a separate Tree Removal Permit approved only after the parent permit's forestry review.",
+      sources: [sources.colleyvilleForestry],
+    },
+    {
+      title: "Critical root zones",
+      text: "A preserved tree's critical root zone has a radius of one foot per inch of trunk diameter, so a 10-inch tree gets a 10-foot circle. Orange vinyl fencing at least 4 feet tall marks the zone, with bilingual Keep Out signs, and it must be installed and inspected before building, tree removal or grading permits are issued. Inside it: no equipment traffic or parking, no cleaning equipment, no digging, paving or grade change; utilities are bored underneath unless pre-approved, and irrigation isn't trenched across it.",
+      sources: [sources.colleyvilleForestry],
+    },
+    {
+      title: "Grading near preserved trees",
+      text: "The residential guidelines allow limited encroachment: at least 75 percent of a preserved tree's critical root zone stays at natural grade, and no cut or fill over 2 inches goes closer to the trunk than half the root zone radius. Trees 3 inches or more in diameter outside the building pad stay on the lot and are protected during construction.",
+      sources: [sources.colleyvilleDwelling],
+    },
+    {
+      title: "Permits before site work",
+      text: "No site work, including forms, lot grading, soil removal or dumping, brush clearing, tree removal or demolition, starts before a building or grading permit is issued, and a Grading and Earthwork Permit requires a drainage and erosion control plan. New homes need an engineered grading and drainage plan, erosion control maintained through the job, and permanent vegetation on at least 70 percent of the site at final lot grading inspection. Using a neighboring lot for access or storage takes the owner's permission and erosion control.",
+      sources: [sources.colleyvilleDwelling, sources.colleyvilleFees],
+    },
+    {
+      title: "Demolition",
+      text: "A demolition permit is required to remove a dwelling or an accessory building over 120 square feet. Until it is issued, no demolition, tree removal, grading, excavation or staging of equipment and vehicles is allowed. The site plan shows trees within 50 feet of the work, the access and staging areas and any planned excavation, and tree fencing is installed and inspected first.",
+      sources: [sources.colleyvilleDemolition],
+    },
+    {
+      title: "City locates and ROW permits",
+      text: "Colleyville isn't part of Texas811 for its water and sewer lines, so request those locates through the City's Citizen Self-Service portal and call Texas811 at least two business days ahead for other utilities. Contractors register a business in the portal, and franchise utility contractors also license, before applying for a commercial ROW permit; property owners use the residential permit. Commercial dumpsters on home projects come through the City's franchised hauler.",
+      sources: [sources.colleyvilleRow, sources.colleyvilleRowTutorial, sources.colleyvilleDwelling, sources.texas811, sources.tshaColleyville, sources.censusColleyville],
+    },
+  ],
+  faqs: [
+    { question: "What are construction hours in Colleyville?", answer: "7 a.m. to 6 p.m. Monday through Saturday, including holidays. Sunday construction isn't allowed unless City Council grants a variance." },
+    { question: "Is Colleyville part of Texas811?", answer: "Not for City water and sewer lines. Request those locates through the City's Citizen Self-Service portal, and call Texas811 at least two business days ahead for other utilities." },
+    { question: "How big is a tree's critical root zone in Colleyville?", answer: "One foot of radius for every inch of trunk diameter. A 10-inch tree has a 10-foot root zone, fenced with orange fencing at least 4 feet tall before permits are issued." },
+    { question: "Can I stage equipment before a Colleyville demolition permit?", answer: "No. Demolition, tree removal, grading, excavation and staging of equipment or vehicles all wait until the demolition permit is issued." },
+  ],
+  nearbyCities: ["grapevine", "southlake", "bedford", "euless", "hurst", "north-richland-hills", "fort-worth"],
+  heroImage: {
+    src: "/images/locations/colleyville-tx-construction-equipment-rental.webp",
+    alt: "Compact track loader grading a cleared residential lot beside orange fencing around large oaks in Colleyville, Texas",
+  },
+  guides: [sitePrepGuide, boringGuideLink, utilityLocatesGuideLink],
+};
+
+export const universityPark: CityEntry = {
+  name: "University Park",
+  slug: "university-park",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "University Park is a 3.7-square-mile city five miles north of downtown Dallas, between Dallas and Highland Park.",
+  metaDescription:
+    "Construction equipment rentals in University Park, TX: compact equipment for teardown rebuilds on tight lots, with job site rules, ROW hours and City locates.",
+  localIntro: [
+    "University Park sits five miles north of downtown Dallas, bordered by Dallas on the north and east and by Highland Park on the south; together the two make up the Park Cities. It grew up around Southern Methodist University, and once Dallas annexed the land around it, the city stayed at about 3.7 square miles with few vacant lots.",
+    "The Handbook of Texas counts it among the most densely populated cities in the state, at more than 6,800 people per square mile in 2020, when the Census counted 25,278 residents. Construction here mostly means replacing or remodeling houses on occupied blocks, and the City's job site rules read like a guide to working next door to neighbors.",
+  ],
+  useCaseContext: [
+    "A typical project starts with demolition. A licensed plumber caps the sewer at or just inside the property line, a 6-foot construction fence with erosion control goes up on private property, and a rat abatement letter covers the week before demolition. Before final inspection, the lot is cleared and graded so it doesn't hold water.",
+    "Compact equipment fits that work: mini excavators and small loaders that stay inside the fence, with deliveries that can't block lanes or alleys, rut the parkway or leave mud on the pavement. All eight immediate neighbors get notice before the job starts and again when machinery or concrete pours are coming.",
+    "Utility work in streets and alleys falls under a separate right-of-way permit with its own weekday hours, and the City's stated policy is not to cut streets or sidewalks.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Foundations, sewer cap-offs and service lines on lots closed in by the job site fence." },
+    { slug: "skid-steer-rental", reason: "Clearing and grading demolition lots so they don't hold water before final inspection." },
+    { slug: "excavator-rental", reason: "House demolition once the pre-demolition inspection passes and the permit is issued." },
+    { slug: "concrete-equipment-rental", reason: "Driveways and flatwork, with concrete pours announced to the neighbors ahead of time." },
+    { slug: "compactor-rental", reason: "Backfilling bore pits, potholes and trenches in the right-of-way, which close daily." },
+    { slug: "telehandler-rental", reason: "Lifting framing and roofing materials on tight lots where trucks can't block the street or alley." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Construction hours",
+      text: "Construction is permitted from 7 a.m. to 6 p.m. Monday through Saturday, except by special permission of the Community Development Director. It is prohibited on Sundays and on New Year's Day, Martin Luther King Jr. Day, Memorial Day, Juneteenth, July 4th, Labor Day, Thanksgiving, Christmas Eve and Christmas Day.",
+      sources: [sources.upBuildingPermits, sources.upJobSite],
+    },
+    {
+      title: "Job site rules",
+      text: "Construction fences stay on the site, not on walks, alley pavement or neighboring property, and gates swing into the lot. Dumpsters come from the City's franchisee. Deliveries can't block lanes, alleys or driveways, rut the parkway or leave mud on the pavement. Before work starts, the builder sends the eight immediate neighbors a notice saying who is building and how to reach them, then follows up ahead of milestones such as machinery on site or concrete pours.",
+      sources: [sources.upJobSite],
+    },
+    {
+      title: "Demolition",
+      text: "A licensed plumber caps the sewer at or just inside the property line so no large hole is left between the alley and the lot. The permit follows a pre-demolition inspection, a 6-foot fence with erosion control on private property, utilities disconnected at the source and a rat abatement letter covering the seven days just before demolition. City policy treats demolition of more than half of a structure as a complete demolition and rebuild, and nothing can be built over utility easements.",
+      sources: [sources.upDemolition, sources.upBuildingPermits],
+    },
+    {
+      title: "ROW permits and work hours",
+      text: "A right-of-way permit is required before excavation, construction or installation in streets and alleys; apply at least 10 working days ahead and notify Public Works 48 hours before work. ROW work runs 7 a.m. to 6 p.m. Monday through Friday. Later work needs advance approval, Saturday work needs approval 24 hours ahead, directional boring is limited to those weekday hours, and there is no work on City holidays except emergencies.",
+      sources: [sources.upRowCode, sources.upRowPermit],
+    },
+    {
+      title: "Street cuts, bores and lane closures",
+      text: "It is City policy not to cut streets or sidewalks; a cut needs Public Works approval first and prompt repair. Directional bores get a paint mark at each stem and depth at least every other stem. Lane closures on major thoroughfares are limited to 9 a.m. to 3:30 p.m. with arrow boards and 36-inch cones, and closing public property or right-of-way also takes a barricade application, with fees based on the area and days barricaded.",
+      sources: [sources.upRowCode, sources.upRowPermit],
+    },
+    {
+      title: "City locates and backfill",
+      text: "Texas811 covers gas, electric and other utilities; the City locates its own water, sewer, traffic signal and fiber lines with two full business days' notice. Locates go stale, so call again after two weeks of continued work, and GIS maps or plans of record don't count as a locate. Bore pits, potholes and trenches in the right-of-way are backfilled daily, excavations left overnight get silt fence, and open holes get barricade fencing.",
+      sources: [sources.upCallBeforeYouDig, sources.upRowCode, sources.texas811, sources.tshaUniversityPark, sources.censusUniversityPark],
+    },
+  ],
+  faqs: [
+    { question: "What are construction hours in University Park?", answer: "7 a.m. to 6 p.m. Monday through Saturday unless the Community Development Director grants special permission. There's no construction on Sundays or on listed holidays, which include Juneteenth and Christmas Eve." },
+    { question: "Who marks City water and sewer lines in University Park?", answer: "The City does, along with traffic signal conduit and City fiber, with two full business days' notice. Call Texas811 for gas, electric and other utilities." },
+    { question: "Can I cut a street in University Park?", answer: "Only with Public Works approval in advance. The City's policy is not to cut streets or sidewalks, so plan on boring and repair any approved cut promptly." },
+    { question: "What comes before a demolition permit in University Park?", answer: "A sewer cap-off by a licensed plumber, a 6-foot fence with erosion control on the lot, utilities disconnected at the source, a pre-demolition inspection and a rat abatement letter for the seven days before demolition." },
+  ],
+  nearbyCities: ["irving", "farmers-branch", "richardson", "dallas"],
+  heroImage: {
+    src: "/images/locations/university-park-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator digging a foundation inside a construction fence on a narrow lot between brick homes in University Park, Texas",
+  },
+  guides: [excavatorSizeGuide, boringGuideLink, laneClosureGuideLink],
+};
+
+export const benbrook: CityEntry = {
+  name: "Benbrook",
+  slug: "benbrook",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Benbrook is at Interstate 20 and U.S. Highway 377, ten miles southwest of Fort Worth in southwestern Tarrant County.",
+  metaDescription:
+    "Construction equipment rentals in Benbrook, TX: mini excavators, saws and compactors for ROW and site work, with Water Authority locates and seasonal work hours.",
+  localIntro: [
+    "Benbrook sits where Interstate 20 meets U.S. Highway 377, ten miles southwest of Fort Worth in southwestern Tarrant County. The Handbook of Texas credits the completion of Benbrook Reservoir in the early 1950s with helping the town grow, from 617 residents in 1950 to 24,520 in the 2020 Census.",
+    "Two details set Benbrook apart for equipment work. Water and sewer lines are located by the Benbrook Water Authority rather than through Texas811, and the City's construction hours change with daylight saving time.",
+  ],
+  useCaseContext: [
+    "Excavation in City right-of-way starts with a permit application that asks for two copies of engineering plans, a traffic management plan, a stormwater pollution prevention plan and the one-call ticket number. The City's design standards put a right-of-way license ahead of the excavation permit.",
+    "Street cuts are repaired to the regional NCTCOG specifications once the City inspector authorizes them, and franchise utilities go at least 2 feet below existing public lines, so bore and trench depths depend on what is already in the ground.",
+    "On development sites of an acre or more, the City's stormwater criteria require sediment controls before any disturbance, so erosion control goes in before the first machine works the site.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Potholes and bore pits that confirm public line depths before franchise lines go 2 feet below." },
+    { slug: "concrete-equipment-rental", reason: "Saw cuts and street-cut repairs built to NCTCOG Items 402 and 504." },
+    { slug: "compactor-rental", reason: "Trench and street-cut backfill before the pavement is restored." },
+    { slug: "excavator-rental", reason: "Public water, sewer and drainage for subdivisions during the weekday public-project hours." },
+    { slug: "skid-steer-rental", reason: "Clearing sediment that leaves a site, which must be removed within seven days." },
+    { slug: "trencher-rental", reason: "Franchise conduit and service runs in easements after both locate requests are marked." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Construction hours",
+      text: "Construction, including excavation and demolition, of buildings and other private structures is allowed Monday through Saturday from 7 a.m. to 6 p.m. during standard time and 7 a.m. to 8 p.m. during daylight saving time. Work on Sundays and federal holidays is prohibited.",
+      sources: [sources.benbrookHours],
+    },
+    {
+      title: "Public infrastructure hours",
+      text: "Public projects, including subdivision public infrastructure, run Monday through Friday on the same seasonal schedule. Saturday work from 8 a.m. to 5 p.m. needs a request at least 48 hours ahead, an available City inspector, payment for the added inspection and the City Engineer's approval; Sundays and federal holidays are off-limits.",
+      sources: [sources.benbrookHours],
+    },
+    {
+      title: "Two locate requests",
+      text: "The City's ROW excavation application notes that DIG TESS (Texas811) does not locate water, sanitary sewer or drainage facilities, and directs crews to the Benbrook Water Authority for water and sewer locates. Use Texas811 for the other utilities and put the one-call reference number on the application. New underground franchise utilities go at least 2 feet below existing public utilities.",
+      sources: [sources.benbrookRowPermit, sources.texas811],
+    },
+    {
+      title: "ROW license and excavation permit",
+      text: "A permit is required before any excavation or street cut in City right-of-way, and a right-of-way license under Chapter 5.40 of the Municipal Code comes before the excavation permit is reviewed unless the City Manager approves otherwise. The application includes two copies of engineering plans, a traffic management plan and a stormwater pollution prevention plan, and the permit stays on the job site.",
+      sources: [sources.benbrookDesignStandards, sources.benbrookRowPermit],
+    },
+    {
+      title: "Street cut repair",
+      text: "Once the excavation permit is approved and the Public Services Inspector authorizes the work, street cuts and repairs follow Items 402 and 504 of the NCTCOG Standard Specifications for Public Works Construction, Fourth Edition. Deviations need the inspector's approval, and the right-of-way is restored under Section 5.40.230 of the Municipal Code.",
+      sources: [sources.benbrookDesignStandards],
+    },
+    {
+      title: "Plans, drainage and erosion control",
+      text: "Civil plans must be approved before a building permit when a private project adds impervious surface, builds fire lanes or changes drainage. On sites that disturb an acre or more, or part of a larger common plan, the iSWM Criteria Manual requires sediment controls for the first phase before any disturbance, cleanout at half capacity, and removal of sediment that leaves the site before the next rain and within seven days.",
+      sources: [sources.benbrookPlanReview, sources.benbrookIswm, sources.tceqConstructionStormwater, sources.tshaBenbrook, sources.censusBenbrook],
+    },
+  ],
+  faqs: [
+    { question: "What are construction hours in Benbrook?", answer: "For private construction, 7 a.m. to 6 p.m. Monday through Saturday in standard time and 7 a.m. to 8 p.m. during daylight saving time. No work on Sundays or federal holidays." },
+    { question: "Who locates water and sewer lines in Benbrook?", answer: "The Benbrook Water Authority. The City's ROW application notes that Texas811 doesn't locate water, sanitary sewer or drainage facilities, so plan on two requests." },
+    { question: "Can public infrastructure crews work Saturdays in Benbrook?", answer: "From 8 a.m. to 5 p.m., if requested 48 hours ahead, a City inspector is available, the added inspection is paid for and the City Engineer approves." },
+    { question: "How are street cuts repaired in Benbrook?", answer: "To Items 402 and 504 of the NCTCOG Standard Specifications, after the Public Services Inspector authorizes the cut, with restoration under Section 5.40.230 of the Municipal Code." },
+  ],
+  nearbyCities: ["burleson", "weatherford", "mansfield", "fort-worth"],
+  heroImage: {
+    src: "/images/locations/benbrook-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator potholing beside a saw-cut asphalt patch and cones on a suburban street in Benbrook, Texas",
+  },
+  guides: [utilityLocatesGuideLink, concreteGuideLink, boringGuideLink],
 };

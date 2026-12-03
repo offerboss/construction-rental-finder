@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-11-20 (standard unchanged; San Antonio, Austin and Houston heroes shipped)
+Last updated: 2026-12-03 (standard unchanged; Batch 10 + Resource Run 9 heroes, all 7)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -162,3 +162,19 @@ The first Southlake and trencher guide images (prominent operators in caps, no h
 | houston | public/images/locations/houston-tx-construction-equipment-rental.webp | 1080x720, 114 KB | Yellow excavator loading dark clay spoils into a white dump truck while a wheel loader works a spoil pile at a detention pond dig, concrete outfall structure, flat grassland, distant low warehouses, one small worker in hard hat and hi-vis | Excavator loading a dump truck beside a wheel loader at a detention pond dig on flat open ground in Houston, Texas |
 
 Inpainted before encoding (marks filled from adjacent paint): a small badge above the San Antonio trencher's front window, faint lettering on the San Antonio mini excavator's boom and cab, and a logo-style badge on the Austin plate compactor.
+
+### Batch 10 + Resource Run 9 (2026-12-03, unattended; GenerateImage 16:9 center-cropped to 3:2, checked by eye and zoomed for marks)
+
+| Slug | File | Size | Scene | Alt text |
+|---|---|---|---|---|
+| greenville | public/images/locations/greenville-tx-construction-equipment-rental.webp | 1080x720, 132 KB | Tracked trencher and mini excavator along a white-painted route in a wide grassy easement, spoil pile, cones, flat blackland fields and single-story homes with power poles, golden hour, one small distant worker in hard hat and hi-vis | Tracked trencher and mini excavator on a white-lined utility route in a grassy easement in Greenville, Texas |
+| sachse | public/images/locations/sachse-tx-construction-equipment-rental.webp | 1080x720, 110 KB | Wheel loader pushing pale treated clay on a new street subgrade beside a smooth-drum roller, new curb, framed two-story houses behind, one small worker in hi-vis, daylight | Wheel loader spreading lime-treated clay beside a smooth-drum roller on a new street subgrade in Sachse, Texas |
+| colleyville | public/images/locations/colleyville-tx-construction-equipment-rental.webp | 1080x720, 224 KB | Compact track loader grading a cleared lot between large oaks ringed with orange tree-protection fencing, brick and stone homes behind, golden hour, one small distant worker in hard hat and hi-vis | Compact track loader grading a cleared residential lot beside orange fencing around large oaks in Colleyville, Texas |
+| university-park | public/images/locations/university-park-tx-construction-equipment-rental.webp | 1080x720, 163 KB | Yellow mini excavator digging a foundation inside a green-screened construction fence on a narrow lot between two-story red brick houses, parkway and sidewalk clear, one tiny worker in hard hat and hi-vis | Mini excavator digging a foundation inside a construction fence on a narrow lot between brick homes in University Park, Texas |
+| benbrook | public/images/locations/benbrook-tx-construction-equipment-rental.webp | 1080x720, 172 KB | Mini excavator potholing beside a rectangular saw-cut asphalt patch with cones and an orange barricade on a curving street, live oaks, single-story brick homes, one tiny distant worker in hi-vis | Mini excavator potholing beside a saw-cut asphalt patch and cones on a suburban street in Benbrook, Texas |
+| boring-vs-open-cut | public/images/resources/boring-vs-open-cut.webp | 1080x720, 166 KB | Gray mini excavator digging a bore pit in a grass parkway beside a concrete driveway, compact directional drill on a pit across the street, white paint marks, cones, one small worker in hard hat and hi-vis | Mini excavator digging a bore pit beside a concrete driveway while a compact directional drill works across the street |
+| lane-closures-and-traffic-control | public/images/resources/lane-closures-and-traffic-control.webp | 1080x720, 132 KB | Cone taper closing the right lane of a four-lane arterial, trailer arrow board showing an amber arrow only, skid steer at a curbside trench, crepe myrtles and blank retail facades, one small worker in hard hat and hi-vis | Cones and a trailer-mounted arrow board closing one lane beside a skid steer working at a curb on a suburban arterial |
+
+Inpainted before encoding (filled from adjacent paint): a small "S"-shaped mark on the Colleyville track loader's lift arm; a faint mark on the Greenville mini excavator boom; a boom decal and a cab-side mark on the University Park excavator.
+
+Replaced before shipping: the first University Park image (orange machine outside the palette, and a worker too prominent beside the trench) and the first Benbrook image (worker too prominent). Two University Park regenerations were made; the second (yellow machine) shipped.

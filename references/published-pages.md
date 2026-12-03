@@ -1,6 +1,6 @@
 # CRF Published Pages
 
-Last updated: 2026-11-19
+Last updated: 2026-12-03
 
 ## Batch Log
 
@@ -576,3 +576,44 @@ Conflicts / omissions (flag for Adam):
 - Houston obstruction fees: the Permitting Center page and the 2011 rules PDF list different per-block rates. Page states only the pricing basis.
 - San Antonio construction hours: City Code sec. 21-52(a)(6) text (elaws copy) says construction "other than during the daytime on week days" is a noise nuisance; DSD Information Bulletin 244 (titled a draft, 2022) lists 7 a.m.–8 p.m. weekdays, 8–8 Saturday, 9–5 Sunday with a waiver process. Adoption not verified; no hours stated. Only sources agree on 80 dBA at the property boundary, also omitted.
 - Houston ch. 30 text verified via secondary copies quoting sec. 30-16(5) (municode blocks the box); wording matches across sources.
+
+## Batch 10 + Resource Run 9 (2026-12-03)
+
+Cities (next uncovered DFW places below Prosper 30,174 by 2020 Census, QuickFacts POP010220 with Handbook of Texas tables agreeing; checked 2026-12-03): Greenville 28,164; Sachse 27,103; Colleyville 26,057; University Park 25,278; Benbrook 24,520. Balch Springs 27,685 was skipped (code of ordinances refuses fetches, linked subdivision and stormwater documents return 404, ROW fee sources conflict), so Benbrook, next in order, replaced it.
+Sitemap target: 95 + 5 cities + 2 guides = 102 (box build: 102). Heroes ship with the pages.
+
+Featured equipment: Greenville mini-excavator, trencher, compactor, concrete-equipment, skid-steer, excavator; Sachse excavator, wheel-loader, compactor, mini-excavator, concrete-equipment, skid-steer; Colleyville mini-excavator, skid-steer, trencher, excavator, compactor, concrete-equipment; University Park mini-excavator, skid-steer, excavator, concrete-equipment, compactor, telehandler; Benbrook mini-excavator, concrete-equipment, compactor, excavator, skid-steer, trencher.
+
+City guides: Greenville (boring vs open cut, utility locates, lane closures); Sachse (compaction, lane closures, trench safety); Colleyville (site prep, boring vs open cut, utility locates); University Park (excavator size, boring vs open cut, lane closures); Benbrook (utility locates, concrete equipment, boring vs open cut).
+
+Nearby (reciprocal): Greenville ↔ Rockwall, Rowlett, Wylie, Garland, Dallas; Sachse ↔ Garland, Wylie, Rowlett, Richardson, Plano, Dallas; Colleyville ↔ Grapevine, Southlake, Bedford, Euless, Hurst, North Richland Hills, Fort Worth, Dallas; University Park ↔ Irving, Farmers Branch, Richardson, Dallas; Benbrook ↔ Burleson, Weatherford, Mansfield, Fort Worth, Dallas.
+
+Guide links: Boring vs open cut — equipment cards mini-excavator, trencher, concrete-equipment, compactor; inline Greenville, Cleburne, McKinney, Grapevine, University Park, Colleyville, Weatherford, Midlothian, Grand Prairie, Prosper, Benbrook; trencher, utility locates, compaction, concrete and lane closure guides; linked from Greenville, Colleyville, University Park and Benbrook. Lane closures and traffic control — equipment cards mini-excavator, skid-steer, concrete-equipment, boom-lift; inline Greenville, Sachse, Cedar Hill, DeSoto, Plano, Lancaster, Weatherford, University Park, Frisco, Richardson, Coppell, Southlake, Bedford, Mesquite, Garland, Midlothian, McKinney; boring vs open cut guide; linked from Greenville, Sachse and University Park.
+
+### Sources (fetched 2026-12-03)
+- Census QuickFacts and Handbook of Texas entries for all five.
+- Greenville: ROW Construction Policy v1.0, Aug. 2026 (DocumentCenter 29450); City Code Art. 22.09 (ecode360 39598594). A search result titled "Greenville Engineering Design and Specifications Manual" is Greenville, South Carolina and was not used.
+- Sachse: ROW Packet (DocumentCenter 3908); Standard Construction Details general notes (DocumentCenter 11450); Engineering Design Manual 2026 (DocumentCenter 12610); City Code Ch. 6 noise (ecode360 39969238). The small-cell ROW form (DocumentCenter 6035) was read but not cited because it applies only to small cells.
+- Colleyville: Public Right-of-Way page (/367); ROW contractor tutorial (DocumentCenter 673); New Dwelling Guidelines 2025 (242); Urban Forestry Review Packet (418); Demolition Guidelines 2025 (230); Permit Fees (146, permit names only).
+- University Park: Job Site Rules (/172); Building Permits (/164); Demolition Requirements (DocumentCenter 120); Code 3.14.081–.089 (ecode360 40047105); ROW Permit Application 2025 (DocumentCenter 2854); Call Before You Dig (/214).
+- Benbrook: Construction Hours (/783); ROW excavation permit application (DocumentCenter 5995); Design Standards and Criteria (DocumentCenter 14); iSWM Criteria Manual Oct. 2026 (DocumentCenter 10491); Engineering Plan Review, private projects (/756).
+- Resource Run 9: TxDOT TMUTCD page (2025 TMUTCD Revision 1 effective Nov. 18, 2026) and Part 6 PDF (taper and duration figures cross-checked against the Revision 1 full manual); eCFR 29 CFR 1926.200, 1926.201, 1926.651; existing city sources already cited on the linked city pages.
+
+### Source conflicts and omissions (Batch 10 / Resource Run 9)
+- Greenville peak-hour window: the Aug. 2026 ROW Policy bars thoroughfare traffic interference 6–9 a.m. and 4–6 p.m.; City Code 22.09.004 (minor City-force and utility work) says 7–9 a.m. and 4–6 p.m. The thoroughfare peak window is omitted from the city page; only the two-hour closure limit and the school-street hours are stated. (The lane closure guide cites McKinney's and Greenville's two-hour limit and school hours only.)
+- University Park: the Handbook of Texas entry text says the 2020 population "was 24,401" while its table and the Census say 25,278; the page uses 25,278.
+- Balch Springs (skipped): paper ROW application says a $50 fee; a code search snippet says $15 plus a $5,000 bond. Not used.
+- Fees omitted under the no-prices rule: Colleyville permit fees, University Park barricade fees, Benbrook Saturday inspection cost.
+
+### Similarity gate (rendered box build, all 60 city pages; TF-IDF 1–2 gram cosine, 5-gram Jaccard, % of the page's 5-grams found on any other city page, after city/state normalization; `gate/gate.py` using `02_analyze.py`; `03_guardrail.py` vs the 2026-11-12 audit corpus agrees within 0.011)
+| Page | Highest cosine | Closest page | Jaccard5 | Repeated copy | Main sections responsible | Result |
+|---|---|---|---|---|---|---|
+| Greenville | 0.364 | Frisco | 0.017 | 11.7% | Before You Rent (10.9%), FAQ (19.3%) | PASS |
+| Sachse | 0.408 | Frisco | 0.033 | 13.4% | Before You Rent (15.0%), FAQ (15.3%) | PASS |
+| Colleyville | 0.330 | Southlake | 0.032 | 11.8% | Before You Rent (11.8%), FAQ (16.9%) | PASS |
+| University Park | 0.381 | McKinney | 0.021 | 15.0% | Before You Rent (19.5%), FAQ (16.1%) | PASS |
+| Benbrook | 0.400 | Frisco | 0.026 | 15.7% | Before You Rent (19.2%), FAQ (16.9%) | PASS |
+Repeated copy is the shared section chrome, source labels and common factual phrases (Texas811 notice, hour ranges). No generic section was added to any page. Guides vs the other 17 guides: boring-vs-open-cut and lane-closures-and-traffic-control are each other's closest page (cosine 0.483, Jaccard5 0.046).
+
+### Word counts (rendered <main>, box build)
+Greenville 1,639; Sachse 1,494; Colleyville 1,410; University Park 1,536; Benbrook 1,305. Boring vs open cut 2,457; lane closures and traffic control 2,594 (slightly over the 2,400 target; report only). Not padded.

@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-11-19 (Batch 9 + Resource Run 8 shipped; all 7 heroes added)
+Last updated: 2026-12-03 (Batch 10 + Resource Run 9 with heroes)
 
 ## Goal
 
@@ -20,6 +20,7 @@ city actually needs to know, instead of scaling thin template pages. Quality ove
 | 7 | Little Elm, Haltom City, Keller, The Colony, Coppell | Shipped `d6e78b5` with heroes |
 | 8 | Lancaster, Waxahachie, Duncanville, Hurst, Farmers Branch | Shipped 2026-11-12 with heroes |
 | 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19; heroes added same day |
+| 10 | Greenville, Sachse, Colleyville, University Park, Benbrook | Built 2026-12-03 with heroes (Balch Springs skipped) |
 
 ## Launch-city rebuilds (uniqueness rule, 2026-11-12)
 
@@ -54,6 +55,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/choosing-concrete-equipment` | Shipped 2026-11-12 (Resource Run 7) with hero |
 | `/resources/how-to-choose-a-trencher` | Shipped 2026-11-19 (Resource Run 8; hero added 2026-11-19) |
 | `/resources/what-size-telehandler-do-i-need` | Shipped 2026-11-19 (Resource Run 8; hero added 2026-11-19) |
+| `/resources/boring-vs-open-cut` | Built 2026-12-03 (Resource Run 9) with hero |
+| `/resources/lane-closures-and-traffic-control` | Built 2026-12-03 (Resource Run 9) with hero |
 
 How a guide works (no CMS):
 
@@ -126,6 +129,13 @@ template unchanged.
   - Weatherford: Grading or Site Development Permit for any surface disturbance, detention first, no directional boring along 12-in+ mains, 24-hour cover on high-traffic streets, 42-in water cover, City-owned electric utility.
   - Prosper: Town not on 811 (Town locate request with ROW number), contractor registration + ROW permit, precon rules (plywood under minis/bore rigs, tarps, 3 p.m. dig stop, no weekends, no missiles, 36-in bores), developer hours under the General Construction Notes.
 - Resource Run 8: how-to-choose-a-trencher (Toro TRX-16; Ditch Witch CX series and RT45 literature; OSHA 1926.651/.652; Texas811) — trenchers were the only equipment category without a dedicated guide; what-size-telehandler-do-i-need (Genie GTH-5519/636/844/1056 spec sheets; OSHA 1926.1400 scope; 1926.602(c)/(d); HS 752) — sizing guide parallel to what-size-excavator; telehandler-vs-forklift stays the comparison/load-chart/training guide and is linked, not repeated.
+- Batch 10 (2026-12-03; next uncovered DFW places below Prosper 30,174 by 2020 Census: Greenville 28,164, Balch Springs 27,685, Sachse 27,103, Colleyville 26,057, University Park 25,278, Benbrook 24,520; Balch Springs swapped for Benbrook because its code of ordinances refuses fetches, its linked subdivision and stormwater documents return 404, and its ROW fee sources conflict):
+  - Greenville: Hunt County seat on I-30; Aug. 2026 ROW Construction Policy (third-party inspector, white lining, bore concrete streets/driveways, test holes at every City line crossed with 36-in separation, bore pits 5 ft from roadway, stem marks, 7 a.m.–4 p.m. weekdays, noon-Friday stop near City mains, 2-hour thoroughfare closures, school-street hours); City Code Art. 22.09 closures (PE-sealed TCP, 5 days ahead).
+  - Sachse: SH 78/PGBT; Engineering Design Manual 2026 (moisture conditioning 60–96 in by swell, PVR 4.5 in, sulfates >6,000 ppm double lime); Standard Construction Details notes (8-in lifts at 95% standard Proctor, closures 9 a.m.–3:30 p.m., PE-sealed TCP 10 business days ahead, PE-sealed trench safety plan, 4,000 psi paving); ROW packet (City line locates 48 h, TxDOT/NTTA permits); noise defense 7 a.m.–9 p.m.
+  - Colleyville: SH 26 large-lot rebuilds; Urban Forestry packet (protected 6 in/15 ft, CRZ 1 ft per inch, orange fence before permits, bore under CRZ); New Dwelling Guidelines 2025 (no site work before permit, 7 a.m.–6 p.m. Mon–Sat incl. holidays, 70% vegetation, CRZ grading limits); Demolition Guidelines (no staging before permit); City not on Texas811 for water/sewer.
+  - University Park: 3.7 sq mi Park Cities teardown market; Job Site Rules (fence on site, 8-neighbor notices, no parkway rutting); Building Permits FAQ (hours, holidays, >50% demolition rule, no building over easements); Demolition Requirements (sewer cap-off, rat abatement, 6-ft fence); ROW code 3.14.081–.089 (10 working days, no-cut policy, 9–3:30 closures, weekday-only boring, daily backfill); City locates for water, sewer, traffic and fiber.
+  - Benbrook: I-20/US 377; seasonal construction hours (7–6 standard time, 7–8 DST; public infrastructure weekdays, Saturdays by request); ROW excavation application (Benbrook Water Authority locates water/sewer, franchise lines 2 ft below public); Design Standards (ROW license before excavation permit, NCTCOG Items 402/504); iSWM Criteria Manual Oct. 2026 (1-acre sediment controls).
+- Resource Run 9: boring-vs-open-cut (city bore/no-cut rules across Greenville, Cleburne, McKinney, Grapevine, University Park, Colleyville, Cedar Hill, Burleson, Weatherford, Midlothian, Grand Prairie, Prosper, Duncanville, Garland, Mesquite, Benbrook; OSHA 1926.651(b); Utilities Code 251) — no guide covered method choice for street crossings; lane-closures-and-traffic-control (2025 TMUTCD Revision 1, effective Nov. 18, 2026: 6B.01, Tables 6B-3/6B-4A, 6N.01, 6C.02, 6C.05, 6D.01; OSHA 1926.200(g)(2), 1926.201(a), 1926.651(d); closure windows from 13 city pages) — no guide covered traffic control. CTL-vs-skid-steer and silica ideas were dropped because skid-steer-vs-mini-excavator and choosing-concrete-equipment already cover them.
 
 - Batch 3 (chosen by 2020 Census size among uncovered DFW cities; Denton skipped because its site couldn't be verified):
   - Garland: a largely built-out first-ring suburb converting older industrial buildings and repositioning aging retail; forklifts, scissor lifts, compact equipment.
@@ -198,3 +208,10 @@ template unchanged.
 - Similarity gate run on the rendered box build against all 55 city pages: all five PASS (max cosine 0.381, Midlothian vs Lancaster). See published-pages.md.
 - Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
 - Next in line for Batch 10 (verify first): the next uncovered DFW places below Prosper 30,174 by 2020 Census.
+
+## Batch 10 notes — 2026-12-03
+
+- Built and gated on the box while the Mac was offline; applied from a ready package (parts + heroes + apply script). Heroes ship with the pages (see hero-image-style.md).
+- Similarity gate on the rendered box build against all 60 city pages: all five PASS (max cosine 0.408, Sachse vs Frisco). See published-pages.md.
+- Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
+- Next in line for Batch 11 (verify first): next uncovered DFW places below Benbrook 24,520 by 2020 Census (Saginaw 23,890, then Watauga and Forney per the 2020 popest base); Balch Springs 27,685 stays open until its code and documents can be read.
