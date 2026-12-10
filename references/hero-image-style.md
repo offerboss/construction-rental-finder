@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-12-03 (standard unchanged; Batch 10 + Resource Run 9 heroes, all 7)
+Last updated: 2026-12-10 (standard unchanged; Batch 11 + Resource Run 10 heroes, all 7)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -178,3 +178,19 @@ Inpainted before encoding (marks filled from adjacent paint): a small badge abov
 Inpainted before encoding (filled from adjacent paint): a small "S"-shaped mark on the Colleyville track loader's lift arm; a faint mark on the Greenville mini excavator boom; a boom decal and a cab-side mark on the University Park excavator.
 
 Replaced before shipping: the first University Park image (orange machine outside the palette, and a worker too prominent beside the trench) and the first Benbrook image (worker too prominent). Two University Park regenerations were made; the second (yellow machine) shipped.
+
+### Batch 11 + Resource Run 10 (2026-12-10, unattended; Flux.1-schnell via AI Horde because GenerateImage wasn't available, 16:9 center-cropped to 3:2, checked by eye and zoomed for marks)
+
+| Slug | File | Size | Scene | Alt text |
+|---|---|---|---|---|
+| forney | public/images/locations/forney-tx-construction-equipment-rental.webp | 1080x720, 170 KB | Yellow mini excavator beside a rectangular pit in a grass parkway between a new sidewalk and the street, cones, new red brick homes, flat open prairie and fencing beyond, low sun | Mini excavator beside a pit dug in a grass parkway next to a new sidewalk and curb in Forney, Texas |
+| corinth | public/images/locations/corinth-tx-construction-equipment-rental.webp | 1080x720, 260 KB | Yellow mini excavator by a pothole in a grassy street median, large live oak with orange fencing, two trailer-mounted vacuum tanks, cones, divided parkway, brick homes, golden hour | Mini excavator potholing in a grassy street median near a large live oak and orange fencing in Corinth, Texas |
+| murphy | public/images/locations/murphy-tx-construction-equipment-rental.webp | 1080x720, 251 KB | Gray-and-orange mini excavator digging in a grassy easement along wood privacy fences, blue and green marking flags, spoil pile, two-story brick homes, one small distant worker in hard hat and hi-vis | Mini excavator digging in a grassy utility easement with marking flags beside wood privacy fences in Murphy, Texas |
+| ennis | public/images/locations/ennis-tx-construction-equipment-rental.webp | 1080x720, 122 KB | Compact track loader on a windrow of crushed base beside a new street, single-drum roller with a small operator in hard hat and hi-vis, new curbs and houses, open land to the horizon, golden hour | Compact track loader spreading crushed base beside a roller on a new residential street in Ennis, Texas |
+| seagoville | public/images/locations/seagoville-tx-construction-equipment-rental.webp | 1080x720, 219 KB | Excavator laying large pipe in a deep trench beside a road, compact loader in the trench with a small operator, cone, steel plates, live oaks and single-story homes | Excavator laying large pipe in an open trench beside a road with steel plates on the sidewalk edge in Seagoville, Texas |
+| what-size-skid-steer-do-i-need | public/images/resources/what-size-skid-steer-do-i-need.webp | 1080x720, 164 KB | Gray wheeled skid steer with pallet forks beside a yellow compact track loader with a bucket on a graded lot, pallets, soil piles, suburban homes, one small distant worker in hard hat and hi-vis | Wheeled skid steer with pallet forks next to a compact track loader with a bucket on a graded residential lot |
+| working-near-overhead-power-lines | public/images/resources/working-near-overhead-power-lines.webp | 1080x720, 123 KB | Yellow telehandler lifting a pallet onto a new gray commercial building, operator small in hard hat, wooden poles and lines along the street to the right, orange posts and flagged rope | Telehandler lifting a pallet onto a new commercial building, with wooden utility poles and overhead lines along the street beyond a flagged rope line |
+
+Inpainted before encoding (filled from adjacent paint or sky): fake manufacturer-style lettering on every machine (Forney body decal; Corinth boom and body decals and a tank label; Murphy boom and body decals; Ennis loader and roller badges; Seagoville body and boom decals; skid steer guide body and arm decals; power-line guide side logo and small boom marks). Also removed: a round blue sign, a small diamond sign and a small post sign in the Corinth image, and an overhead wire that crossed the sky near the telehandler boom tip in the power-line image (so the hero doesn't show a boom near a line).
+
+Replaced before shipping: all first-round Forney images (a vertical drill mast and fake lettering on the rig), both Corinth first-round images (a pothole dug inside the tree fence, which contradicts the page), the first power-line images (a telehandler merged with a boom-lift basket), a merged loader-roller Ennis image, and pollinations images (off-subject and watermarked).

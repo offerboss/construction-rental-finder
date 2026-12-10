@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-12-03 (Batch 10 + Resource Run 9 with heroes)
+Last updated: 2026-12-10 (Batch 11 + Resource Run 10 with heroes)
 
 ## Goal
 
@@ -21,6 +21,7 @@ city actually needs to know, instead of scaling thin template pages. Quality ove
 | 8 | Lancaster, Waxahachie, Duncanville, Hurst, Farmers Branch | Shipped 2026-11-12 with heroes |
 | 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19; heroes added same day |
 | 10 | Greenville, Sachse, Colleyville, University Park, Benbrook | Built 2026-12-03 with heroes (Balch Springs skipped) |
+| 11 | Forney, Corinth, Murphy, Ennis, Seagoville | Built 2026-12-10 with heroes (Saginaw and Watauga skipped) |
 
 ## Launch-city rebuilds (uniqueness rule, 2026-11-12)
 
@@ -57,6 +58,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/what-size-telehandler-do-i-need` | Shipped 2026-11-19 (Resource Run 8; hero added 2026-11-19) |
 | `/resources/boring-vs-open-cut` | Built 2026-12-03 (Resource Run 9) with hero |
 | `/resources/lane-closures-and-traffic-control` | Built 2026-12-03 (Resource Run 9) with hero |
+| `/resources/what-size-skid-steer-do-i-need` | Built 2026-12-10 (Resource Run 10) with hero |
+| `/resources/working-near-overhead-power-lines` | Built 2026-12-10 (Resource Run 10) with hero |
 
 How a guide works (no CMS):
 
@@ -136,6 +139,13 @@ template unchanged.
   - University Park: 3.7 sq mi Park Cities teardown market; Job Site Rules (fence on site, 8-neighbor notices, no parkway rutting); Building Permits FAQ (hours, holidays, >50% demolition rule, no building over easements); Demolition Requirements (sewer cap-off, rat abatement, 6-ft fence); ROW code 3.14.081–.089 (10 working days, no-cut policy, 9–3:30 closures, weekday-only boring, daily backfill); City locates for water, sewer, traffic and fiber.
   - Benbrook: I-20/US 377; seasonal construction hours (7–6 standard time, 7–8 DST; public infrastructure weekdays, Saturdays by request); ROW excavation application (Benbrook Water Authority locates water/sewer, franchise lines 2 ft below public); Design Standards (ROW license before excavation permit, NCTCOG Items 402/504); iSWM Criteria Manual Oct. 2026 (1-acre sediment controls).
 - Resource Run 9: boring-vs-open-cut (city bore/no-cut rules across Greenville, Cleburne, McKinney, Grapevine, University Park, Colleyville, Cedar Hill, Burleson, Weatherford, Midlothian, Grand Prairie, Prosper, Duncanville, Garland, Mesquite, Benbrook; OSHA 1926.651(b); Utilities Code 251) — no guide covered method choice for street crossings; lane-closures-and-traffic-control (2025 TMUTCD Revision 1, effective Nov. 18, 2026: 6B.01, Tables 6B-3/6B-4A, 6N.01, 6C.02, 6C.05, 6D.01; OSHA 1926.200(g)(2), 1926.201(a), 1926.651(d); closure windows from 13 city pages) — no guide covered traffic control. CTL-vs-skid-steer and silica ideas were dropped because skid-steer-vs-mini-excavator and choosing-concrete-equipment already cover them.
+- Batch 11 (2026-12-10; next uncovered DFW places below Benbrook 24,520 by 2020 Census: Saginaw 23,890 and Watauga, then Forney 23,455, Corinth 22,634, Murphy 21,013, Ennis 20,159, Seagoville 18,446; Saginaw and Watauga skipped because their construction and right-of-way codes are only on municode, which returned a bot check to every fetch, so Ennis and Seagoville, next in order, replaced them):
+  - Forney: US 80, Kaufman County blackland prairie; Construction Inspections hours (residential 7–6 weekdays, 8–6 Sat; commercial to sunset; no Sundays); franchise ROW/easement permit (boring cutoffs 4 p.m. Mon–Thu and noon Fri, daily rig sign-off, mat, video of services, written notice, 5-gal absorbent, Fire Marshal spill report, City locate line and phased locates, Texas811 number, competent person, inspector before pavement cuts); Code 3.08.133–.135 encroachments (Ord. 24-21); Engineering Design Manual (6% lime PI <15, 95% at +2% embankment, 6 in topsoil, no backfill before inspection, 4:1 daylight slopes).
+  - Corinth: I-35 corridor, Denton County; ROW Permitting page (contractor registration, Civic Access, City locates, permit on site); ROW Permitting and Construction Manual (dig hours 7–4:30 Mon–Thu, to 11:30 Fri; 48 h notice; thoroughfare peaks 7–9 and 3–6; 3x3 sign; 72 h posting; 48 in under pavement, 24 in parkway; 2 ft crossings potholed; no jetting or missiles; pits 5 ft off roadway; bore concrete; no cuts in new asphalt 60 months; median tree bores 48 in, fence 12 in outside drip line; 5-in lifts at 95%; vacuum excavator containment; 14-day stabilization).
+  - Murphy: FM 544 commuter city, Collin County; Code 16.04.091 (2 City working days; TxDOT permit plus City permit); ROW/Easement permit form (no boring Fridays, City and NTMWD locates, 48 h, 14-day locates, permit after first locate, lane closure plan, TMUTCD); noise 9 p.m.–7 a.m.; Civil Construction Plan checklist (OpenGov, 4:1, interim drainage maps, FEMA note, tree survey, moisture conditioning note, ~3-week review); standard details list.
+  - Ennis: I-45, SE Ellis County; Infrastructure Design Standards Oct. 2024 (asphalt residential streets 30 ft B-B in 50 ft ROW, 2.5 in Type C over 8 in base; concrete collector/commercial on 8 in lime with 4-day mellowing for sulfates; proof rolling; joints sawed in 24 h, sealed in 96 h; 7 days or 3,200 psi; street cuts only with written approval; TxDOT Dallas District first; 40 in water cover; inspector overtime); ROW application (City locates before applying, 48 h notice, police and fire 24 h via dispatch, door hangers).
+  - Seagoville: Highway 175, SE Dallas County; Code 21.13 Div. 2 (Ord. 14-2017: 7 a.m. to 30 min before sundown weekdays, Saturday by Thursday-noon notice) and Div. 3 (Ord. 29-2018: thoroughfare closures barred 6:30–9 and 3:30–7, open by sunset, 24 h police/fire notice, barricading by traffic-control firm or approved staff, same-day trenching and 200 ft limit, double saw cut, 2-year warranty, 1 h backfill notice, 95% at -2/+4, fencing, silt fence, dust stop).
+- Resource Run 10: what-size-skid-steer-do-i-need (Bobcat S510, S590, S650, S770, T66, T76 published specs; Forney, Ennis, Seagoville, Murphy tie-ins) — existing loader guides compare machine types but none sized a skid steer; working-near-overhead-power-lines (Texas HS ch. 752; OSHA 1926.600(a)(6), 1926.1400 scope, 1926.1408 Table A and encroachment precautions, 1926.1409, 1926.1411 Table T; Corinth and Weatherford utility lists) — power lines were only a short section in the boom lift and telehandler guides. A planned erosion-control guide was dropped because the TCEQ site was down (temporary homepage; all stormwater pages 404) and its sources couldn't be verified.
 
 - Batch 3 (chosen by 2020 Census size among uncovered DFW cities; Denton skipped because its site couldn't be verified):
   - Garland: a largely built-out first-ring suburb converting older industrial buildings and repositioning aging retail; forklifts, scissor lifts, compact equipment.
@@ -215,3 +225,10 @@ template unchanged.
 - Similarity gate on the rendered box build against all 60 city pages: all five PASS (max cosine 0.408, Sachse vs Frisco). See published-pages.md.
 - Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
 - Next in line for Batch 11 (verify first): next uncovered DFW places below Benbrook 24,520 by 2020 Census (Saginaw 23,890, then Watauga and Forney per the 2020 popest base); Balch Springs 27,685 stays open until its code and documents can be read.
+
+## Batch 11 notes — 2026-12-10
+
+- Built on the Mac from box-prepared parts; similarity gate run on the box against the Mac's rendered build. Heroes generated with Flux.1-schnell (AI Horde) because GenerateImage wasn't available this run; manufacturer-style decals inpainted before encoding (see hero-image-style.md).
+- Similarity gate against all 65 city pages: all five PASS (max cosine 0.407, Forney vs Benbrook). See published-pages.md.
+- Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
+- Next in line for Batch 12 (verify first): Saginaw 23,890 and Watauga (both need their municode chapters read), Balch Springs 27,685 (still open), then the next uncovered DFW places below Seagoville 18,446 by 2020 Census.

@@ -125,6 +125,11 @@ export const cityPageRegions: Record<string, RegionSlug> = {
   "texas/colleyville": "dfw-metro",
   "texas/university-park": "dfw-metro",
   "texas/benbrook": "dfw-metro",
+  "texas/forney": "dfw-metro",
+  "texas/corinth": "dfw-metro",
+  "texas/murphy": "dfw-metro",
+  "texas/ennis": "dfw-metro",
+  "texas/seagoville": "dfw-metro",
 };
 
 export function getRegion(slug: string) {

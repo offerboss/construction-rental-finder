@@ -1,6 +1,6 @@
 # CRF Published Pages
 
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 ## Batch Log
 
@@ -617,3 +617,46 @@ Repeated copy is the shared section chrome, source labels and common factual phr
 
 ### Word counts (rendered <main>, box build)
 Greenville 1,639; Sachse 1,494; Colleyville 1,410; University Park 1,536; Benbrook 1,305. Boring vs open cut 2,457; lane closures and traffic control 2,594 (slightly over the 2,400 target; report only). Not padded.
+
+## Batch 11 + Resource Run 10 (2026-12-10)
+
+Cities (next uncovered DFW places below Benbrook 24,520 by 2020 Census, QuickFacts POP010220 with Handbook of Texas tables agreeing; checked 2026-12-10): Forney 23,455; Corinth 22,634; Murphy 21,013; Ennis 20,159; Seagoville 18,446. Saginaw 23,890 and Watauga were skipped because their construction and right-of-way code chapters are only on municode, which returned a bot check to every fetch; Ennis and Seagoville, next in order, replaced them.
+Sitemap target: 102 + 5 cities + 2 guides = 109 (Mac build: 109). Heroes ship with the pages.
+
+Featured equipment: Forney trencher, mini-excavator, compactor, wheel-loader, skid-steer, excavator; Corinth mini-excavator, compactor, concrete-equipment, trencher, skid-steer, excavator; Murphy mini-excavator, trencher, compactor, excavator, skid-steer, concrete-equipment; Ennis wheel-loader, compactor, skid-steer, concrete-equipment, excavator, mini-excavator; Seagoville excavator, concrete-equipment, compactor, mini-excavator, skid-steer, trencher.
+
+City guides: Forney (boring vs open cut, utility locates, skid steer size); Corinth (boring vs open cut, lane closures, overhead power lines); Murphy (utility locates, trencher, site prep); Ennis (site prep, compaction, concrete equipment); Seagoville (trench safety, lane closures, skid steer size).
+
+Nearby (reciprocal): Forney ↔ Mesquite, Rockwall, Seagoville, Dallas; Corinth ↔ Denton, Lewisville, Flower Mound, Dallas; Murphy ↔ Plano, Wylie, Sachse, Dallas; Ennis ↔ Waxahachie, Midlothian, Dallas; Seagoville ↔ Mesquite, Forney, Dallas.
+
+Guide links: What size skid steer do I need — equipment cards skid-steer, wheel-loader, mini-excavator; inline Forney, Ennis, Murphy, Seagoville; skid steer vs mini excavator, trencher, wheel loader vs skid steer and rental checklist guides; linked from Forney and Seagoville. Working near overhead power lines — equipment cards boom-lift, telehandler, excavator, scissor-lift; inline Corinth, Weatherford; boom-lift, scissor-lift, telehandler and excavator equipment pages; telehandler size, boom lift and rental checklist guides; linked from Corinth.
+
+### Sources (fetched 2026-12-10)
+- Census QuickFacts and Handbook of Texas entries for all five (Handbook pages read through the fetch tool; direct requests get a bot check, as in earlier batches).
+- Forney: Construction Inspections (/920); franchise ROW/Easement Use and Excavation Permit (DocumentCenter 106); Engineering Design Manual / standard notes (DocumentCenter 105); Code 3.08.131–.138 (ecode360 44842109).
+- Corinth: Right of Way Permitting (/3044); Public Right of Way Permitting and Construction Manual (DocumentCenter 830); ROW construction permit application (DocumentCenter 828).
+- Murphy: Code 16.04.091 (ecode360 39764855); ROW/Easement Permit (DocumentCenter 30); noise article (ecode360 39764400); Civil Construction Plan checklist (DocumentCenter 10500); Standards and Specifications (/1984).
+- Ennis: Infrastructure Design Standards adopted 2024-10-15; ROW construction permit application.
+- Seagoville: Code 21.13 Div. 2 (ecode360 39827988) and Div. 3 (ecode360 39828146).
+- Resource Run 10: Bobcat S510, S590, S650, S770, T66 and T76 spec pages (the S450 page returned 503 and wasn't used); Texas Health and Safety Code ch. 752; eCFR 29 CFR 1926.600, 1926.1400, 1926.1408, 1926.1409, 1926.1411.
+
+### Source conflicts and omissions (Batch 11 / Resource Run 10)
+- Corinth hours: an NCTCOG-hosted ordinance copy (sec. 95-259) says 7 a.m. to 30 minutes before sundown with Saturday by Thursday noon, but it is an unnumbered model, and the adopted Ord. 17-06-01-06 PDF is a scanned image that couldn't be read. The page uses the City's construction manual hours (7 a.m.–4:30 p.m. Mon–Thu, to 11:30 a.m. Fri). Recheck against the adopted ordinance.
+- Forney: a construction-hours ordinance that treats deliveries as construction activity was found only as an unnumbered agenda draft; only the hours on the City's Construction Inspections page are used and the deliveries clause is omitted.
+- Seagoville: the Handbook calls the road State Highway 175; the page says Highway 175.
+- Skid steer guide: the rated-capacity-to-tipping-load ratio is stated only where it is exact (S590, S650, S770 at 50%; T66 at 35%); the S510 and T76 ratios aren't round and are not characterized.
+- TCEQ was down on 2026-12-10 (temporary homepage; stormwater pages 404), including the construction stormwater URL cited on existing pages as `tceqConstructionStormwater`. Recheck at Friday QA.
+- No prices or fees used.
+
+### Similarity gate (Mac build copied to the box, all 65 city pages; TF-IDF 1–2 gram cosine, 5-gram Jaccard, % of the page's 5-grams found on any other city page, after city/state normalization; `gate.py` using `02_analyze.py`; `03_guardrail.py` vs the 2026-11-12 audit corpus agrees within 0.05)
+| Page | Highest cosine | Closest page | Jaccard5 | Repeated copy | Main sections responsible | Result |
+|---|---|---|---|---|---|---|
+| Forney | 0.407 | Benbrook | 0.043 | 15.9% | Before You Rent (19.0%), FAQ (22.9%) | PASS |
+| Corinth | 0.406 | Arlington | 0.027 | 16.0% | Before You Rent (16.6%), FAQ (18.9%) | PASS |
+| Murphy | 0.397 | Lancaster | 0.026 | 14.4% | Before You Rent (14.7%), intro (21.9%) | PASS |
+| Ennis | 0.368 | Forney | 0.033 | 9.3% | Before You Rent (13.1%), intro (14.7%) | PASS |
+| Seagoville | 0.385 | Lancaster | 0.039 | 18.0% | Before You Rent (24.0%), FAQ (25.1%) | PASS |
+Repeated copy is the shared section chrome, source labels and common factual phrases (Texas811 notice, hour ranges, compaction specs). No generic section was added to any page. Guides vs the other 19 guides: what-size-skid-steer-do-i-need closest to skid-steer-vs-mini-excavator (cosine 0.411, Jaccard5 0.013); working-near-overhead-power-lines closest to telehandler-vs-forklift (cosine 0.468, Jaccard5 0.026).
+
+### Word counts (rendered <main>, Mac build)
+Forney 1,428; Corinth 1,447; Murphy 1,307; Ennis 1,296; Seagoville 1,368. What size skid steer do I need 2,590; working near overhead power lines 2,538 (slightly over the 2,400 target; report only). Not padded.

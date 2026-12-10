@@ -45,6 +45,11 @@ import {
   colleyville,
   universityPark,
   benbrook,
+  forney,
+  corinth,
+  murphy,
+  ennis,
+  seagoville,
   mesa,
   tempe,
   fortCollins,
@@ -213,7 +218,7 @@ export const states: State[] = [
     seasonTip:
       "Rain and summer heat can shift schedules, so it helps to confirm flexible delivery and pickup windows.",
     cities: cities("texas", [
-      { name: "Dallas", slug: "dallas", region: "the Dallas–Fort Worth area", shortDescription: "Dallas is a major North Texas city at the heart of the Dallas–Fort Worth metroplex.", nearbyCities: ["arlington", "irving", "plano", "frisco", "mckinney", "garland", "grand-prairie", "mesquite", "carrollton", "richardson", "denton", "lewisville", "allen", "flower-mound", "mansfield", "north-richland-hills", "rowlett", "euless", "wylie", "desoto", "grapevine", "bedford", "cedar-hill", "burleson", "rockwall", "fort-worth", "little-elm", "haltom-city", "keller", "the-colony", "coppell", "lancaster", "waxahachie", "duncanville", "hurst", "farmers-branch", "midlothian", "cleburne", "southlake", "weatherford", "prosper", "greenville", "sachse", "colleyville", "university-park", "benbrook"] },
+      { name: "Dallas", slug: "dallas", region: "the Dallas–Fort Worth area", shortDescription: "Dallas is a major North Texas city at the heart of the Dallas–Fort Worth metroplex.", nearbyCities: ["arlington", "irving", "plano", "frisco", "mckinney", "garland", "grand-prairie", "mesquite", "carrollton", "richardson", "denton", "lewisville", "allen", "flower-mound", "mansfield", "north-richland-hills", "rowlett", "euless", "wylie", "desoto", "grapevine", "bedford", "cedar-hill", "burleson", "rockwall", "fort-worth", "little-elm", "haltom-city", "keller", "the-colony", "coppell", "lancaster", "waxahachie", "duncanville", "hurst", "farmers-branch", "midlothian", "cleburne", "southlake", "weatherford", "prosper", "greenville", "sachse", "colleyville", "university-park", "benbrook", "forney", "corinth", "murphy", "ennis", "seagoville"] },
       houston,
       austin,
       sanAntonio,
@@ -263,6 +268,11 @@ export const states: State[] = [
       colleyville,
       universityPark,
       benbrook,
+      forney,
+      corinth,
+      murphy,
+      ennis,
+      seagoville,
     ]),
     faqs: [
       { question: "What construction equipment is commonly rented in Texas?", answer: "Excavators, skid steers, telehandlers, aerial lifts and forklifts are common across residential, commercial and industrial projects. Compaction equipment and generators are frequent choices for site work." },

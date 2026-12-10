@@ -267,6 +267,32 @@ export const sources = {
   benbrookDesignStandards: { label: "City of Benbrook Design Standards and Criteria (PDF)", url: "https://www.benbrook-tx.gov/DocumentCenter/View/14/Design_Standards_and_Criteria" },
   benbrookIswm: { label: "City of Benbrook iSWM Criteria Manual, Oct. 2026 (PDF)", url: "https://www.benbrook-tx.gov/DocumentCenter/View/10491/iSWM-Criteria-Manual" },
   benbrookPlanReview: { label: "City of Benbrook: Engineering Plan Review, private projects", url: "https://www.benbrook-tx.gov/756/Engineering-Plan-Review---Private-Projec" },
+  tshaForney: { label: "Handbook of Texas: Forney, TX", url: "https://www.tshaonline.org/handbook/entries/forney-tx" },
+  censusForney: { label: "U.S. Census Bureau QuickFacts: Forney city, Texas", url: "https://www.census.gov/quickfacts/fact/table/forneycitytexas/POP010220" },
+  forneyInspections: { label: "City of Forney: Construction Inspections (hours of construction)", url: "https://www.forneytx.gov/920/Construction-Inspections" },
+  forneyRowPermit: { label: "City of Forney Right-of-Way/Easement Use and/or Excavation Permit (PDF)", url: "https://www.forneytx.gov/DocumentCenter/View/106/Right-of-Way-Permit-PDF" },
+  forneyEncroachment: { label: "City of Forney Code secs. 3.08.131–3.08.135, Administrative Permitting Process (Ord. 24-21)", url: "https://ecode360.com/44842109" },
+  forneyEds: { label: "City of Forney Engineering Design Manual, Oct. 2015 update (PDF)", url: "https://www.forneytx.gov/DocumentCenter/View/105/Engineering-Design-Standards-2015-PDF" },
+  tshaCorinth: { label: "Handbook of Texas: Corinth, TX (Denton County)", url: "https://www.tshaonline.org/handbook/entries/corinth-tx-denton-county" },
+  censusCorinth: { label: "U.S. Census Bureau QuickFacts: Corinth city, Texas", url: "https://www.census.gov/quickfacts/fact/table/corinthcitytexas/POP010220" },
+  corinthRowPermitting: { label: "City of Corinth: Right of Way Permitting", url: "https://www.corinthtx.gov/3044/Right-of-Way-Permitting" },
+  corinthRowManual: { label: "City of Corinth Public Right of Way Permitting and Construction Manual (PDF)", url: "https://www.corinthtx.gov/DocumentCenter/View/830/Public-Right-Of-Way-Permitting-and-Construction-Manual" },
+  corinthRowApplication: { label: "City of Corinth Right of Way/Utility Work Permit Application (PDF)", url: "https://www.corinthtx.gov/DocumentCenter/View/828/Right-of-Way-Application" },
+  tshaMurphy: { label: "Handbook of Texas: Murphy, TX (Collin County)", url: "https://www.tshaonline.org/handbook/entries/murphy-tx-collin-county" },
+  censusMurphy: { label: "U.S. Census Bureau QuickFacts: Murphy city, Texas", url: "https://www.census.gov/quickfacts/fact/table/murphycitytexas/POP010220" },
+  murphyRowCode: { label: "City of Murphy Code secs. 16.04.091–16.04.095, Cuts or Excavations in Right-of-Way or Easement", url: "https://ecode360.com/39764855" },
+  murphyRowPermit: { label: "City of Murphy Right of Way/Easement Permit and Guidelines (PDF)", url: "https://www.murphytx.org/DocumentCenter/View/30/Right-of-WayEasement-Permit-Application" },
+  murphyNoise: { label: "City of Murphy Code Art. 14.04, Noise", url: "https://ecode360.com/39764400" },
+  murphyCivilChecklist: { label: "City of Murphy Civil Construction Plan Checklist (PDF)", url: "https://www.murphytx.org/DocumentCenter/View/10500/Checklist---Civil-Construction-Plan" },
+  murphyStandards: { label: "City of Murphy Standards and Specifications", url: "https://www.murphytx.org/1984/Standards-and-Specifications" },
+  tshaEnnis: { label: "Handbook of Texas: Ennis, TX", url: "https://www.tshaonline.org/handbook/entries/ennis-tx" },
+  censusEnnis: { label: "U.S. Census Bureau QuickFacts: Ennis city, Texas", url: "https://www.census.gov/quickfacts/fact/table/enniscitytexas/POP010220" },
+  ennisDesignStandards: { label: "City of Ennis Infrastructure Design Standards, adopted Oct. 15, 2024 (PDF)", url: "https://www.ennistx.gov/media/Departments/PublicWorks/Documents/20241015%20Ennis%20Infrastructure%20Design%20Standards.pdf" },
+  ennisRowPermit: { label: "City of Ennis Application for Right-of-Way Construction Permit (PDF)", url: "https://www.ennistx.gov/media/Departments/PublicWorks/Documents/Right%20of%20Way%20Permit%20Application.pdf" },
+  tshaSeagoville: { label: "Handbook of Texas: Seagoville, TX", url: "https://www.tshaonline.org/handbook/entries/seagoville-tx" },
+  censusSeagoville: { label: "U.S. Census Bureau QuickFacts: Seagoville city, Texas", url: "https://www.census.gov/quickfacts/fact/table/seagovillecitytexas/POP010220" },
+  seagovilleRowManagement: { label: "City of Seagoville Code Art. 21.13, Div. 2, Right-of-Way Management (hours, permits)", url: "https://ecode360.com/39827988" },
+  seagovilleRowTechnical: { label: "City of Seagoville Code Art. 21.13, Div. 3, Technical Specifications (closures, cuts, backfill)", url: "https://ecode360.com/39828146" },
 } satisfies Record<string, SourceLink>;
 
 // Guide links render only once the guide is published in resources.ts.
@@ -530,7 +556,7 @@ export const plano: CityEntry = {
     { question: "How does clay soil affect equipment in Plano-area projects?", answer: "Expansive clay like Houston Black is very hard when dry and sticky when wet. Rubber tracks keep traction better than tires on soft ground, ground mats protect drives and lawns, and padfoot rollers are a common choice for compacting clay fill." },
     { question: "Should I rent a mini excavator or a full-size excavator for a teardown?", answer: "For most residential teardowns, utility tie-ins and footing work, a mini excavator fits the lot and leaves less surface damage. A larger excavator makes sense for commercial demolition or deep cuts where there's room to stage it and load trucks. Share the depth, access width and what has to be hauled off." },
   ],
-  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "sachse", "dallas"],
+  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "sachse", "murphy", "dallas"],
   heroImage: {
     src: "/images/locations/plano-tx-construction-equipment-rental.webp",
     alt: "Mini excavator digging a footing trench beside a compact track loader on an infill lot between homes in Plano, Texas",
@@ -890,7 +916,7 @@ export const mesquite: CityEntry = {
     { question: "When can I work in Mesquite's right-of-way?", answer: "From one hour after sunrise until sunset, Monday through Friday. Saturday work needs City approval 48 hours ahead, Sundays and City holidays are off-limits except for emergencies, and lane closures on major thoroughfares run 8:30 a.m. to 4 p.m." },
     { question: "Do I need FAA notice to use a crane or tall lift near Mesquite Metro Airport?", answer: "It depends on height and distance. Because the runway is longer than 3,200 feet, FAA notice is required for anything that would exceed a 100:1 surface extending 20,000 feet from it, or that is more than 200 feet tall, and temporary cranes count. If you need to file, do it at least 45 days before work starts." },
   ],
-  nearbyCities: ["garland", "dallas"],
+  nearbyCities: ["garland", "forney", "seagoville", "dallas"],
   heroImage: {
     src: "/images/locations/mesquite-tx-construction-equipment-rental.webp",
     alt: "Padfoot soil compactor on a prepared dirt pad with an excavator on a soil pile behind it in Mesquite, Texas",
@@ -1105,7 +1131,7 @@ export const denton: CityEntry = {
     { question: "What equipment suits downtown Denton renovations?", answer: "Plan for lifts and compact handlers first: articulating boom lifts and scissor lifts for facades and interiors, and telehandlers for materials on tight lots. Measure gate width, overhead lines and staging space before you book." },
     { question: "When can I start grading a Denton site with public improvements?", answer: "After Civil Engineering Plans are approved, pre-construction steps are complete and the City issues Notice to Proceed. Public improvements generally have to be accepted before private building work proceeds. Confirm the sequence with your Development Project Facilitator." },
   ],
-  nearbyCities: ["lewisville", "frisco", "carrollton", "little-elm", "dallas"],
+  nearbyCities: ["lewisville", "frisco", "carrollton", "little-elm", "corinth", "dallas"],
   heroImage: {
     src: "/images/locations/denton-tx-construction-equipment-rental.webp",
     alt: "Compact track loader and scissor lift on a gravel lot beside an old red-brick building under oak trees in Denton, Texas",
@@ -1176,7 +1202,7 @@ export const lewisville: CityEntry = {
     { question: "Where is larger site work happening in Lewisville?", answer: "City long-range plans focus larger mixed-use and redevelopment energy on the I-35E corridor and on Northern and Southern Gateway sites of roughly 300 and 325 acres. Those pads typically need excavators, rollers, boom lifts and telehandlers as buildings rise." },
     { question: "Do I need 811 before digging in Lewisville?", answer: "Yes. Texas law requires one-call notice at least 48 hours before excavating, excluding weekends and holidays. Private service lines on older lots are not marked by franchise locates, so plan to find them with plans or potholing." },
   ],
-  nearbyCities: ["denton", "carrollton", "frisco", "little-elm", "the-colony", "dallas"],
+  nearbyCities: ["denton", "carrollton", "frisco", "little-elm", "the-colony", "corinth", "dallas"],
   heroImage: {
     src: "/images/locations/lewisville-tx-construction-equipment-rental.webp",
     alt: "Excavator loading a dump truck next to a wheel loader on a red clay pad by a frontage road in Lewisville, Texas",
@@ -1318,7 +1344,7 @@ export const flowerMound: CityEntry = {
     { question: "What equipment suits a Lakeside Business District build?", answer: "Plan excavators and rollers for the pad, then telehandlers, boom lifts and forklifts as the building and warehouse areas come online. Confirm gate width, slab capacity and delivery routes on landscaped campuses." },
     { question: "Can I start early to beat the summer heat in Flower Mound?", answer: "Weekday work may start at 7 a.m., which is the Town's limit. Earlier starts are not allowed under the published construction hours, even in summer heat." },
   ],
-  nearbyCities: ["lewisville", "carrollton", "denton", "grapevine", "keller", "coppell", "southlake", "dallas"],
+  nearbyCities: ["lewisville", "carrollton", "denton", "grapevine", "keller", "coppell", "southlake", "corinth", "dallas"],
   heroImage: {
     src: "/images/locations/flower-mound-tx-construction-equipment-rental.webp",
     alt: "Telehandler lifting lumber at a wood-frame house with tree-protection fencing around oaks in Flower Mound, Texas",
@@ -1675,7 +1701,7 @@ export const wylie: CityEntry = {
     { question: "Where do I file engineering and ROW permits in Wylie?", answer: "Online through the City's CitizenServe portal. Construction Permit and Contractor Registration applications for the right-of-way are filed there, registration is good for one year, and the old ROW permit email has been discontinued." },
     { question: "What equipment suits a new Wylie subdivision?", answer: "Excavators, trenchers, rollers and compact track loaders for early site work, then telehandlers for framing and roofing. Share pad size, soil report and delivery windows with the provider." },
   ],
-  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "greenville", "sachse", "dallas"],
+  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "greenville", "sachse", "murphy", "dallas"],
   heroImage: {
     src: "/images/locations/wylie-tx-construction-equipment-rental.webp",
     alt: "Trencher and compact track loader beside a fresh utility trench in a subdivision with framed houses at golden hour",
@@ -2106,7 +2132,7 @@ export const rockwall: CityEntry = {
     { question: "Can I deliver a rental on Saturday in Rockwall?", answer: "Deliveries fall under the same hours as the work: 8 a.m. to 7 p.m. on Saturday. If the job needs a City Engineering inspection that day, request it in writing by noon Thursday." },
     { question: "What do I need before building a seawall on Lake Ray Hubbard in Rockwall?", answer: "A takeline lease from Building Inspections, then a seawall permit from the Engineering Department with a sealed structural design before any boat-related structure is permitted." },
   ],
-  nearbyCities: ["rowlett", "garland", "wylie", "greenville", "dallas"],
+  nearbyCities: ["rowlett", "garland", "wylie", "greenville", "forney", "dallas"],
   heroImage: {
     src: "/images/locations/rockwall-tx-construction-equipment-rental.webp",
     alt: "Padfoot roller and skid steer compacting a fenced fill pad on a lakeside lot in Rockwall, Texas",
@@ -2623,7 +2649,7 @@ export const waxahachie: CityEntry = {
     { question: "Can I fill land in a Waxahachie floodplain?", answer: "Only with permits. The City says any development in the floodplain without a permit is illegal and asks builders to contact Planning before building, filling or otherwise developing." },
     { question: "Can City inspectors work outside normal hours in Waxahachie?", answer: "Inspection after normal business hours can be arranged, but the developer is responsible for the City's additional inspection expense. Public Works lists a Saturday overtime inspection request for public infrastructure." },
   ],
-  nearbyCities: ["lancaster", "desoto", "cedar-hill", "midlothian", "dallas"],
+  nearbyCities: ["lancaster", "desoto", "cedar-hill", "midlothian", "ennis", "dallas"],
   heroImage: {
     src: "/images/locations/waxahachie-tx-construction-equipment-rental.webp",
     alt: "Wheel loader and excavator on a large graded clay pad with wood-framed houses under construction in Waxahachie, Texas",
@@ -3166,7 +3192,7 @@ export const midlothian: CityEntry = {
     { question: "Can I dig on the Midlothian escarpment?", answer: "Generally not. The Escarpment Zone along the Austin chalk and Eagle Ford shale contact is a no-build area for construction, clearing, excavation, filling and storage, except for listed exemptions or an approved Escarpment Development Plan." },
     { question: "When can Midlothian thoroughfare lanes be closed?", answer: "Not on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m., except in emergencies. Closures follow the TMUTCD, need a lane closure exhibit and 24 hours' notice to police and fire, and all roads reopen by sunset." },
   ],
-  nearbyCities: ["waxahachie", "cedar-hill", "mansfield", "grand-prairie", "cleburne", "dallas"],
+  nearbyCities: ["waxahachie", "cedar-hill", "mansfield", "grand-prairie", "cleburne", "ennis", "dallas"],
   heroImage: {
     src: "/images/locations/midlothian-tx-construction-equipment-rental.webp",
     alt: "Excavator and padfoot roller compacting clay fill in a utility trench on a new tract in Midlothian, Texas",
@@ -3841,7 +3867,7 @@ export const sachse: CityEntry = {
     { question: "Who locates City water and sewer lines in Sachse?", answer: "The City's Public Works coordinator, with at least 48 hours' notice. Use Texas811 for other utilities; no work is allowed until all locates are marked." },
     { question: "Do I need a trench safety plan in Sachse?", answer: "On work under the City's construction notes, yes. A plan sealed by a Texas professional engineer, naming the competent person, goes to the City before excavation and stays on site." },
   ],
-  nearbyCities: ["garland", "wylie", "rowlett", "richardson", "plano", "dallas"],
+  nearbyCities: ["garland", "wylie", "rowlett", "richardson", "plano", "murphy", "dallas"],
   heroImage: {
     src: "/images/locations/sachse-tx-construction-equipment-rental.webp",
     alt: "Wheel loader spreading lime-treated clay beside a smooth-drum roller on a new street subgrade in Sachse, Texas",
@@ -4060,4 +4086,369 @@ export const benbrook: CityEntry = {
     alt: "Mini excavator potholing beside a saw-cut asphalt patch and cones on a suburban street in Benbrook, Texas",
   },
   guides: [utilityLocatesGuideLink, concreteGuideLink, boringGuideLink],
+};
+
+const skidSteerSizeGuideLink: CityGuideLink = {
+  slug: "what-size-skid-steer-do-i-need",
+  reason: "Rated operating capacity, width, lift height and hydraulic flow for choosing a skid steer or track loader.",
+};
+
+const powerLinesGuideLink: CityGuideLink = {
+  slug: "working-near-overhead-power-lines",
+  reason: "The Texas 6-foot rule, OSHA clearance tables and who to call before a boom or bed goes up near a line.",
+};
+
+export const forney: CityEntry = {
+  name: "Forney",
+  slug: "forney",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Forney is on U.S. Highway 80 about twenty-three miles east of Dallas in northwestern Kaufman County.",
+  metaDescription:
+    "Construction equipment rentals in Forney, TX: trenchers, mini excavators and compactors for US 80 growth, with early boring cutoffs, City locates and lime-treated streets.",
+  localIntro: [
+    "Forney is on U.S. Highway 80 about twenty-three miles east of Dallas, in northwestern Kaufman County. The Handbook of Texas describes the land the first settlers found as a broad expanse of blackland prairie, and it records 5,588 residents in 2000. The 2020 Census counted 23,455.",
+    "That growth means new subdivision streets and a steady run of franchise utility work. Forney's own rules for both are unusually specific: boring stops in mid-afternoon, City lines are located on a separate request, and new streets sit on lime-treated subgrade.",
+  ],
+  useCaseContext: [
+    "Franchise utilities and their subcontractors working in City right-of-way or easements use the City's Right-of-Way/Easement Use and Excavation Permit, which stays on site while work is underway. The form asks for a Texas811 confirmation number and the name of the OSHA competent person who will inspect trenches deeper than 5 feet, and plans are required whenever pavement will be cut.",
+    "The permit's boring procedures reach past the street itself. The rig gets a daily inspection with a sign-off and a protective mat when it sits on pervious soil, every property along the route gets written notice before work, and existing services are checked on date-stamped video before and after the bore.",
+    "On new streets, the Engineering Design Manual sets the earthwork: embankment compacted to 95 percent Standard Proctor at 2 percent or more above optimum moisture, lime-stabilized subgrade, and topsoil stripped and spread back at least 6 inches deep on lots, parkways and medians rather than hauled off as spoil.",
+  ],
+  featuredEquipment: [
+    { slug: "trencher-rental", reason: "Neighborhood conduit runs, worked in phases so City and franchise locates stay current." },
+    { slug: "mini-excavator-rental", reason: "Bore pits and potholes finished ahead of the 4 p.m. boring cutoff Monday through Thursday." },
+    { slug: "compactor-rental", reason: "Trench backfill and embankment compacted on the wet side of optimum, as the City's notes require." },
+    { slug: "wheel-loader-rental", reason: "Stockpiling stripped topsoil and spreading it back over lots, parkways and medians." },
+    { slug: "skid-steer-rental", reason: "Finish grading parkways and drainage side slopes to the City's 4-to-1 limit." },
+    { slug: "excavator-rental", reason: "Water, sewer and storm lines for new subdivisions, left open until a City inspector signs off." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Construction hours",
+      text: "In residential areas, construction is allowed from 7 a.m. to 6 p.m. Monday through Friday and 8 a.m. to 6 p.m. on Saturday, with none on Sundays or federal holidays. Commercial construction runs from 7 a.m. until sunset on weekdays and 8 a.m. until sunset on Saturday, and is prohibited on Sundays.",
+      sources: [sources.forneyInspections],
+    },
+    {
+      title: "Boring cutoffs and rig rules",
+      text: "Under the City's right-of-way permit, boring isn't allowed after 4 p.m. Monday through Thursday, after noon on Friday, or at any time on weekends and City holidays. Each bore machine location keeps a 5-gallon bucket of absorbent, and a hydraulic fluid spill has to be reported to the City Fire Marshal immediately. The City can stop work on the spot if these conditions aren't met.",
+      sources: [sources.forneyRowPermit],
+    },
+    {
+      title: "City locates and Texas811",
+      text: "City water and sewer locates are requested through the City's locate line, and the 48-hour response time starts only after a representative confirms the request. Work over a large area, such as fiber through a whole neighborhood, is located in phases, and on projects longer than two weeks both City and franchise locates have to be kept up to date. The permit also records the Texas811 confirmation number for the other operators.",
+      sources: [sources.forneyRowPermit, sources.texas811],
+    },
+    {
+      title: "Pavement cuts and restoration",
+      text: "No pavement may be cut or repaired without prior notice to and inspection by a City Construction Inspector, and the contractor calls the inspector again when the work is done. Disturbed areas go back to their previous condition or better, restoration meets City design standards, and damage to right-of-way facilities is the contractor's responsibility.",
+      sources: [sources.forneyRowPermit],
+    },
+    {
+      title: "Encroachments in right-of-way and easements",
+      text: "Placing a structure or improvement in City right-of-way or an easement takes an approved application and a license or encroachment agreement under Code sections 3.08.133 through 3.08.135 (Ordinance 24-21). The City Engineer can ask for reports on stormwater flows and drainage, and denies an application that would interfere with use of the easement, create a safety hazard or conflict with the City's plans for the right-of-way.",
+      sources: [sources.forneyEncroachment],
+    },
+    {
+      title: "Street subgrade and slopes",
+      text: "The Engineering Design Manual puts streets and alleys on lime-stabilized subgrade with at least 6 percent lime and a plasticity index under 15, unless subgrade testing finds excessive sulfates. Public work can't be backfilled or covered before City inspection, two-way traffic stays open along the project, and side slopes of roadside \"daylight\" drainage can be no steeper than 4 to 1.",
+      sources: [sources.forneyEds, sources.tshaForney, sources.censusForney],
+    },
+  ],
+  faqs: [
+    { question: "What are construction hours in Forney?", answer: "Residential areas: 7 a.m. to 6 p.m. weekdays and 8 a.m. to 6 p.m. Saturday, with no work on Sundays or federal holidays. Commercial construction: 7 a.m. to sunset weekdays and 8 a.m. to sunset Saturday, with no work on Sundays." },
+    { question: "When does boring have to stop in Forney?", answer: "By 4 p.m. Monday through Thursday and by noon on Friday under the City's right-of-way permit. Boring isn't allowed on weekends or City holidays." },
+    { question: "How do I get City utility locates in Forney?", answer: "Call the City's locate line on the right-of-way permit and wait for a representative to confirm; the 48-hour response time starts then. Texas811 covers the other operators, and the permit asks for that confirmation number." },
+    { question: "What subgrade do new streets in Forney need?", answer: "Lime-stabilized subgrade with at least 6 percent lime and a plasticity index under 15, unless testing finds excessive sulfates. Embankment is compacted to 95 percent Standard Proctor at 2 percent or more above optimum moisture." },
+  ],
+  nearbyCities: ["mesquite", "rockwall", "seagoville", "dallas"],
+  heroImage: {
+    src: "/images/locations/forney-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator beside a pit dug in a grass parkway next to a new sidewalk and curb in Forney, Texas",
+  },
+  guides: [boringGuideLink, utilityLocatesGuideLink, skidSteerSizeGuideLink],
+};
+
+export const corinth: CityEntry = {
+  name: "Corinth",
+  slug: "corinth",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Corinth is six miles southeast of Denton along the Interstate 35 corridor in Denton County.",
+  metaDescription:
+    "Construction equipment rentals in Corinth, TX: mini excavators, compactors and saws for right-of-way work, with a Friday-noon dig stop, 48-inch bores and median tree rules.",
+  localIntro: [
+    "Corinth is six miles southeast of Denton in Denton County. The Handbook of Texas ties its growth to development along Interstate 35 between Dallas and Denton, from 1,264 residents in 1980 to 11,325 in 2000; the 2020 Census counted 22,634.",
+    "In a city that grew as a commuter suburb, much of the equipment work happens in streets, parkways and medians. Corinth's Public Right of Way Permitting and Construction Manual sets the terms for it: short digging days, deep bores and fences around median trees.",
+  ],
+  useCaseContext: [
+    "Before any construction in City right-of-way or easements, a contractor registers as a right-of-way contractor, gets an approved permit through the City's Civic Access portal and completes all City water, sewer, utility and traffic line locates. The approved permit and plans stay on the job.",
+    "Permit plans show bore lengths and depths, the City lines near the route and every tree and shrub in the right-of-way with its protection. Concrete streets and driveways are bored rather than cut, and an open-cut creek crossing needs a stormwater pollution prevention plan and 4 feet of clearance below the stream bed.",
+    "The manual also covers cleanup. Boring mud and waste are trapped with a vacuum excavator or similar so they don't reach the street or storm drains, sediment is swept off pavement rather than washed into inlets, and bare ground is matted, hydromulched or sodded within 14 days after construction.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Potholes at every City line the route crosses, and bore pits set at least 5 feet off the roadway." },
+    { slug: "compactor-rental", reason: "Trench and pit backfill in loose lifts no deeper than 5 inches, compacted to 95 percent Standard Proctor." },
+    { slug: "concrete-equipment-rental", reason: "Full-depth saw cuts at existing joints where concrete removal is approved, and matching restoration." },
+    { slug: "trencher-rental", reason: "Parkway conduit, which the manual sets at least 24 inches deep." },
+    { slug: "skid-steer-rental", reason: "Daily debris removal and sweeping sediment off streets instead of washing it into drains." },
+    { slug: "excavator-rental", reason: "Deeper crossings under water, sewer and storm mains with 2 feet of vertical clearance." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Digging hours in the right-of-way",
+      text: "Unless the City authorizes it in writing, excavation, trenching and boring in the right-of-way can't happen before 7 a.m., after 4:30 p.m. Monday through Thursday, or from 11:30 a.m. Friday until 7 a.m. Monday. The City may require overnight work to limit traffic disruption. After the permit is issued, give the City Engineer at least 48 hours' notice so an inspector can be assigned.",
+      sources: [sources.corinthRowManual],
+    },
+    {
+      title: "Thoroughfare peaks and public notice",
+      text: "Work can't interfere with traffic on streets in the Thoroughfare Development Plan from 7 to 9 a.m. or 3 to 6 p.m. on weekdays, and a partly closed street reopens when work stops for the day. A closure lasting more than a day needs a 3-by-3-foot sign naming the provider, the contractor and a 24-hour contact, and work lasting more than two weeks needs notices posted on adjacent properties at least 72 hours ahead.",
+      sources: [sources.corinthRowManual],
+    },
+    {
+      title: "Bore depth and crossings",
+      text: "Facilities under pavement go at least 48 inches below the top of pavement for the ultimate roadway width, and at least 24 inches deep in parkways. Crossings of water, sewer and drainage lines keep 2 feet of vertical clearance and are potholed and verified by a Public Works inspector before installation. Jetting and missile-type boring tools aren't allowed, and overcut bores are pressure grouted full length.",
+      sources: [sources.corinthRowManual],
+    },
+    {
+      title: "No cuts in new asphalt",
+      text: "No pavement cuts are made for 60 months after an asphalt street is built, rebuilt or resurfaced more than an inch thick. Concrete driveways and streets are bored, and the bore has to be long enough for the ultimate roadway width in the City's Thoroughfare Plan where right-of-way allows.",
+      sources: [sources.corinthRowManual],
+    },
+    {
+      title: "Median trees and landscaping",
+      text: "Trees in street medians are bored 48 inches below the ground, with entry and exit at least 24 inches outside the drip line. Work near any tree needs a temporary fence 12 inches outside the drip line that stays up, and stays closed, until the work is complete. The permittee pays for damaged landscaping and irrigation, and turf is replaced with matching sod.",
+      sources: [sources.corinthRowManual],
+    },
+    {
+      title: "Backfill and restoration",
+      text: "Backfill starts right after installation, in loose lifts no deeper than 5 inches compacted to 95 percent of Standard Proctor density (ASTM D698) within 2 points of optimum moisture, or with 1,500 psi flowable fill. Tell the inspector 24 hours before backfill is complete. Holes are backfilled daily or protected to OSHA standards, and temporary patches use hot or cold mix asphalt, never gravel.",
+      sources: [sources.corinthRowManual, sources.corinthRowPermitting, sources.corinthRowApplication, sources.tshaCorinth, sources.censusCorinth],
+    },
+  ],
+  faqs: [
+    { question: "When can I dig in Corinth's right-of-way?", answer: "From 7 a.m. to 4:30 p.m. Monday through Thursday and 7 to 11:30 a.m. on Friday, unless the City authorizes other times in writing. The City can also require overnight work." },
+    { question: "How deep do bores have to be in Corinth?", answer: "At least 48 inches below the top of pavement under streets, measured for the ultimate roadway width, and at least 24 inches in parkways. Missile and jetting tools aren't allowed." },
+    { question: "Can I cut a newly paved street in Corinth?", answer: "Not for 60 months after an asphalt street is built, rebuilt or resurfaced more than an inch thick. Concrete streets and driveways are bored." },
+    { question: "What has to happen before right-of-way work starts in Corinth?", answer: "Register as a right-of-way contractor, get the permit through Civic Access, complete the City's water, sewer, utility and traffic locates along with Texas811, and give the City Engineer 48 hours' notice." },
+  ],
+  nearbyCities: ["denton", "lewisville", "flower-mound", "dallas"],
+  heroImage: {
+    src: "/images/locations/corinth-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator potholing in a grassy street median near a large live oak and orange fencing in Corinth, Texas",
+  },
+  guides: [boringGuideLink, laneClosureGuideLink, powerLinesGuideLink],
+};
+
+export const murphy: CityEntry = {
+  name: "Murphy",
+  slug: "murphy",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Murphy is on Farm Road 544 about five miles east of Plano in south central Collin County.",
+  metaDescription:
+    "Construction equipment rentals in Murphy, TX: mini excavators, trenchers and compactors for utility and site work, with City and NTMWD locates and no boring on Fridays.",
+  localIntro: [
+    "Murphy is on Farm Road 544 about five miles east of Plano in south central Collin County. The Handbook of Texas describes a railroad shipping point that became a commuter community for Plano and Richardson, with 3,099 residents in 2000. The 2020 Census counted 21,013.",
+    "For equipment work in streets and easements, two details set Murphy apart: water and sewer locates involve both the City and the North Texas Municipal Water District, and the City's right-of-way permit form rules out boring on Fridays.",
+  ],
+  useCaseContext: [
+    "The contractor doing the digging pulls the Right of Way/Easement Permit through the Customer Service Department, at least two City working days before the work. The permit isn't issued until the first line locate is complete, and work can't begin until the contractor has a copy.",
+    "New development goes through civil plan review on the City's OpenGov portal, with a signed and sealed geotechnical report, a grading plan with no slope steeper than 4 to 1, interim drainage area maps for each phase of construction, a traffic control plan and erosion control details. The checklist puts the initial review at about three weeks.",
+    "Murphy's noise article sets a nighttime cutoff rather than a daytime window: no commercial construction equipment, and no power equipment operated outdoors in residential zones, from 9 p.m. to 7 a.m.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Service repairs and potholes in utility easements once City and NTMWD locates are marked." },
+    { slug: "trencher-rental", reason: "Franchise and irrigation runs scheduled inside the 14-day life of each City locate." },
+    { slug: "compactor-rental", reason: "Trench backfill under the City's asphalt trench repair details for residential streets." },
+    { slug: "excavator-rental", reason: "Storm sewer, detention and utility mains for development, built phase by phase." },
+    { slug: "skid-steer-rental", reason: "Grading to the 4-to-1 maximum slope and placing erosion control measures." },
+    { slug: "concrete-equipment-rental", reason: "Driveway returns, sidewalks and curb built to Murphy's standard construction details." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Permit for streets and easements",
+      text: "No person may install a utility or other encroachment, cut pavement or excavate in a public street, curb, easement or alley without a permit, applied for at least two City working days ahead except in an emergency (Code sec. 16.04.091). Work in state highway right-of-way needs a City permit in addition to the TxDOT permit, which is attached to the application.",
+      sources: [sources.murphyRowCode, sources.murphyRowPermit],
+    },
+    {
+      title: "City and NTMWD locates",
+      text: "The permit form lists City of Murphy water and sewer locates and the North Texas Municipal Water District separately, along with notice to cable, gas, power and telephone operators through the one-call system. City locates and Public Works inspections need 48 hours' notice, not counting weekends and holidays, and each locate is good for 14 days, so longer jobs request new ones until final inspection.",
+      sources: [sources.murphyRowPermit, sources.texas811],
+    },
+    {
+      title: "No boring on Fridays",
+      text: "The City's permit form states that no boring is permitted on Fridays, and it asks for the installation method, bore depth and line size. Street closures or obstructions need a lane closure plan, and the permit holder provides and maintains traffic warning devices under the current Texas Manual on Uniform Traffic Control Devices.",
+      sources: [sources.murphyRowPermit],
+    },
+    {
+      title: "Equipment noise at night",
+      text: "The noise article prohibits operating equipment used in commercial construction, repair, alteration or demolition on buildings, structures, streets or alleys between 9 p.m. and 7 a.m. the next day. Power equipment operated outdoors in residential zones has the same cutoff.",
+      sources: [sources.murphyNoise],
+    },
+    {
+      title: "Civil plans before site work",
+      text: "Civil construction plans need an approved construction plat or site plan first, then a sealed plan set with grading, drainage, utility, paving and traffic control sheets. Pavement sections show thickness, strength, subgrade and steel, with a detailed note on the pavement section when moisture conditioning is required.",
+      sources: [sources.murphyCivilChecklist, sources.murphyStandards],
+    },
+    {
+      title: "Grading, floodplain and trees",
+      text: "Grading plans include cross sections showing how new grades tie into neighboring property, and drainage plans carry the FEMA flood map note for Collin County, and City and FEMA floodplain limits. Plan sets also include an approved tree survey, mitigation or preservation plan where it applies.",
+      sources: [sources.murphyCivilChecklist, sources.tshaMurphy, sources.censusMurphy],
+    },
+  ],
+  faqs: [
+    { question: "Can I bore on a Friday in Murphy?", answer: "No. The City's Right of Way/Easement Permit form states that no boring is permitted on Fridays, so plan bores for Monday through Thursday." },
+    { question: "Who locates water and sewer lines in Murphy?", answer: "The City, through its inspection line, and the North Texas Municipal Water District for its lines; both are listed on the permit form. Requests need 48 hours' notice and each locate is good for 14 days." },
+    { question: "What hours can construction equipment run in Murphy?", answer: "The noise article bars commercial construction equipment from 9 p.m. to 7 a.m. the next day, and power equipment operated outdoors in residential zones in the same hours." },
+    { question: "How far ahead do I apply for a right-of-way permit in Murphy?", answer: "At least two City working days before the work. The permit isn't issued until the first line locate is complete." },
+  ],
+  nearbyCities: ["plano", "wylie", "sachse", "dallas"],
+  heroImage: {
+    src: "/images/locations/murphy-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator digging in a grassy utility easement with marking flags beside wood privacy fences in Murphy, Texas",
+  },
+  guides: [utilityLocatesGuideLink, trencherGuideLink, sitePrepGuide],
+};
+
+export const ennis: CityEntry = {
+  name: "Ennis",
+  slug: "ennis",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Ennis is on Interstate 45 fourteen miles southeast of Waxahachie in southeastern Ellis County.",
+  metaDescription:
+    "Construction equipment rentals in Ennis, TX: loaders, rollers and concrete tools for new streets and utilities, with asphalt residential streets, lime mellowing and dig notices.",
+  localIntro: [
+    "Ennis is on Interstate 45 fourteen miles southeast of Waxahachie in southeastern Ellis County, with Bardwell Lake less than a mile south of the city limits. The Handbook of Texas traces it from a railroad division headquarters to an industrial city, and the 2020 Census counted 20,159 residents.",
+    "The City's Infrastructure Design Standards, adopted in October 2024, shape what gets rented for new streets. Residential streets default to hot-mix asphalt over crushed base, and lime-treated subgrade has to rest before it is compacted.",
+  ],
+  useCaseContext: [
+    "A residential street is at least 30 feet from back of curb to back of curb in a 50-foot right-of-way, built from a pavement design by a Texas professional engineer with a geotechnical report behind it. The section is 2½ inches of Type C hot-mix asphalt over at least 8 inches of flexible base, with base worked a foot past each side of the street, on lime-stabilized subgrade or added flexible base.",
+    "Collector, commercial and industrial streets are concrete on 8 inches of lime-stabilized subgrade. Because sulfates may be present, the lime-treated area is kept moist for four days before it is remixed and compacted, and City inspectors may ask for proof rolling with a loaded tandem-axle dump truck.",
+    "Testing is paid by the developer and done by a City-approved lab with current AASHTO accreditation, and no surface paving goes down until the subgrade and base pass density testing.",
+  ],
+  featuredEquipment: [
+    { slug: "wheel-loader-rental", reason: "Moving flexible base for residential streets, at least 8 inches deep." },
+    { slug: "compactor-rental", reason: "Remixed lime subgrade compacted to 95 percent after the four-day mellowing period." },
+    { slug: "skid-steer-rental", reason: "Spreading base at the curb line and trimming parkways and lots around new streets." },
+    { slug: "concrete-equipment-rental", reason: "Collector and commercial paving, with joints saw-cut within 24 hours of the pour." },
+    { slug: "excavator-rental", reason: "Water lines with at least 40 inches of cover and sewer mains, inspected before backfill." },
+    { slug: "mini-excavator-rental", reason: "Bore pits for cased crossings under roads and rail, built to the City's casing tables." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Right-of-way permit and City locates",
+      text: "A right-of-way construction permit covers building, expanding, maintaining or repairing facilities in, under or over public right-of-way. City facility locates have to be requested and verified by Public Works before the application goes in, the permit and the registration certificate stay on site, and locate marks come off when the work is done.",
+      sources: [sources.ennisRowPermit],
+    },
+    {
+      title: "Notices before digging",
+      text: "Contact the City 48 hours before work starts. For street excavations or lane closures, notify the Police and Fire Departments through City dispatch 24 hours ahead. When excavation is next to an occupied property, the right-of-way user notifies the owner with a door hanger.",
+      sources: [sources.ennisRowPermit],
+    },
+    {
+      title: "Street cuts and TxDOT right-of-way",
+      text: "City streets and curbs can't be cut without the Public Works Director's written approval. A public improvement in state right-of-way is permitted first by TxDOT's Dallas District, and a copy of that permit goes to the City before work begins.",
+      sources: [sources.ennisDesignStandards],
+    },
+    {
+      title: "Lime treatment and mellowing",
+      text: "Lime-stabilized subgrade under concrete streets is treated at 6 percent lime by weight and mixed wet, then kept moist for four days or sealed with an approved emulsion. After that it is remixed and compacted to at least 95 percent of maximum density, from optimum to 3 percent above optimum moisture, 8 inches deep.",
+      sources: [sources.ennisDesignStandards],
+    },
+    {
+      title: "Concrete joints and opening to traffic",
+      text: "Concrete street joints are saw-cut as soon as the concrete can take it without damage and no later than 24 hours after the pour, then sealed within 96 hours. New concrete streets stay closed to traffic for at least seven days unless the Public Works Director allows an earlier opening at 3,200 psi or more.",
+      sources: [sources.ennisDesignStandards],
+    },
+    {
+      title: "Utilities, inspection and after-hours work",
+      text: "Utility construction starts only after drawings stamped by a Texas engineer are approved. Water lines up to 12 inches need at least 40 inches of cover, and lines are inspected before they are backfilled. When public improvement work runs after normal hours, on weekends or on holidays, the contractor pays the Public Works Inspector's overtime.",
+      sources: [sources.ennisDesignStandards, sources.tshaEnnis, sources.censusEnnis],
+    },
+  ],
+  faqs: [
+    { question: "Are new residential streets in Ennis asphalt or concrete?", answer: "Hot-mix asphalt unless the Public Works Director approves otherwise: 2½ inches of Type C over at least 8 inches of flexible base, on lime-stabilized subgrade or more base." },
+    { question: "Why does lime-treated subgrade sit for four days in Ennis?", answer: "The design standards call for a mellowing period because sulfates may be present. The treated area is kept moist for four days, then remixed and compacted." },
+    { question: "Who do I notify before a street excavation in Ennis?", answer: "The City 48 hours before work starts, and the Police and Fire Departments through City dispatch 24 hours before a street excavation or lane closure. Occupied properties next to the dig get door hangers." },
+    { question: "How soon can traffic use a new concrete street in Ennis?", answer: "After at least seven days, unless the Public Works Director approves an earlier opening once the concrete reaches 3,200 psi." },
+  ],
+  nearbyCities: ["waxahachie", "midlothian", "dallas"],
+  heroImage: {
+    src: "/images/locations/ennis-tx-construction-equipment-rental.webp",
+    alt: "Compact track loader spreading crushed base beside a roller on a new residential street in Ennis, Texas",
+  },
+  guides: [sitePrepGuide, compactionGuideLink, concreteGuideLink],
+};
+
+export const seagoville: CityEntry = {
+  name: "Seagoville",
+  slug: "seagoville",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Seagoville is on Highway 175 about ten miles southeast of Mesquite in southeastern Dallas County.",
+  metaDescription:
+    "Construction equipment rentals in Seagoville, TX: excavators, saws and compactors for street and utility work, with sunset backfill, rush-hour closure limits and two-year warranties.",
+  localIntro: [
+    "Seagoville is on Highway 175 about ten miles southeast of Mesquite in southeastern Dallas County. The Handbook of Texas describes it as a suburban residential community; it had 10,823 residents in 2000, and the 2020 Census counted 18,446.",
+    "Its right-of-way code is written around the end of the workday. Trenches stay short enough to backfill before sunset, roads reopen by sundown and broken pavement is off the street within a working day.",
+  ],
+  useCaseContext: [
+    "Excavation, boring, lane closures and pavement cuts in Seagoville right-of-way need a permit from the right-of-way manager. Excavating a street at all takes the right-of-way manager's prior written approval, and the request describes the work and how the street will be restored.",
+    "When a street is cut, concrete and asphalt get the same treatment: a saw cut across the full trench width, to full pavement depth or 6 inches, whichever is greater, and a second full-depth cut 12 inches parallel to the first. The right-of-way user warrants its repairs for two years.",
+    "Barricading is either subcontracted to a firm that specializes in traffic control or done by employees whose qualifications the right-of-way manager approves before work starts, and barricades, plates and other devices carry the user's name.",
+  ],
+  featuredEquipment: [
+    { slug: "excavator-rental", reason: "Water and sewer trenches opened no more than 200 feet ahead of the pipe." },
+    { slug: "concrete-equipment-rental", reason: "Paired full-depth saw cuts 12 inches apart on concrete and asphalt streets." },
+    { slug: "compactor-rental", reason: "Backfill near pavement to 95 percent of maximum density, after water and mud are out of the trench." },
+    { slug: "mini-excavator-rental", reason: "Service connections and short trenches that can be closed the same day." },
+    { slug: "skid-steer-rental", reason: "Clearing broken pavement and surplus material off the street within one working day." },
+    { slug: "trencher-rental", reason: "Conduit runs sized to what a crew can trench and backfill before sunset." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Excavation and boring hours",
+      text: "Nonemergency excavation and boring in the right-of-way run from 7 a.m. to 30 minutes before sundown, Monday through Friday, with none on holidays. Saturday work needs the right-of-way manager's approval, with notice given and the inspection fee paid by noon on the Thursday before.",
+      sources: [sources.seagovilleRowManagement],
+    },
+    {
+      title: "Thoroughfare closures",
+      text: "Except in an emergency, no thoroughfare may be closed on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m., or outside the City's normal working hours, and every roadway is open to traffic by sunset the same day. Lane closures follow the TMUTCD with a lane closure exhibit, arrow boards or message boards may be required, and police and fire get 24 hours' notice.",
+      sources: [sources.seagovilleRowTechnical],
+    },
+    {
+      title: "Same-day trenching",
+      text: "No trench may be opened farther than can be backfilled the same workday before sunset, or more than 200 feet ahead of the pipe, conduit or duct going into it, without the right-of-way manager's written approval. Excavated pavement, debris and surplus material come off the street within one working day.",
+      sources: [sources.seagovilleRowTechnical],
+    },
+    {
+      title: "Backfill",
+      text: "Give the right-of-way manager at least an hour's notice before permanent backfill starts. Water and mud come out of the trench first, and backfill placed in rain is treated as temporary and replaced. Under or near pavement, backfill is compacted to 95 percent of maximum density at 2 percent below to 4 percent above optimum moisture (ASTM D698); traffic-bearing plates can cover a trench in the meantime.",
+      sources: [sources.seagovilleRowTechnical],
+    },
+    {
+      title: "Erosion, dust and fencing",
+      text: "Excavations left overnight get construction fencing, erosion areas get silt fence until vegetation is back, and high-erosion areas need wire-backed silt fence. If dust leaves the site and becomes a nuisance, work stops until it is controlled.",
+      sources: [sources.seagovilleRowTechnical],
+    },
+    {
+      title: "Permit applications and start of work",
+      text: "No cut, excavation, grading or other disturbance of the right-of-way happens without a permit, except emergency work. The application gives the location and approximate length and width of the excavation, whether a street cut runs parallel to or across the travel lanes, and the purpose, with plans that show existing improvements and the proposed work to scale. Work can't start until silt fence or other erosion control and the warning signs, cones and barricades are in place, and it has to finish within the time in the permit.",
+      sources: [sources.seagovilleRowManagement, sources.seagovilleRowTechnical, sources.tshaSeagoville, sources.censusSeagoville],
+    },
+  ],
+  faqs: [
+    { question: "What hours can I dig in Seagoville's right-of-way?", answer: "From 7 a.m. to 30 minutes before sundown, Monday through Friday, except holidays. Saturday work needs approval and notice by noon the Thursday before." },
+    { question: "When can a thoroughfare be closed in Seagoville?", answer: "Not on weekdays from 6:30 to 9 a.m. or 3:30 to 7 p.m., except in an emergency, and every roadway has to be open by sunset the same day." },
+    { question: "How long can a trench stay open in Seagoville?", answer: "Only as far as the crew can backfill before sunset the same workday, and no more than 200 feet ahead of the pipe or conduit, unless the right-of-way manager approves otherwise in writing." },
+    { question: "How are street cuts made in Seagoville?", answer: "With a full-width saw cut to full pavement depth or 6 inches, whichever is greater, and a second full-depth cut 12 inches parallel to it, on both concrete and asphalt. Repairs carry a two-year warranty." },
+  ],
+  nearbyCities: ["mesquite", "forney", "dallas"],
+  heroImage: {
+    src: "/images/locations/seagoville-tx-construction-equipment-rental.webp",
+    alt: "Excavator laying large pipe in an open trench beside a road with steel plates on the sidewalk edge in Seagoville, Texas",
+  },
+  guides: [trenchSafetyGuideLink, laneClosureGuideLink, skidSteerSizeGuideLink],
 };

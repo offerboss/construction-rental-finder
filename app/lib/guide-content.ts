@@ -67,6 +67,15 @@ const sources = {
   osha201: { label: "OSHA 29 CFR 1926.201 (signaling)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-G/section-1926.201" },
   txdotTmutcd: { label: "TxDOT: Texas Manual on Uniform Traffic Control Devices (2025 TMUTCD, Revision 1)", url: "https://www.txdot.gov/business/resources/traffic-design-standards/tmutcd.html" },
   tmutcdPart6: { label: "TMUTCD Part 6, Temporary Traffic Control (PDF)", url: "https://www.txdot.gov/content/dam/docs/division/trf/tmutcd/part-6-temporary-traffic-control.pdf" },
+  bobcatS510: { label: "Bobcat S510 skid-steer loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s510" },
+  bobcatS590: { label: "Bobcat S590 skid-steer loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s590" },
+  bobcatS650: { label: "Bobcat S650 skid-steer loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650" },
+  bobcatS770: { label: "Bobcat S770 skid-steer loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s770" },
+  bobcatT66: { label: "Bobcat T66 compact track loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/t66" },
+  bobcatT76: { label: "Bobcat T76 compact track loader specifications", url: "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/t76" },
+  osha1408: { label: "OSHA 29 CFR 1926.1408, power line safety (up to 350 kV), equipment operations", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1408" },
+  osha1411: { label: "OSHA 29 CFR 1926.1411, power line safety, while traveling under or near power lines", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1411" },
+  osha1409: { label: "OSHA 29 CFR 1926.1409, power line safety (over 350 kV)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1409" },
 } satisfies Record<string, SourceLink>;
 
 const shared = {
@@ -2850,4 +2859,380 @@ export const laneClosureGuide: Guide = {
     { slug: "boom-lift-rental", reason: "Work at height over a sidewalk or travel lane." },
   ],
   relatedGuides: ["boring-vs-open-cut", "utility-locates-before-digging", "trench-safety-basics"],
+};
+
+export const skidSteerSizeGuide: Guide = {
+  slug: "what-size-skid-steer-do-i-need",
+  title: "What Size Skid Steer Do I Need? Capacity, Width, Lift Height and Flow",
+  shortTitle: "What Size Skid Steer Do I Need?",
+  metaTitle: "What Size Skid Steer Do I Need?",
+  metaDescription:
+    "How to size a skid steer or compact track loader for the job: rated operating capacity, machine width, hinge pin height, reach, hydraulic flow and hauling weight.",
+  summary:
+    "The five numbers that decide skid steer size, with published Bobcat figures from the small S510 to the T76 track loader.",
+  intro: [
+    "Rental counters usually sort skid steers into small, medium and large frames, but the size class only matters because of what comes with it: how much the machine can carry, how narrow a gap it fits through, how high it dumps, how much oil it sends to an attachment and how heavy it is to haul.",
+    "This guide walks through those numbers using one manufacturer's published specs so the comparisons stay on the same basis. Bobcat is used as the example because it publishes all of the figures below for each model; other brands list similar numbers, and the machine your rental company has may differ. Prices and availability vary by provider and aren't covered here.",
+  ],
+  heroImage: {
+    src: "/images/resources/what-size-skid-steer-do-i-need.webp",
+    alt: "Wheeled skid steer with pallet forks next to a compact track loader with a bucket on a graded residential lot",
+  },
+  datePublished: "2026-12-10",
+  dateModified: "2026-12-10",
+  keyTakeaways: [
+    "Size to the heaviest load you'll carry: Bobcat's published rated operating capacity runs from 1,876 lb on the S510 to 3,350 lb on the S770.",
+    "Width decides access. The S510 and S590 are 64.7 inches wide, and the S650 and S770 are 72.1 inches, before the bucket is counted.",
+    "Hinge pin height and reach at full height decide whether a loader can dump into a truck or hopper; a vertical lift path adds reach at the top.",
+    "Attachments set the hydraulic minimum. Of the models compared here, only the S510 has no high-flow option listed.",
+  ],
+  sections: [
+    {
+      id: "five-numbers",
+      heading: "The Five Numbers That Decide Size",
+      blocks: [
+        { type: "p", text: "Every skid steer and compact track loader spec sheet lists the same handful of figures. Read them in this order and the size usually picks itself." },
+        {
+          type: "list",
+          items: [
+            "Rated operating capacity (ROC): the heaviest load the machine is rated to carry in normal work.",
+            "Overall width, with and without the bucket: what fits through a gate, between houses or down a side yard.",
+            "Height to hinge pin and reach at maximum height: whether it can dump over a truck side or into a hopper.",
+            "Auxiliary hydraulic flow, standard and high flow: which attachments it can run at full speed.",
+            "Operating weight: what the trailer and tow vehicle have to carry, and how hard the machine is on finished surfaces.",
+          ],
+        },
+        { type: "p", text: "Horsepower and turning radius matter too, but they mostly follow frame size. A machine that is right on the five numbers above is usually right on the rest." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "published-specs",
+      heading: "Published Specs Across the Size Range",
+      blocks: [
+        { type: "p", text: "The table lists Bobcat's published figures for four skid steers and two compact track loaders, small frame to large. Read across a row to see how one machine changes as you move up a size." },
+        {
+          type: "table",
+          caption: "Bobcat loader specifications as published (checked December 2026)",
+          columns: ["Model", "Rated operating capacity", "Operating weight", "Width (without / with bucket)", "Height to hinge pin", "Aux flow (standard / high)"],
+          rows: [
+            ["S510 skid steer", "1,876 lb", "6,208 lb", "64.7 in / 68 in", "114.5 in", "17.1 gpm / none listed"],
+            ["S590 skid steer", "2,000 lb", "6,649 lb", "64.7 in / 68 in", "119 in", "17.1 / 26.7 gpm"],
+            ["S650 skid steer", "2,690 lb", "7,901 lb", "72.1 in / 74 in", "124 in", "23 / 30.5 gpm"],
+            ["S770 skid steer", "3,350 lb", "9,154 lb", "72.1 in / 74 in", "132 in", "23 / 36.6 gpm"],
+            ["T66 track loader", "2,450 lb", "8,840 lb", "67 in", "120 in", "17.6 / 26.9 gpm"],
+            ["T76 track loader", "2,900 lb", "9,592 lb", "73.5 in", "128.3 in", "23.3 / 30.3 gpm"],
+          ],
+          note: "Figures are Bobcat's published specifications for the standard configuration; options, tires, tracks and attachments change them. Confirm the exact machine with the rental company.",
+        },
+        { type: "p", text: "Moving from the S510 to the S770 adds about 79 percent more rated capacity and about 2,950 lb of machine weight, and the frame gets 7.4 inches wider. That trade between capacity, weight and width runs through the whole size decision." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "capacity",
+      heading: "Sizing to the Load",
+      blocks: [
+        { type: "p", text: "Start with the heaviest thing the machine will carry: a pallet of sod or block, a full bucket of wet fill, a pipe section or an attachment that is itself heavy. Compare that weight with the rated operating capacity, not the tipping load." },
+        { type: "p", text: "Check which basis the capacity is published on. For the S590, S650 and S770, Bobcat's rated capacity is exactly half the published tipping load. For the T66 track loader it is 35 percent: 2,450 lb against a 7,000 lb tipping load. A track loader can have a much higher tipping load than a skid steer and still carry a similar rated load. The [skid steer vs mini excavator guide](/resources/skid-steer-vs-mini-excavator) explains the two ratings in more detail." },
+        { type: "p", text: "Counterweights can change the number. Bobcat lists the T76 at 2,900 lb of rated capacity, 3,025 lb with a 200 lb counterweight kit and 3,100 lb with a 300 lb kit, so ask how a rental machine is set up before you plan a lift close to its limit." },
+        { type: "p", text: "Remember that the rating is for a load at the bucket or forks as specified. A long attachment, a load carried high or a load hanging off the front of the forks all work against it. The operator's manual spells out those limits for the configuration you have." },
+      ],
+      sources: [sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "width-and-access",
+      heading: "Width and Access",
+      blocks: [
+        { type: "p", text: "On residential and infill work, the narrowest opening often decides the machine before capacity does. Measure the gate, side yard or gap between a fence and a house wall, and compare it with the width including the bucket or attachment, since the bucket is usually the widest part." },
+        { type: "p", text: "In Bobcat's lineup the step is large: the S510 and S590 measure 64.7 inches without a bucket and 68 inches with one, while the S650 and S770 are 72.1 inches and 74 inches. The T66 track loader is 67 inches wide and the T76 73.5 inches. Leave room for the operator to steer, and remember that a fence post or downspout can be the real limit." },
+        { type: "p", text: "Turning room matters on tight lots. Bobcat lists turning radii from 65.4 inches on the S590 to 85.3 inches on the T76. A skid steer turns by skidding, which tears turf and scuffs pavement, so plan mats or a turning area where the finished surface matters." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "lift-height",
+      heading: "Lift Height and Reach: Loading Trucks and Hoppers",
+      blocks: [
+        { type: "p", text: "If the loader will fill dump trucks, roll-off containers or a hopper, compare the height to the hinge pin with the side height you need to clear, then check the reach at maximum height to see whether the load will land in the middle of the bed or on the near rail." },
+        { type: "p", text: "Bobcat's hinge pin heights run from 114.5 inches on the S510 to 132 inches on the S770. Reach at full height varies more. The S510 lists 17 inches, while the S590, which Bobcat describes as having a vertical lift path that raises loads straight up for more reach at full height, lists 32.2 inches. The S650 and S770 list just over 33 inches, and the T66 and T76 a little over 36 inches." },
+        { type: "p", text: "For grading, digging out footings and moving material along the ground, lift height matters much less. A smaller frame with less reach can be the better choice there because it is lighter and fits more places." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "hydraulic-flow",
+      heading: "Hydraulic Flow for Attachments",
+      blocks: [
+        { type: "p", text: "Buckets and pallet forks need no hydraulic flow. Augers, breakers, trenchers, cold planers, brush cutters and similar attachments do, and each attachment maker publishes the flow range it needs. A machine below that range runs the tool slowly or not at all." },
+        { type: "p", text: "Standard auxiliary flow on the models above runs from 17.1 gallons per minute on the S510 and S590 to 23.3 on the T76. High-flow options reach 26.7 gallons per minute on the S590 and 36.6 on the S770. No high-flow option is listed for the S510." },
+        { type: "p", text: "Rent the machine and attachment together where you can, and ask the rental company to confirm that the pair matches. For dedicated trenching, compare the attachment with a walk-behind or ride-on machine in the [trencher guide](/resources/how-to-choose-a-trencher)." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatS590, sources.bobcatS650, sources.bobcatS770, sources.bobcatT66, sources.bobcatT76],
+    },
+    {
+      id: "wheels-or-tracks",
+      heading: "Wheels or Tracks",
+      blocks: [
+        { type: "p", text: "A compact track loader does the same work as a skid steer on rubber tracks. Bobcat lists ground pressure of 5.6 psi for the T66 and 5.8 psi for the T76 on standard tracks, figures that come from spreading the machine's weight over the track footprint." },
+        { type: "p", text: "That matters on North Texas clay. Houston Black, the Texas state soil, is very hard when dry and sticky when wet, and a wheeled machine can bog or rut it after rain where a track loader keeps working. On pavement, finished concrete and dry pads, wheels are usually faster, cheaper to run and easier on the surface during turns." },
+        { type: "p", text: "Several DFW cities write soil moisture into their earthwork rules. [Forney](/locations/texas/forney) compacts embankment at 2 percent or more above optimum moisture, and [Ennis](/locations/texas/ennis) keeps lime-treated subgrade moist for four days before it is remixed. A machine that has to work on ground kept wet on purpose is a good candidate for tracks." },
+      ],
+      sources: [sources.bobcatT66, sources.bobcatT76, shared.usdaHoustonBlack, citySources.forneyEds, citySources.ennisDesignStandards],
+    },
+    {
+      id: "hauling",
+      heading: "Weight and Hauling",
+      blocks: [
+        { type: "p", text: "Operating weight runs from about 6,200 lb for the S510 to almost 9,600 lb for the T76 in the table above, before attachments. Check that the trailer, hitch and tow vehicle are rated for the machine plus the attachment, or ask the rental company to deliver." },
+        { type: "p", text: "Weight also matters where the machine drives. A heavier loader on a new driveway, sidewalk or curb can crack it, and city right-of-way rules usually make the contractor responsible for restoring damage. Plan mats or a path that avoids finished flatwork." },
+      ],
+      sources: [sources.bobcatS510, sources.bobcatT76, sources.txdmvSize],
+    },
+    {
+      id: "matching-jobs",
+      heading: "Matching Size to Common Jobs",
+      blocks: [
+        { type: "p", text: "The table pairs common rental jobs with the number that usually decides the size. Local rules can add to it." },
+        {
+          type: "table",
+          caption: "Which spec decides the machine",
+          columns: ["Job", "Number that usually decides", "Local example"],
+          rows: [
+            ["Backyard or side-yard work", "Width with bucket", "Utility easements behind fences, as in [Murphy](/locations/texas/murphy)"],
+            ["Spreading topsoil and finish grading", "Width and ground pressure", "[Forney](/locations/texas/forney) requires topsoil spread back at least 6 inches deep on lots, parkways and medians"],
+            ["Placing street base", "Capacity and tracks on wet ground", "[Ennis](/locations/texas/ennis) residential streets use at least 8 inches of flexible base"],
+            ["Loading trucks with spoil or broken pavement", "Hinge pin height and reach", "[Seagoville](/locations/texas/seagoville) wants broken pavement off the street within one working day"],
+            ["Augers, trenchers or planers", "Auxiliary and high flow", "Match the attachment maker's flow range"],
+            ["Moving pallets of block or sod", "Rated operating capacity with forks", "Check the pallet weight against the rating"],
+          ],
+          note: "Local requirements are summarized from each city's page and its cited sources.",
+        },
+        { type: "p", text: "If the job is mostly digging rather than carrying, a loader may be the wrong machine. The [wheel loader vs skid steer guide](/resources/wheel-loader-vs-skid-steer) covers larger loading jobs, and the [skid steer vs mini excavator guide](/resources/skid-steer-vs-mini-excavator) covers digging." },
+      ],
+      sources: [citySources.forneyEds, citySources.ennisDesignStandards, citySources.seagovilleRowTechnical],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Weigh or look up the heaviest load and compare it with the rated operating capacity for the configuration you'll get.",
+            "Measure the narrowest opening on the route and compare it with the width including the bucket.",
+            "Check the side height of the trucks or containers you'll load.",
+            "List every attachment and its required flow, and ask whether the machine has high flow.",
+            "Confirm the trailer and tow vehicle ratings, or arrange delivery.",
+            "Decide wheels or tracks from the ground you'll be on during the rental, not on the day you call.",
+          ],
+        },
+        { type: "p", text: "The [equipment rental checklist](/resources/equipment-rental-checklist) covers the rest of the rental: delivery, inspection on arrival, fuel and return condition." },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "What size skid steer do I need for a backyard?", answer: "Usually the smallest frame that carries your heaviest load, because width is often the limit. In Bobcat's lineup the S510 and S590 are 64.7 inches wide without a bucket and 68 inches with one. Measure the gate first." },
+    { question: "Is a compact track loader bigger than a skid steer?", answer: "Not necessarily. They come in similar sizes, but a track loader runs on rubber tracks with lower ground pressure, such as 5.6 psi for Bobcat's T66, and its rated capacity may be published at 35 percent of tipping load instead of 50 percent." },
+    { question: "Do I need a high-flow skid steer?", answer: "Only if the attachment calls for it. Check the attachment's required flow range. Bobcat's standard flow on the models compared here runs from 17.1 to 23.3 gallons per minute, and high flow from 26.7 to 36.6." },
+    { question: "Can a skid steer load a dump truck?", answer: "Many can, but compare the hinge pin height and the reach at maximum height with the truck's side height. A vertical lift path, like the one on Bobcat's S590, gives more reach at full height than the smaller S510." },
+  ],
+  relatedEquipment: [
+    { slug: "skid-steer-rental", reason: "Wheeled loaders for grading, carrying and loading on firm ground." },
+    { slug: "wheel-loader-rental", reason: "Larger loading jobs that outgrow even a large-frame skid steer." },
+    { slug: "mini-excavator-rental", reason: "Digging jobs where a loader isn't the right tool." },
+  ],
+  relatedGuides: ["wheel-loader-vs-skid-steer", "skid-steer-vs-mini-excavator", "equipment-rental-checklist"],
+};
+
+export const powerLinesGuide: Guide = {
+  slug: "working-near-overhead-power-lines",
+  title: "Working Near Overhead Power Lines: The Texas 6-Foot Rule and OSHA Clearances",
+  shortTitle: "Working Near Overhead Power Lines",
+  metaTitle: "Working Near Overhead Power Lines in Texas",
+  metaDescription:
+    "Texas Health and Safety Code ch. 752 and OSHA clearance rules for lifts, telehandlers, excavators and cranes near overhead lines, with who to call and what to plan.",
+  summary:
+    "What Texas law and OSHA require before a boom, mast, bed or load goes up near an overhead line, and how to plan the work zone.",
+  intro: [
+    "Overhead lines run along most streets, alleys and property edges in North Texas, and a lot of rental equipment reaches high enough to touch them: boom and scissor lifts, telehandlers, excavator booms, dump truck beds and anything carrying a long load. Contact doesn't have to be direct; under OSHA, the clearance distances apply to any part of the equipment and the load.",
+    "Two sets of rules apply on most jobs. Texas law sets a 6-foot limit and a notice process for lines over 600 volts, and OSHA sets larger clearances for equipment, with added steps for cranes and other hoisting machines. This guide summarizes both and the planning that follows from them. It doesn't replace the regulations, the line owner's instructions or your site safety plan.",
+  ],
+  heroImage: {
+    src: "/images/resources/working-near-overhead-power-lines.webp",
+    alt: "Telehandler lifting a pallet onto a new commercial building, with wooden utility poles and overhead lines along the street beyond a flagged rope line",
+  },
+  datePublished: "2026-12-10",
+  dateModified: "2026-12-10",
+  keyTakeaways: [
+    "Texas law bars bringing any part of a tool, machine, equipment or material within 6 feet of a line carrying more than 600 volts unless the danger is guarded against as chapter 752 prescribes.",
+    "Work closer than that starts with notice to the line operator at least 48 hours ahead and an agreed arrangement such as de-energizing and grounding, relocating or raising the line, or barriers.",
+    "OSHA's general equipment rule calls for at least 10 feet from lines rated 50 kV or below, more for higher voltages, and a designated observer when the operator can't easily judge clearance.",
+    "Cranes and hoisting machines, including a telehandler rigged with a winch or hook, follow OSHA's crane rules: a defined work zone, a 20-foot check and specific encroachment precautions.",
+  ],
+  sections: [
+    {
+      id: "which-equipment",
+      heading: "Which Rental Equipment Is at Risk",
+      blocks: [
+        { type: "p", text: "Any machine that raises a boom, mast, bed, platform or load can reach a line. Ground-level machines can too when they carry something long, and when they travel under a line with an attachment raised." },
+        {
+          type: "list",
+          items: [
+            "[Boom lifts](/equipment/boom-lift-rental) and [scissor lifts](/equipment/scissor-lift-rental), where the platform and the worker in it are both close to the line.",
+            "[Telehandlers](/equipment/telehandler-rental) placing loads on roofs and upper floors.",
+            "[Excavators](/equipment/excavator-rental) swinging along a street or alley with the boom raised.",
+            "Dump trucks raising their beds, and loaders dumping into them.",
+            "Any machine carrying pipe, rebar, poles or lumber that sticks up or out.",
+          ],
+        },
+        { type: "p", text: "Which rules apply depends on the machine and how it is used. The Texas 6-foot rule covers everyone. OSHA's equipment rule in 29 CFR 1926.600 covers construction equipment in general, and its crane rules in subpart CC cover machines that hoist suspended loads." },
+      ],
+      sources: [shared.texasHighVoltage, sources.osha600, sources.osha1400],
+    },
+    {
+      id: "texas-six-foot-rule",
+      heading: "The Texas 6-Foot Rule",
+      blocks: [
+        { type: "p", text: "Texas Health and Safety Code chapter 752 applies to overhead lines carrying more than 600 volts. A line that has been de-energized and grounded, or one enclosed in rigid metal conduit, isn't treated as a high voltage overhead line under the chapter." },
+        { type: "p", text: "Unless the danger is guarded against as the chapter prescribes, no one may do work that could bring a person within 6 feet of such a line, or bring any part of a tool, machine, piece of equipment or material within 6 feet. The rule covers erecting, transporting and storing structures, and operating, moving or storing equipment, supplies and materials. An employer also can't require an employee to do any of it." },
+        { type: "p", text: "Breaking the rule is a criminal offense, punishable by a fine of $100 to $1,000, up to a year in jail, or both. If a violation causes contact with a line, the person or business responsible is liable to the line's owner or operator for all resulting damage. Authorized utility workers and certain others listed in the chapter are exempt." },
+      ],
+      sources: [shared.texasHighVoltage],
+    },
+    {
+      id: "getting-closer",
+      heading: "Getting Closer: Notice and Arrangements",
+      blocks: [
+        { type: "p", text: "When work has to come closer than the chapter allows, the person or business responsible for it notifies the line's operator at least 48 hours before the work begins. Work can't start until the two sides have agreed on how the line will be made safe." },
+        {
+          type: "list",
+          items: [
+            "Temporarily de-energizing and grounding the line.",
+            "Temporarily relocating or raising the line.",
+            "Installing temporary mechanical barriers that separate the line from the work.",
+          ],
+        },
+        { type: "p", text: "The responsible party pays the operator's actual cost for the arrangement. The operator can require payment in advance, and it refunds any amount paid beyond the actual cost. Build the 48 hours, and the time the operator needs to schedule a crew, into the rental: an outage or line cover arranged after the lift arrives can mean days of paid idle time." },
+      ],
+      sources: [shared.texasHighVoltage],
+    },
+    {
+      id: "osha-equipment-clearances",
+      heading: "OSHA Clearances for Construction Equipment",
+      blocks: [
+        { type: "p", text: "OSHA's general rule for equipment working or being moved near power lines is in 29 CFR 1926.600(a)(6). It applies unless the lines have been de-energized and visibly grounded at the point of work, or insulating barriers not attached to the equipment are in place." },
+        {
+          type: "table",
+          caption: "Minimum clearances under 29 CFR 1926.600(a)(6)",
+          columns: ["Situation", "Line voltage", "Minimum clearance"],
+          rows: [
+            ["Working", "50 kV or below", "10 ft"],
+            ["Working", "Over 50 kV", "10 ft plus 0.4 in for each kV over 50, or twice the length of the line insulator, but never less than 10 ft"],
+            ["In transit, no load, boom lowered", "Less than 50 kV", "4 ft"],
+            ["In transit, no load, boom lowered", "Over 50 kV up to 345 kV", "10 ft"],
+            ["In transit, no load, boom lowered", "Up to 750 kV", "16 ft"],
+          ],
+          note: "Summarized from the regulation; read the full text for the conditions that apply to your equipment.",
+        },
+        { type: "p", text: "The same rule requires a person designated to watch clearance and give timely warning whenever it is hard for the operator to keep the clearance by sight. It also says to assume every line is energized unless the owner, or the electric utility operating it, says otherwise and the line has been visibly grounded at the site." },
+        { type: "p", text: "The 10-foot OSHA distance is larger than the Texas 6-foot distance, so a job that satisfies OSHA usually satisfies the state rule as well. The reverse isn't true." },
+      ],
+      sources: [sources.osha600, shared.texasHighVoltage],
+    },
+    {
+      id: "crane-rules",
+      heading: "When the Crane Rules Apply",
+      blocks: [
+        { type: "p", text: "OSHA's crane and derrick rules in subpart CC cover power-operated equipment that hoists, lowers and horizontally moves a suspended load. That includes multi-purpose machines when they are configured to hoist and lower by a winch or hook and move a suspended load horizontally, which is how a telehandler with a jib and hook can fall under the crane rules." },
+        { type: "p", text: "The scope section also lists what is excluded. Power shovels, excavators, wheel loaders, backhoes, loader backhoes and track loaders are excluded, even when used with chains, slings or other rigging to lift suspended loads. Forklifts are excluded unless they are configured to hoist and lower a suspended load by winch or hook. Excluded machines still fall under the general equipment rule and the Texas 6-foot rule." },
+        { type: "p", text: "For choosing a telehandler, including attachments that turn it into a hoisting machine, see the [telehandler size guide](/resources/what-size-telehandler-do-i-need)." },
+      ],
+      sources: [sources.osha1400],
+    },
+    {
+      id: "work-zone",
+      heading: "Planning the Work Zone Under the Crane Rules",
+      blocks: [
+        { type: "p", text: "Before work starts, 29 CFR 1926.1408 has the employer identify the work zone, either by marking boundaries the operator won't cross or by treating the whole 360 degrees around the machine, out to its maximum working radius, as the zone. Then check whether any part of the equipment, load line or load could get closer than 20 feet to a power line." },
+        { type: "p", text: "If it could, choose one of three options: confirm with the utility that the line is de-energized and visibly grounded at the site; keep everything at least 20 feet away; or find the line's voltage and keep everything outside the minimum approach distance in Table A. When the third option is used, the utility has to provide the voltage within two working days of a request." },
+        {
+          type: "table",
+          caption: "Table A minimum approach distances, lines up to 350 kV (29 CFR 1926.1408)",
+          columns: ["Voltage (nominal, kV, alternating current)", "Minimum clearance"],
+          rows: [
+            ["Up to 50", "10 ft"],
+            ["Over 50 to 200", "15 ft"],
+            ["Over 200 to 350", "20 ft"],
+          ],
+          note: "For lines over 350 kV, 29 CFR 1926.1409 applies and the 20-foot distance becomes 50 feet for lines at or below 1,000 kV.",
+        },
+        { type: "p", text: "Keeping out of the 20-foot zone or the Table A distance isn't left to the operator's eye. The rule requires a planning meeting with the operator and nearby workers, non-conductive tag lines if tag lines are used, and an elevated warning line, barricade or line of signs with high-visibility markings at the 20-foot or Table A distance, in view of the operator. It also requires at least one more measure: a proximity alarm, a dedicated spotter in continuous contact with the operator, a range control warning device, a range limiting device or an insulating link." },
+      ],
+      sources: [sources.osha1408, sources.osha1409],
+    },
+    {
+      id: "traveling",
+      heading: "Traveling Under or Near Lines",
+      blocks: [
+        { type: "p", text: "Moving a machine under a line with no load is its own hazard. For cranes and other equipment under the crane rules, 29 CFR 1926.1411 requires the boom or mast to be lowered enough to keep the Table T clearances, and the effects of speed and terrain to be considered so that bouncing over rough ground doesn't close the gap." },
+        {
+          type: "table",
+          caption: "Table T clearances while traveling with no load (29 CFR 1926.1411)",
+          columns: ["Voltage (nominal, kV, alternating current)", "Clearance while traveling"],
+          rows: [
+            ["Up to 0.75", "4 ft"],
+            ["Over 0.75 to 50", "6 ft"],
+            ["Over 50 to 345", "10 ft"],
+            ["Over 345 to 750", "16 ft"],
+            ["Over 750 to 1,000", "20 ft"],
+          ],
+        },
+        { type: "p", text: "If any part of the equipment will get closer than 20 feet to the line while traveling, a dedicated spotter in continuous contact with the operator is required. At night or in poor visibility, the lines must be lit or otherwise identified, and a safe path of travel identified and used." },
+        { type: "p", text: "On an active site, mark the travel path under lines and keep it the same for every trip. Delivery drivers unloading lifts and telehandlers need the same information as the operators who will use them." },
+      ],
+      sources: [sources.osha1411],
+    },
+    {
+      id: "who-owns-the-line",
+      heading: "Finding Out Who Owns the Line",
+      blocks: [
+        { type: "p", text: "The 48-hour notice and any outage request go to the line's owner or operator, and in North Texas that isn't always the same company from one street to the next. [Corinth](/locations/texas/corinth)'s right-of-way application lists Oncor, Coserv and Denton Municipal Electric among the utility companies an applicant may be working for, and [Weatherford](/locations/texas/weatherford) notes that electric service there may come from Weatherford Electric, Oncor or Tri-County Electric Co-op." },
+        { type: "p", text: "Texas811 is the notice system for digging, not for overhead lines, so a one-call ticket doesn't arrange anything with a line overhead. Call the electric provider directly, give it the address, the equipment and how high it reaches, and ask for the line's voltage if the crane rules apply." },
+      ],
+      sources: [citySources.corinthRowApplication, citySources.weatherfordUtilityEmergencies, shared.texas811],
+    },
+    {
+      id: "before-work",
+      heading: "Before the Boom Goes Up",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Walk the site and the delivery route, and note every overhead line, including service drops to buildings.",
+            "Treat every line as energized until its owner says otherwise and it is visibly grounded at the site.",
+            "Find the line owner and, if any work will come within the Texas 6-foot distance, give at least 48 hours' notice and agree on an arrangement before starting.",
+            "Pick a machine whose reach lets you keep the OSHA clearance; a longer boom set farther away can be safer than a short one set close.",
+            "Mark the work zone and the travel path, and assign an observer or spotter where clearance is hard to judge.",
+            "If the machine is hoisting a suspended load, follow the crane rules: work zone, 20-foot check, one of the three options and the required precautions.",
+          ],
+        },
+        { type: "p", text: "Ground conditions affect clearance as well: a lift set up on soft clay can lean as it settles. The [boom lift guide](/resources/how-to-choose-a-boom-lift) covers ground pressure and tilt limits, and the [equipment rental checklist](/resources/equipment-rental-checklist) covers what to confirm with the rental company before delivery." },
+      ],
+      sources: [shared.texasHighVoltage, sources.osha600, sources.osha1408],
+    },
+  ],
+  faqs: [
+    { question: "How close can equipment get to a power line in Texas?", answer: "Texas Health and Safety Code chapter 752 bars bringing any part of equipment or material within 6 feet of a line over 600 volts unless the danger is guarded against as the chapter prescribes. OSHA's equipment rule sets at least 10 feet for lines rated 50 kV or below." },
+    { question: "Who do I call to work near an overhead line?", answer: "The line's owner or operator, usually the electric provider, at least 48 hours before the work. Texas811 handles notices for digging, not overhead lines." },
+    { question: "Does a telehandler count as a crane under OSHA?", answer: "It can. OSHA's crane rules cover multi-purpose machines configured to hoist and lower a suspended load by winch or hook and move it horizontally. Used only with forks, it isn't covered by those rules, though the general OSHA equipment clearances and the Texas 6-foot rule still apply." },
+    { question: "Who pays to de-energize or move a line?", answer: "Under chapter 752, the person or business responsible for the work pays the line operator's actual cost. The operator can require payment in advance and refunds anything paid beyond the actual cost." },
+  ],
+  relatedEquipment: [
+    { slug: "boom-lift-rental", reason: "Lifts with the reach to keep the required distance from a line." },
+    { slug: "telehandler-rental", reason: "Placing loads near lines, with the crane rules in mind when rigged to hoist." },
+    { slug: "excavator-rental", reason: "Boom swing along streets and alleys under service lines." },
+    { slug: "scissor-lift-rental", reason: "Platform work under building service drops and canopies." },
+  ],
+  relatedGuides: ["how-to-choose-a-boom-lift", "what-size-telehandler-do-i-need", "equipment-rental-checklist"],
 };
