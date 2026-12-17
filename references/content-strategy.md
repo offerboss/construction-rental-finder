@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-12-10 (Batch 11 + Resource Run 10 with heroes)
+Last updated: 2026-12-17 (Batch 12 + Resource Run 11 with heroes)
 
 ## Goal
 
@@ -22,6 +22,7 @@ city actually needs to know, instead of scaling thin template pages. Quality ove
 | 9 | Midlothian, Cleburne, Southlake, Weatherford, Prosper | Shipped 2026-11-19; heroes added same day |
 | 10 | Greenville, Sachse, Colleyville, University Park, Benbrook | Built 2026-12-03 with heroes (Balch Springs skipped) |
 | 11 | Forney, Corinth, Murphy, Ennis, Seagoville | Built 2026-12-10 with heroes (Saginaw and Watauga skipped) |
+| 12 | Saginaw, Terrell, Anna, Highland Village, Red Oak | Built 2026-12-17 with heroes (Watauga, Balch Springs, Crowley, Fate, Celina, Addison, Glenn Heights, White Settlement skipped) |
 
 ## Launch-city rebuilds (uniqueness rule, 2026-11-12)
 
@@ -60,6 +61,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/lane-closures-and-traffic-control` | Built 2026-12-03 (Resource Run 9) with hero |
 | `/resources/what-size-skid-steer-do-i-need` | Built 2026-12-10 (Resource Run 10) with hero |
 | `/resources/working-near-overhead-power-lines` | Built 2026-12-10 (Resource Run 10) with hero |
+| `/resources/erosion-and-sediment-control` | Built 2026-12-17 (Resource Run 11) with hero |
+| `/resources/hauling-rental-equipment` | Built 2026-12-17 (Resource Run 11) with hero |
 
 How a guide works (no CMS):
 
@@ -147,6 +150,13 @@ template unchanged.
   - Seagoville: Highway 175, SE Dallas County; Code 21.13 Div. 2 (Ord. 14-2017: 7 a.m. to 30 min before sundown weekdays, Saturday by Thursday-noon notice) and Div. 3 (Ord. 29-2018: thoroughfare closures barred 6:30–9 and 3:30–7, open by sunset, 24 h police/fire notice, barricading by traffic-control firm or approved staff, same-day trenching and 200 ft limit, double saw cut, 2-year warranty, 1 h backfill notice, 95% at -2/+4, fencing, silt fence, dust stop).
 - Resource Run 10: what-size-skid-steer-do-i-need (Bobcat S510, S590, S650, S770, T66, T76 published specs; Forney, Ennis, Seagoville, Murphy tie-ins) — existing loader guides compare machine types but none sized a skid steer; working-near-overhead-power-lines (Texas HS ch. 752; OSHA 1926.600(a)(6), 1926.1400 scope, 1926.1408 Table A and encroachment precautions, 1926.1409, 1926.1411 Table T; Corinth and Weatherford utility lists) — power lines were only a short section in the boom lift and telehandler guides. A planned erosion-control guide was dropped because the TCEQ site was down (temporary homepage; all stormwater pages 404) and its sources couldn't be verified.
 
+- Batch 12 (2026-12-17; Saginaw first, then the next uncovered DFW places below Seagoville 18,446 by 2020 Census, Handbook of Texas figures: Saginaw 23,890, Terrell 17,465, Anna 16,896, Highland Village 15,899, Red Oak 14,222; Watauga and Balch Springs skipped again (municode 403 bot check), Crowley, Fate and Celina skipped (City PDFs behind a bot check), Addison (PDFs 403), Glenn Heights (ecode360 login), White Settlement (right-of-way guidance matches Saginaw's)):
+  - Saginaw: SH 496, north Tarrant County, Burrus Mill history; Ord. 2026-31 ROW article (annual registration to Dec 31, homestead fee waiver, development/CIP/building permit exception, 10-working-day review, 45/60-day expirations, on-site pre-construction inspection, 48 h door hangers, 7–7 / Sat 9–5 hours, inspected work 7–4 Mon–Thu and 7–11 Fri, arterial closures 9–3 and school zones 9–3:30, half-roadway limit, 4 p.m. plating, 24 in depth, 2 ft/3 ft clearances, trenchless obligation, 95% within 18 in of street, silt fence overnight, 60-day restoration, 2-year call-back, sewer lateral video); Public Works permit guidance (no open cut without written OK, no missiles, street pads, 2 ft off back of curb, doweled curb cut-outs).
+  - Terrell: US 80/SH 34/SH 205, northern Kaufman County; TCSS Dec. 2022 (sulfates citywide, no lime on public improvements, none under fire lanes, +2 in pavement if lime skipped on private paving, 95% at +2% above optimum, 7–6 weekdays, Sat from 8, Sunday by permission, weekend inspection by Wednesday-noon request, no backfill before inspection, independent lab results in 3 days, PE trench safety plan, 6 ft from high voltage, street cut permit for franchise utilities, streets passable daily, 48 in water cover, topsoil separation, matting on ROW and slopes over 6:1, Bermuda sod on ditch slopes over 6:1); ROW/excavation permit form.
+  - Anna: SH 5/FM 455, north-central Collin County; Line Locates page (City not on 811, permit + 811 ticket + aerial, 48 business hours); ROW Construction Permit Oct. 2025 (hand-verify, pothole before boring, no excavator potholing, no boring after 5 p.m., 9–3:30 closures, hydrant meter, SW3P/NOI copy, slurry vacuumed, staff near 12 in+ lines, lab test per foot over 3 ft at 95/90%, plate cores, 14-day repair, 10-day restoration); Art. 10.03 (no-cut policy, 3/5 ft from mains, bore marks, daily pit backfill at 90%, arrow boards, 36 in cones).
+  - Highland Village: I-35E/FM 407 on Lewisville Lake, southern Denton County; Construction Sites page and code Div. 2 (7–7 weekdays, Sat 9–5, no Sundays/holidays, deliveries weekdays only, no excavation Friday noon to Monday 7 a.m., screened interior work, erosion control and stabilized site, trash, restrooms, permits withheld); Div. 3 (street excavation permit, bored crossings, 48 working-hour locates, 50 ft after-hours rule near City lines, cement-stabilized sand, 8 in CTB, 4 in HMAC, fire/police notice); Div. 4 (barricade plan 5 business days, peak-hour limits, plating).
+  - Red Oak: I-35E, northern Ellis County; ROW Instructions (free registration to Dec 31 of the following year, DFW contact, 10 business days, plans at 1 in = 50 ft, PW coordination); Code 13.06 Div. 1 (811 notice, 48 h info to PW, SUE Quality Level A before excavation or boring, GIS doesn't count, 8–5 weekday hours and boring, after-6 p.m. approval, no holidays, 3x3 sign 24 h ahead, 95% under streets or NCTCOG 6.5.2(d) concrete cap, half-roadway limit, lights on cuts after 6 p.m., thoroughfare closures 8:30–4 with arrow board, SWPPP evidence, restoration); Div. 3 (under-4-hour TCP exception).
+- Resource Run 11: erosion-and-sediment-control (TCEQ construction stormwater page and 2023 CGP TXR150000: 1-acre and 5-acre thresholds, SWP3, site notices 20961–20964, NOI via STEERS, perimeter controls, 10-acre basins at 2-yr/24-h or 3,600 cu ft per acre, tracking, velocity dissipation, washout Part VI, 14-day stabilization, 14-day and half-inch-storm inspections, 50% cleanout; Terrell, Saginaw, Seagoville, Anna, Red Oak, Highland Village tie-ins) — the guide planned on 2026-12-10 and dropped while TCEQ was down; hauling-rental-equipment (Transportation Code 547.401/.402/.405 brakes and breakaway, 521.081 Class A, 49 CFR 383.91 Group A, 393.130 and 393.106 securement, TxDMV size and weight, existing manufacturer weights; Highland Village, Arlington, Saginaw tie-ins) — towing was only a few short paragraphs across five guides. Wheel-loader sizing was considered and dropped (overlaps wheel-loader-vs-skid-steer and site prep data).
 - Batch 3 (chosen by 2020 Census size among uncovered DFW cities; Denton skipped because its site couldn't be verified):
   - Garland: a largely built-out first-ring suburb converting older industrial buildings and repositioning aging retail; forklifts, scissor lifts, compact equipment.
   - Grand Prairie: Great Southwest Industrial District warehouse and distribution builds plus Joe Pool Lake residential; telehandlers, booms, rollers; TxDOT, floodplain and airport rules.
@@ -232,3 +242,10 @@ template unchanged.
 - Similarity gate against all 65 city pages: all five PASS (max cosine 0.407, Forney vs Benbrook). See published-pages.md.
 - Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
 - Next in line for Batch 12 (verify first): Saginaw 23,890 and Watauga (both need their municode chapters read), Balch Springs 27,685 (still open), then the next uncovered DFW places below Seagoville 18,446 by 2020 Census.
+
+## Batch 12 notes — 2026-12-17
+
+- Built on the Mac from box-prepared parts; similarity gate run on the box against the Mac's rendered build. Heroes: Saginaw and Highland Village from FLUX.1-dev, the rest from Flux.1-schnell via AI Horde; decals and badges inpainted before encoding (see hero-image-style.md).
+- Similarity gate against all 70 city pages: all five PASS (max cosine 0.401, Terrell vs Forney). See published-pages.md.
+- Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
+- Next in line for Batch 13 (verify first): Princeton (not evaluated this run; check its 2020 count and documents), White Settlement (only if a distinct local angle can be sourced), then the next uncovered DFW places below Red Oak 14,222 by 2020 Census. Watauga, Balch Springs, Crowley, Fate, Celina, Addison and Glenn Heights stay open until their codes or documents can be read.

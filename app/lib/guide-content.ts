@@ -76,6 +76,12 @@ const sources = {
   osha1408: { label: "OSHA 29 CFR 1926.1408, power line safety (up to 350 kV), equipment operations", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1408" },
   osha1411: { label: "OSHA 29 CFR 1926.1411, power line safety, while traveling under or near power lines", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1411" },
   osha1409: { label: "OSHA 29 CFR 1926.1409, power line safety (over 350 kV)", url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1409" },
+  tceqCgp: { label: "TCEQ: TPDES Construction General Permit TXR150000, effective March 5, 2023 (PDF)", url: "https://www.tceq.texas.gov/downloads/permitting/stormwater/general/construction/2023-cgp-txr150000.pdf" },
+  txTransp547: { label: "Texas Transportation Code ch. 547, vehicle equipment (secs. 547.401, 547.402, 547.405, brakes)", url: "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.547.htm" },
+  txTransp521: { label: "Texas Transportation Code ch. 521, driver's licenses (sec. 521.081, Class A license)", url: "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.521.htm" },
+  cfr383_91: { label: "49 CFR 383.91, commercial motor vehicle groups", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91" },
+  cfr393_130: { label: "49 CFR 393.130, securement of heavy vehicles, equipment and machinery", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-393/subpart-I/section-393.130" },
+  cfr393_106: { label: "49 CFR 393.106, general cargo securement and aggregate working load limit", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-393/subpart-I/section-393.106" },
 } satisfies Record<string, SourceLink>;
 
 const shared = {
@@ -3235,4 +3241,308 @@ export const powerLinesGuide: Guide = {
     { slug: "scissor-lift-rental", reason: "Platform work under building service drops and canopies." },
   ],
   relatedGuides: ["how-to-choose-a-boom-lift", "what-size-telehandler-do-i-need", "equipment-rental-checklist"],
+};
+
+export const erosionControlGuide: Guide = {
+  slug: "erosion-and-sediment-control",
+  title: "Erosion and Sediment Control on Texas Jobsites: TCEQ Permit Basics and the Equipment That Does the Work",
+  shortTitle: "Erosion and Sediment Control",
+  metaTitle: "Erosion and Sediment Control for Texas Construction Sites",
+  metaDescription:
+    "When the TCEQ construction stormwater permit applies, which controls it requires, how fast disturbed ground must be stabilized, and the rental equipment used to install and maintain controls.",
+  summary:
+    "The TCEQ construction general permit in plain terms: site size thresholds, SWP3s and site notices, perimeter controls, stabilization deadlines, inspections, and the machines that install and maintain controls.",
+  intro: [
+    "Bare soil moves every time it rains, and in North Texas clay it moves as a muddy slurry that ends up in streets, inlets and creeks. Texas regulates that runoff through the TCEQ construction general permit, TXR150000, and most cities add their own erosion control rules on top.",
+    "This guide covers when the state permit applies, what it asks for on site, and how equipment rentals fit in: the loaders and mini excavators that set controls, the machines that grade and compact ground for final cover, and the cleanup that keeps a site in compliance. It summarizes the permit; it doesn't replace it, your SWP3 or a city's requirements.",
+  ],
+  heroImage: {
+    src: "/images/resources/erosion-and-sediment-control.webp",
+    alt: "Compact track loader on a rock pad near a curb inlet and fabric fencing on a new subdivision lot",
+  },
+  datePublished: "2026-12-17",
+  dateModified: "2026-12-17",
+  keyTakeaways: [
+    "TCEQ's construction general permit covers construction that disturbs 1 acre or more, or is part of a larger common plan of development that will, and discharges stormwater to surface water in the state.",
+    "Small sites (1 to under 5 acres) prepare a SWP3 and post a signed Small Construction Site Notice; primary operators of large sites (5 acres or more) also submit a notice of intent.",
+    "Silt fence, vegetative buffers or equivalent controls are required on all downslope boundaries, and drainage areas with 10 or more disturbed acres need a sediment basin where feasible.",
+    "Where work stops for more than 14 days, stabilization starts no later than the end of the next workday; inspections run at least every 14 days and within 24 hours after a half-inch storm.",
+  ],
+  sections: [
+    {
+      id: "when-the-permit-applies",
+      heading: "When the TCEQ Permit Applies",
+      blocks: [
+        { type: "p", text: "TCEQ's current construction general permit, TXR150000, took effect March 5, 2023 and expires March 5, 2028. It applies to construction activities that disturb 1 acre or more, including smaller projects that are part of a larger common plan of development, when stormwater from the site reaches surface water in the state, including through a storm sewer." },
+        { type: "p", text: "The permit sorts sites by the area disturbed. Small construction activity is 1 acre to less than 5 acres. Large construction activity is 5 acres or more, or part of a common plan that will disturb 5 acres or more. TCEQ held a stakeholder meeting in June 2026 on renewing the permit, so check the agency's page for the current version before a project starts." },
+        { type: "p", text: "A utility line, a pad site or a single home can fall under the permit when it's part of a larger subdivision or development. The common plan, not the individual lot, sets the size." },
+      ],
+      sources: [shared.tceq, sources.tceqCgp],
+    },
+    {
+      id: "small-and-large-sites",
+      heading: "What Small and Large Sites Need",
+      blocks: [
+        {
+          type: "table",
+          caption: "Paperwork under TXR150000 by site size",
+          columns: ["Site", "Stormwater plan", "Notice to TCEQ", "Posted on site"],
+          rows: [
+            ["Small, low erosion potential (1 to under 5 acres, qualifying)", "Not required if every condition is met", "None; copy of notice to the MS4 2 days ahead", "Small Construction Site Notice for low erosion potential (TCEQ-20964)"],
+            ["Small (1 to under 5 acres)", "SWP3 in place before construction", "No NOI; copy of notice to the MS4 2 days ahead", "Small Construction Site Notice (TCEQ-20963), posted 2 days before work"],
+            ["Large, primary operator (5 acres or more)", "SWP3 in place before construction", "NOI through TCEQ's STEERS system before work starts", "Large Construction Site Notice (TCEQ-20961)"],
+            ["Large, secondary operator", "Own SWP3 or a shared one", "No NOI when a primary operator has filed", "Large Construction Site Notice for Secondary Operators (TCEQ-20962)"],
+          ],
+          note: "Summary only. Low erosion potential coverage and the Low Rainfall Erosivity Waiver have conditions listed in the permit.",
+        },
+        { type: "p", text: "The primary operator is generally whoever controls day-to-day activities needed to comply with the SWP3, often the general contractor. The secondary operator is often the owner who controls the plans and specifications. Under the permit, an operator who submits an electronic NOI is authorized once TCEQ confirms receipt; paper NOIs, allowed only with a waiver, go in at least seven days before work." },
+        { type: "p", text: "The site notice goes where the public and inspectors can read it, and stays up until the site reaches final stabilization. On a linear project such as a pipeline, it moves along with the active work." },
+      ],
+      sources: [sources.tceqCgp, shared.tceq],
+    },
+    {
+      id: "required-controls",
+      heading: "Controls the Permit Requires",
+      blocks: [
+        { type: "p", text: "The SWP3 describes the controls, and the permit sets a floor for them:" },
+        {
+          type: "list",
+          items: [
+            "Silt fence, vegetative buffer strips or equivalent sediment controls on all downslope boundaries of the construction area, and on side slopes where site conditions call for them.",
+            "A sediment basin or similar impoundment, where feasible, for a common drainage location serving 10 or more disturbed acres. It holds the runoff from a 2-year, 24-hour storm per disturbed acre, or 3,600 cubic feet per acre drained where that can't be calculated.",
+            "Measures that minimize off-site vehicle tracking of sediment and dust.",
+            "Velocity dissipation devices at discharge points and along outfall channels so flow leaving the site doesn't erode.",
+            "Controls on any pumped or channeled water so dewatering doesn't carry sediment off site.",
+          ],
+        },
+        { type: "p", text: "Concrete truck washout has its own rule. Washout water can't be discharged to surface water or a storm sewer; it goes to an area on site with structural controls such as berms, shallow pits or tanks, or to a minimally sloped area where it can soak in and filter." },
+      ],
+      sources: [sources.tceqCgp],
+    },
+    {
+      id: "equipment-for-controls",
+      heading: "Rental Equipment for Installing and Maintaining Controls",
+      blocks: [
+        { type: "p", text: "Erosion control is mostly small-machine work done early and repeated after every storm. The right rentals depend on site size and how much ground is open at once." },
+        {
+          type: "columns",
+          columns: [
+            { title: "Installing controls", items: ["[Mini excavators](/equipment/mini-excavator-rental) for sediment traps, check dams, inlet protection and trenching in silt fence where the detail calls for it", "[Skid steers and track loaders](/equipment/skid-steer-rental) for placing rock at construction entrances and spreading topsoil", "[Trenchers](/equipment/trencher-rental) for long, straight runs of trenched perimeter control", "Larger [excavators](/equipment/excavator-rental) for sediment basins on bigger sites"] },
+            { title: "Maintaining and finishing", items: ["Skid steers with buckets or sweepers for removing sediment and cleaning tracked mud off streets", "[Compactors](/equipment/compactor-rental) for embankments and berms built from site soil", "Skid steers for final grading ahead of seed, sod or matting", "Pumps with filter bags or settling for dewatering, as the SWP3 specifies"] },
+          ],
+        },
+        { type: "p", text: "Plan travel routes so equipment doesn't run over silt fence; the permit requires any control that's been run over or disabled to be replaced or corrected immediately on discovery." },
+      ],
+      sources: [sources.tceqCgp],
+    },
+    {
+      id: "stabilization",
+      heading: "Stabilization Deadlines",
+      blocks: [
+        { type: "p", text: "Where construction has temporarily stopped and won't resume for more than 14 calendar days, erosion control and stabilization have to begin immediately, which the permit defines as no later than the end of the next workday. The same applies where work has permanently stopped. Stabilization is then completed as soon as practicable and within 14 calendar days of starting, with exceptions in the permit for frozen ground, drought and similar conditions." },
+        { type: "p", text: "Stabilization can be vegetative, such as seed or sod, or non-vegetative, such as mulch, matting or rock. The SWP3 records when major grading happened, when work stopped on each part of the site and when stabilization began, so keep those dates current." },
+        { type: "p", text: "Cities often set the finished cover. [Terrell](/locations/texas/terrell), for example, requires erosion control matting on street rights-of-way, finished slopes steeper than 6:1 and ditch flow lines, and solid-block Bermuda sod on roadside ditch slopes steeper than 6:1." },
+      ],
+      sources: [sources.tceqCgp, citySources.terrellTcss],
+    },
+    {
+      id: "inspections-and-maintenance",
+      heading: "Inspections and Maintenance",
+      blocks: [
+        { type: "p", text: "Sites are inspected at least once every 14 calendar days and within 24 hours after the end of a storm that drops 0.5 inch of rain or more, including smaller storms that add up to half an inch in 24 hours. Inspections cover disturbed areas, the controls themselves and the places where vehicles enter and leave the site, where tracking shows up first. Stabilized areas can drop to monthly inspections." },
+        { type: "p", text: "Maintenance thresholds are simple to check in the field. Sediment comes out of traps and basins before their design capacity is cut by half, and out from behind silt fence and berms before it reaches half the above-ground height. Sediment that escapes the site is removed before the next rain where feasible." },
+        { type: "p", text: "After a big storm, plan on a loader and an operator for cleanup. Keeping a skid steer on site through the wet months is often simpler than scheduling one after each event, though rental terms vary by provider." },
+      ],
+      sources: [sources.tceqCgp],
+    },
+    {
+      id: "city-rules",
+      heading: "City Rules Layered on Top",
+      blocks: [
+        { type: "p", text: "Most DFW cities require erosion controls in their right-of-way and construction codes even on work too small for the state permit. A few examples from city pages on this site:" },
+        {
+          type: "list",
+          items: [
+            "[Saginaw](/locations/texas/saginaw) requires erosion controls in place before right-of-way work starts, silt fence around excavations left open overnight and backed silt fence in high-erosion areas.",
+            "[Seagoville](/locations/texas/seagoville) calls for silt fence until vegetation is back and wire-backed silt fence in high-erosion areas, and right-of-way work can't start until erosion control is in place.",
+            "[Anna](/locations/texas/anna) asks franchise utility contractors for a copy of the SW3P and notice of intent, and boring slurry is vacuumed rather than allowed into the storm system.",
+            "[Red Oak](/locations/texas/red-oak) requires permit holders to show that a stormwater pollution prevention plan was filed with the state, or that one isn't required.",
+            "[Highland Village](/locations/texas/highland-village) holds owners and contractors to the erosion control measures in their site plans and can withhold permits on sites that don't comply.",
+          ],
+        },
+      ],
+      sources: [citySources.saginawRowOrdinance, citySources.seagovilleRowTechnical, citySources.annaRowPermit, citySources.redOakRowCode, citySources.highlandVillageSiteCode],
+    },
+    {
+      id: "planning-checklist",
+      heading: "Planning Checklist",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Measure the disturbed area, including the larger common plan, and confirm which permit category applies.",
+            "Have the SWP3 in place and the right site notice posted before the first machine breaks ground.",
+            "Install perimeter controls and the construction entrance first, then grade.",
+            "Book the equipment for installing controls before mass grading, and keep a loader available for storm cleanup.",
+            "Set up a concrete washout area before the first pour.",
+            "Log inspections every 14 days and after half-inch storms, and fix damaged controls right away.",
+            "Track where work has stopped and start stabilization by the end of the next workday when a pause will exceed 14 days.",
+            "Check the city's right-of-way and construction rules, which often apply below the 1-acre threshold.",
+          ],
+        },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "Does a project under 1 acre need TCEQ stormwater coverage?", answer: "Not on its own, unless it's part of a larger common plan of development that will disturb 1 acre or more. City erosion control rules can still apply to smaller sites." },
+    { question: "Do small construction sites file a notice of intent with TCEQ?", answer: "No. Small sites prepare a SWP3, post a signed Small Construction Site Notice at least two days before work and give a copy to the operator of the storm sewer system receiving the discharge. Primary operators of large sites submit an NOI." },
+    { question: "How often do erosion controls have to be inspected?", answer: "At least every 14 calendar days and within 24 hours after the end of a storm of half an inch or more, under TXR150000. Stabilized areas can move to monthly inspections." },
+    { question: "When does silt fence need to be cleaned out?", answer: "Before trapped sediment reaches half of the fence's above-ground height, according to the permit. Sediment traps and basins are cleaned out before their design capacity is reduced by half." },
+  ],
+  relatedEquipment: [
+    { slug: "skid-steer-rental", reason: "Rock entrances, sediment cleanup and final grading ahead of seed or sod." },
+    { slug: "mini-excavator-rental", reason: "Sediment traps, check dams and trenched-in silt fence." },
+    { slug: "trencher-rental", reason: "Long, straight runs of trenched perimeter control." },
+    { slug: "compactor-rental", reason: "Compacting berms and embankments built from site soil." },
+  ],
+  relatedGuides: ["site-preparation-equipment", "choosing-compaction-equipment", "what-size-skid-steer-do-i-need"],
+};
+
+export const haulingGuide: Guide = {
+  slug: "hauling-rental-equipment",
+  title: "Hauling Rental Equipment in Texas: Trailers, Brakes, Licenses and Tie-Downs",
+  shortTitle: "Hauling Rental Equipment",
+  metaTitle: "Hauling Rental Equipment in Texas: Trailers and Tie-Downs",
+  metaDescription:
+    "What Texas law and federal securement rules say about towing a mini excavator, skid steer or lift: trailer brakes, license classes, tie-downs, size and weight limits, and when delivery makes more sense.",
+  summary:
+    "Machine weights, Texas trailer brake and license thresholds, federal tie-down rules, size and weight limits, and how to decide between towing a rental and booking delivery.",
+  intro: [
+    "Picking up a rental yourself can save a delivery charge and a wait, but only if the truck, trailer and tie-downs are right for the machine. A compact excavator or track loader is a dense, heavy load, and the numbers add up quickly once the attachments, the trailer and the truck are counted.",
+    "This guide walks through the weights involved, Texas rules on trailer brakes and driver's licenses, federal rules for securing equipment, and the size limits that push larger machines onto a provider's lowboy. It doesn't replace the statutes, your vehicle and trailer ratings, or the rental provider's own requirements, which vary.",
+  ],
+  heroImage: {
+    src: "/images/resources/hauling-rental-equipment.webp",
+    alt: "Compact track loader chained to a tandem-axle trailer behind a pickup on a gravel lot in a subdivision",
+  },
+  datePublished: "2026-12-17",
+  dateModified: "2026-12-17",
+  keyTakeaways: [
+    "Add machine, attachments and trailer together. Many common rentals weigh 3,000 to 10,000 lb before the trailer, and larger excavators and loaders are far beyond pickup range.",
+    "In Texas, trailers over 4,500 lb gross need brakes, and trailers over 4,500 lb need a breakaway system that applies the brakes automatically and holds for at least 15 minutes.",
+    "A combination over 26,000 lb GCWR towing a trailer rated over 10,000 lb calls for a Class A license, and a commercial Class A CDL when the vehicle is operated commercially.",
+    "Federal securement rules call for at least four tiedowns on wheeled or tracked equipment of 10,000 lb or more, with the bucket or boom lowered and secured.",
+  ],
+  sections: [
+    {
+      id: "machine-weights",
+      heading: "Start With the Weight",
+      blocks: [
+        { type: "p", text: "Published operating weights for some common rentals show how wide the range is. These are base weights for the listed configuration; buckets, thumbs, breakers, forks and fuel add more." },
+        {
+          type: "table",
+          caption: "Manufacturer operating weights for common rentals",
+          columns: ["Machine", "Type", "Operating weight"],
+          rows: [
+            ["Toro TRX-16", "Walk-behind trencher", "1,114 lb"],
+            ["Genie GS-1930", "Electric scissor lift", "3,209 lb"],
+            ["Kubota U17-5", "Mini excavator", "3,902 lb"],
+            ["Bobcat S510", "Skid steer", "6,208 lb"],
+            ["John Deere 35 P-Tier", "Compact excavator", "8,135 lb"],
+            ["Bobcat T76", "Compact track loader", "9,592 lb"],
+            ["Genie GTH-5519", "Compact telehandler", "10,360 lb"],
+            ["John Deere 60 P-Tier", "Compact excavator", "13,620 lb"],
+          ],
+          note: "Figures from the manufacturers' spec pages cited below. Check the exact model and attachments on your rental.",
+        },
+        { type: "p", text: "The trailer weighs something too, so the gross trailer weight is the machine plus attachments plus the trailer itself. Compare that total with the trailer's GVWR, the hitch and ball ratings, and the tow vehicle's towing capacity and GCWR in its owner's manual. If any one is short, the load isn't legal or safe." },
+      ],
+      sources: [sources.toroTrx16, sources.genieGs1930, sources.kubotaU175Brochure, sources.bobcatS510, sources.deere35p, sources.bobcatT76, sources.genieGth5519, sources.deere60p],
+    },
+    {
+      id: "trailer-brakes",
+      heading: "Texas Trailer Brake Rules",
+      blocks: [
+        { type: "p", text: "Texas Transportation Code chapter 547 sets brake requirements by gross weight. A trailer with a gross weight of 4,500 lb or less doesn't need its own brakes. Above 4,500 lb, the trailer needs brakes, with a narrow exception for trailers up to 15,000 lb drawn at no more than 30 miles per hour." },
+        { type: "p", text: "Trailers of 15,000 lb or less can use surge or inertia brakes. A trailer over 4,500 lb also needs a breakaway system that applies its brakes automatically if it separates from the tow vehicle and holds them for at least 15 minutes. The tow vehicle itself has to be able to stop on its service brakes if the trailer breaks away." },
+        { type: "p", text: "In practice, nearly every trailer carrying a mini excavator, skid steer or lift is over 4,500 lb loaded, so plan on a braked trailer with a working breakaway switch and, for electric brakes, a brake controller in the truck." },
+      ],
+      sources: [sources.txTransp547],
+    },
+    {
+      id: "license-classes",
+      heading: "Driver's License Classes",
+      blocks: [
+        { type: "p", text: "Texas license classes depend on the combination's gross combination weight rating (GCWR) and the towed unit's rating. A Class A license covers a combination with a GCWR of 26,001 lb or more when the towed vehicle's gross weight rating is more than 10,000 lb. Below those thresholds, a standard Class C license generally covers a pickup and trailer." },
+        { type: "p", text: "Federal rules use the same thresholds for commercial driving. A combination of 26,001 lb or more GCWR towing a unit rated over 10,000 lb is a Group A commercial motor vehicle, which requires a Class A CDL when operated in commerce. A contractor hauling its own rental to a job can fall under commercial rules, so check before hooking a heavy trailer to a one-ton truck." },
+        { type: "p", text: "A 14,000 lb GVWR equipment trailer behind a heavy-duty pickup can cross both thresholds. Look at the ratings on the trailer's VIN plate and the truck's door sticker, not the weight of the load on a given day." },
+      ],
+      sources: [sources.txTransp521, sources.cfr383_91],
+    },
+    {
+      id: "tie-downs",
+      heading: "Securing the Machine",
+      blocks: [
+        { type: "p", text: "The federal cargo securement rules for commercial motor vehicles, in 49 CFR part 393, include a section written for heavy equipment. It applies to wheeled or tracked machines that weigh 10,000 lb or more, and lighter machines may be secured under the same section or under the general cargo rules." },
+        {
+          type: "list",
+          items: [
+            "Lower accessory equipment, such as buckets, booms, blades and forks, completely and secure it to the trailer.",
+            "Restrain articulated machines so they can't articulate in transit.",
+            "Use at least four tiedowns to restrain the machine against lateral, forward, rearward and vertical movement.",
+            "Attach the tiedowns as close as practicable to the front and rear of the machine, or to tie-down points the manufacturer designed for the purpose.",
+            "Size the chains or straps so their aggregate working load limit is at least half the weight of the machine, counted the way section 393.106 describes.",
+          ],
+        },
+        { type: "p", text: "Most machines have marked tie-down points; the operator's manual shows them. Center the load slightly ahead of the trailer axles so the hitch carries some tongue weight, and recheck the chains after the first few miles." },
+      ],
+      sources: [sources.cfr393_130, sources.cfr393_106],
+    },
+    {
+      id: "size-and-weight",
+      heading: "Size and Weight Limits",
+      blocks: [
+        { type: "p", text: "TxDMV lists Texas legal limits without a permit: 8 ft 6 in wide for most vehicles and loads (8 ft for passenger vehicles), 14 ft high, and 80,000 lb gross, with axle limits of 20,000 lb on a single axle and 34,000 lb on a tandem. Loads beyond those limits need an oversize or overweight permit." },
+        { type: "p", text: "Width is usually what moves a rental from the customer's trailer to the provider's. Deere's 210 P-Tier excavator, for example, measures 10 ft 5 in over the undercarriage and weighs roughly 49,000 to 51,000 lb, so it travels on a permitted lowboy. Most compact machines fit within legal width, but a mini excavator with a wide blade or a loader with a wide bucket can come close to 8 ft 6 in." },
+      ],
+      sources: [sources.txdmvSize, sources.deere210p],
+    },
+    {
+      id: "loading-and-unloading",
+      heading: "Loading and Unloading on Site",
+      blocks: [
+        { type: "p", text: "Loading is where many hauling problems start. Pick level, firm ground with room to line the machine up straight with the ramps, and keep people clear of the sides and the path. Follow the loading steps in the machine's operator's manual, and don't turn or steer sharply on the ramps." },
+        { type: "p", text: "City rules can limit when and where a trailer unloads. [Highland Village](/locations/texas/highland-village) allows material deliveries only from 7 a.m. to 7 p.m. Monday through Friday. In [Arlington](/locations/texas/arlington), right-of-way work on thoroughfares can't interfere with traffic during weekday rush hours, so plan any delivery that needs a travel lane outside those windows. [Saginaw](/locations/texas/saginaw)'s right-of-way permit guidance requires street pads under all outriggers, which applies to trucks that set up in the street to unload." },
+        { type: "p", text: "If the street or alley can't take a truck and trailer, ask the provider about smaller delivery vehicles, or whether the machine can walk in from a nearby staging area. Plan the route for overhead lines, tree limbs and low clearances, too; see [working near overhead power lines](/resources/working-near-overhead-power-lines)." },
+      ],
+      sources: [citySources.highlandVillageSiteCode, citySources.arlingtonRowManual, citySources.saginawRowPermit],
+    },
+    {
+      id: "tow-or-deliver",
+      heading: "Tow It or Book Delivery?",
+      blocks: [
+        {
+          type: "columns",
+          columns: [
+            { title: "Towing can work when", items: ["The machine is a compact model and the loaded trailer stays within every rating", "Your truck, hitch, brake controller and trailer are rated and in good condition", "The driver's license class covers the combination", "You have chains or straps with enough working load limit and know the tie-down points", "The provider allows customer pickup for that machine"] },
+            { title: "Delivery makes more sense when", items: ["The machine plus trailer approaches or exceeds your truck's ratings", "A Class A license or CDL would be needed and the driver doesn't have one", "The machine is wide or heavy enough to need a permit", "The site has tight access and needs an experienced driver to unload", "You'd need to rent a trailer as well and haul more than once"] },
+          ],
+        },
+        { type: "p", text: "Providers set their own policies on customer pickup, trailer rental and delivery zones, and they differ by location and machine. Ask what the provider requires for pickup, such as proof of insurance or a specific hitch, before planning to tow." },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "Can I tow a mini excavator with a pickup?", answer: "Sometimes. The smallest mini excavators, such as the 3,902 lb Kubota U17-5, are light enough to consider, but the machine, attachments and trailer combined has to fit the truck, hitch and trailer ratings, and Texas requires trailer brakes over 4,500 lb gross." },
+    { question: "Do I need a CDL to haul a skid steer in Texas?", answer: "Not usually for a pickup and a light trailer. A Class A license applies when the combination's GCWR is 26,001 lb or more and the trailer is rated over 10,000 lb, and a Class A CDL when that combination is operated commercially." },
+    { question: "How many chains does it take to tie down a track loader?", answer: "Federal securement rules call for at least four tiedowns on wheeled or tracked equipment of 10,000 lb or more, placed near the front and rear or at the designed tie-down points, with buckets and booms lowered. Lighter machines may be secured the same way." },
+    { question: "How wide can a load be in Texas without a permit?", answer: "TxDMV lists 8 feet 6 inches for most vehicles and loads. Wider loads, such as many full-size excavators, need an oversize permit." },
+  ],
+  relatedEquipment: [
+    { slug: "mini-excavator-rental", reason: "The most common machine people tow themselves, from about 4,000 lb up." },
+    { slug: "skid-steer-rental", reason: "Skid steers and track loaders in the 6,000 to 10,000 lb range." },
+    { slug: "excavator-rental", reason: "Full-size excavators that usually travel on a provider's permitted lowboy." },
+    { slug: "telehandler-rental", reason: "Compact telehandlers that cross the 10,000 lb securement threshold." },
+  ],
+  relatedGuides: ["equipment-rental-checklist", "what-size-excavator-do-i-need", "what-size-skid-steer-do-i-need"],
 };

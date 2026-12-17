@@ -1,6 +1,6 @@
 # CRF Published Pages
 
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 ## Batch Log
 
@@ -660,3 +660,48 @@ Repeated copy is the shared section chrome, source labels and common factual phr
 
 ### Word counts (rendered <main>, Mac build)
 Forney 1,428; Corinth 1,447; Murphy 1,307; Ennis 1,296; Seagoville 1,368. What size skid steer do I need 2,590; working near overhead power lines 2,538 (slightly over the 2,400 target; report only). Not padded.
+
+## Batch 12 + Resource Run 11 (2026-12-17)
+
+Cities (strategy order: Saginaw first, then the next uncovered DFW places below Seagoville 18,446 by 2020 Census, using Handbook of Texas 2020 figures; checked 2026-12-17): Saginaw 23,890; Terrell 17,465; Anna 16,896; Highland Village 15,899; Red Oak 14,222. Saginaw, skipped last week, was buildable because its new right-of-way article (Ord. 2026-31, Sept. 15, 2026) is published as a PDF on the City site. Skipped this run: Watauga and Balch Springs (code chapters only on municode, which still returns a 403 bot check), Crowley, Fate and Celina (City documents behind a bot check the box can't pass; HTML readable but the permit/standards PDFs weren't), Addison (City PDFs 403 from both the box and the Mac), Glenn Heights (ecode360 code requires a login), White Settlement (its right-of-way guidance text matches Saginaw's, so it would add little that's distinct this week). Princeton wasn't evaluated this run; check it first next time.
+Sitemap target: 109 + 5 cities + 2 guides = 116. Heroes ship with the pages.
+
+Featured equipment: Saginaw mini-excavator, trencher, compactor, skid-steer, concrete-equipment, excavator; Terrell compactor, excavator, skid-steer, wheel-loader, concrete-equipment, mini-excavator; Anna mini-excavator, compactor, concrete-equipment, trencher, skid-steer, generator; Highland Village telehandler, mini-excavator, compactor, concrete-equipment, skid-steer, scissor-lift; Red Oak mini-excavator, compactor, trencher, concrete-equipment, skid-steer, generator.
+
+City guides: Saginaw (boring vs open cut, utility locates, erosion and sediment control); Terrell (compaction, trench safety, erosion and sediment control); Anna (utility locates, boring vs open cut, compaction); Highland Village (telehandler vs forklift, boring vs open cut, hauling rental equipment); Red Oak (utility locates, lane closures, trench safety).
+
+Nearby (reciprocal): Saginaw ↔ Fort Worth, Haltom City, Keller, North Richland Hills, Dallas; Terrell ↔ Forney, Mesquite, Rockwall, Dallas; Anna ↔ McKinney, Allen, Prosper, Dallas; Highland Village ↔ Lewisville, Flower Mound, Corinth, Denton, Dallas; Red Oak ↔ Lancaster, DeSoto, Cedar Hill, Waxahachie, Midlothian, Dallas. Fort Worth and Dallas lists in locations.ts updated.
+
+Guide links: Erosion and sediment control — equipment cards skid-steer, mini-excavator, trencher, compactor; inline mini-excavator, skid-steer, trencher, excavator, compactor equipment pages; Terrell, Saginaw, Seagoville, Anna, Red Oak, Highland Village; related site preparation, compaction and skid steer size guides; linked from Saginaw and Terrell. Hauling rental equipment — equipment cards mini-excavator, skid-steer, excavator, telehandler; inline Highland Village, Arlington, Saginaw and the overhead power lines guide; related rental checklist, excavator size and skid steer size guides; linked from Highland Village.
+
+### Sources (fetched 2026-12-17)
+- Handbook of Texas entries for all five (read through the fetch tool; direct requests get a bot check).
+- Saginaw: Ordinance 2026-31, Code ch. 10 art. XII (cms2.revize.com PDF); Public Works ROW / Public Easement Permit application and permit guidance (PDF); Public Works forms page.
+- Terrell: Terrell Construction Standards and Specifications, version date 12/7/2022 (DocumentCenter 2951); ROW / Easement Use and/or Excavation Permit (DocumentCenter 5011). The older 2005/2009 TCSS (also online) wasn't used.
+- Anna: Line Locates page (/1371); Right-of-Way Construction Permit rev. Oct. 2025 (DocumentCenter 10518); Code Art. 10.03 (ecode360 39176320, Ord. 1237-2026-09).
+- Highland Village: Construction Sites page (/179); Code ch. 14 Div. 2 Construction Sites (ecode360 38958768), Div. 3 Excavations (38958868), Div. 4 Barricades (38958895).
+- Red Oak: Code ch. 13 Art. 13.06 Div. 1 (ecode360 39818604) and Div. 3 (39818751); ROW Instructions (DocumentCenter 5470).
+- Resource Run 11: TCEQ construction stormwater page (back up 2026-12-17) and the 2023 CGP TXR150000 PDF; Texas Transportation Code ch. 547 (secs. 547.401, .402, .405) and ch. 521 (sec. 521.081); eCFR 49 CFR 383.91, 393.106, 393.130; TxDMV size and weight limits; machine weights reused from existing guide sources (Toro, Genie, Kubota, Bobcat, Deere).
+
+### Source conflicts and omissions (Batch 12 / Resource Run 11)
+- Saginaw: fees (registration, permit) omitted. The "no missiles," street-pad and 2-ft curb rules come from the Public Works permit guidance, not the ordinance.
+- Terrell: Forney's page already uses lime stabilization (6% lime); Terrell's page is framed on the City's sulfate finding and no-lime rule for public improvements, which is the local difference.
+- Anna: the Art. 10.03 clause barring facilities in an NTMWD easement along FM 2551/Angel Parkway wasn't used because the corridor's location within Anna couldn't be confirmed. Fines omitted.
+- Highland Village: fees and bond amounts omitted.
+- Red Oak: fees omitted. "Quality Level A" is stated as the code states it; the FAQ explains it as physically exposing the line, which is the standard meaning of QL-A.
+- Hauling guide: Transportation Code sec. 545.410 (safety chains) couldn't be read in full (the fetch truncated), so safety chains aren't stated. Texas Class C coverage is summarized as "generally," citing ch. 521.
+- TCEQ construction stormwater page is back (HTTP 200 on 2026-12-17), so the 2026-12-10 open note on `tceqConstructionStormwater` is resolved.
+- No prices or fees used.
+
+### Similarity gate (Mac build copied to the box, all 70 city pages; TF-IDF 1–2 gram cosine, 5-gram Jaccard, % of the page's 5-grams found on any other city page, after city/state normalization; `gate.py` using `02_analyze.py`; `03_guardrail.py` vs the 2026-11-12 audit corpus agrees within 0.05)
+| Page | Highest cosine | Closest page | Jaccard5 | Repeated copy | Main sections responsible | Result |
+|---|---|---|---|---|---|---|
+| Saginaw | 0.363 | Lancaster | 0.027 | 16.6% | Before You Rent (22.6%), FAQ (23.9%) | PASS |
+| Terrell | 0.401 | Forney | 0.040 | 12.0% | Before You Rent (14.8%), intro (16.9%) | PASS |
+| Anna | 0.393 | Frisco | 0.024 | 13.9% | Before You Rent (16.8%), FAQ (16.1%) | PASS |
+| Highland Village | 0.372 | Lancaster | 0.031 | 15.4% | Before You Rent (19.6%), Equipment Work (16.7%) | PASS |
+| Red Oak | 0.342 | Saginaw | 0.049 | 17.2% | Before You Rent (18.9%), FAQ (22.5%) | PASS |
+Repeated copy is the shared section chrome, source labels and common factual phrases (811 notice, hour ranges, compaction specs). No page was blocked, reworked or swapped, and no generic section was added. `03_guardrail.py`: all five PASS (max cosine 0.410, Anna vs Frisco). Guides vs the other 21 guides: erosion-and-sediment-control closest to site-preparation-equipment (cosine 0.398, Jaccard5 0.013); hauling-rental-equipment closest to what-size-excavator-do-i-need (cosine 0.455, Jaccard5 0.020).
+
+### Word counts (rendered <main>, Mac build)
+Saginaw 1,546 (slightly over the 1,500 target; report only); Terrell 1,322; Anna 1,353; Highland Village 1,355; Red Oak 1,414. Erosion and sediment control 2,208; hauling rental equipment 1,992. Not padded.
