@@ -13,7 +13,7 @@ import { pageMetadata } from "../lib/seo";
 
 export const metadata = pageMetadata({
   title: "Construction Equipment Rental Providers",
-  description: `Browse ${providers.length} construction equipment rental companies in Arizona, Colorado and Texas by region, with phone numbers, websites and the equipment each company rents.`,
+  description: `Browse ${providers.length} construction equipment rental companies in Arizona, Colorado, Texas and Wyoming by region, with phone numbers, websites and the equipment each company rents.`,
   path: "/providers",
 });
 
@@ -39,8 +39,8 @@ export default function ProvidersPage() {
         ]}
       >
         <p>
-          Browse {providers.length} construction equipment rental companies across Arizona, Colorado
-          and Texas, organized by region. Each listing shows the company&apos;s location, phone
+          Browse {providers.length} construction equipment rental companies across Arizona, Colorado,
+          Texas and Wyoming, organized by region. Each listing shows the company&apos;s location, phone
           number, website and the equipment categories it rents.
         </p>
       </PageHeader>
@@ -50,7 +50,7 @@ export default function ProvidersPage() {
           <h2 id="states-nav-heading" className="font-heading text-sm font-bold tracking-wide text-navy uppercase">
             Browse by state
           </h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {directoryStates.map(({ state, total, regionCount }) => (
               <li key={state.slug}>
                 <a

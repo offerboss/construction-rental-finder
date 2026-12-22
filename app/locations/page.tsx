@@ -6,12 +6,14 @@ import PageHeader from "../components/PageHeader";
 import SectionHeading from "../components/SectionHeading";
 import { equipmentCategories } from "../lib/categories";
 import { states } from "../lib/locations";
+import { getRegionPages } from "../lib/region-pages";
+import { getRegion } from "../lib/regions";
 import { pageMetadata } from "../lib/seo";
 
 export const metadata = pageMetadata({
   title: "Construction Equipment Rentals by Location",
   description:
-    "Find construction equipment rentals in Colorado, Arizona and Texas. Browse launch markets and cities to connect with local rental providers.",
+    "Find construction equipment rentals in Colorado, Arizona, Texas and Wyoming. Browse launch markets and cities to connect with local rental providers.",
   path: "/locations",
 });
 
@@ -28,7 +30,7 @@ export default function LocationsHubPage() {
       >
         <p>
           Browse construction equipment rental options across our launch markets in Colorado,
-          Arizona and Texas.
+          Arizona, Texas and Wyoming.
         </p>
       </PageHeader>
 
@@ -62,9 +64,14 @@ export default function LocationsHubPage() {
                     </h2>
                     <p className="mt-4 text-lg leading-relaxed text-ink/80">{state.description}</p>
 
-                    <h3 className="mt-6 font-heading text-xs font-bold tracking-wide text-navy uppercase">Featured cities</h3>
+                    <h3 className="mt-6 font-heading text-xs font-bold tracking-wide text-navy uppercase">
+                      {state.cities.length ? "Featured cities" : "Regions"}
+                    </h3>
                     <ul className="relative z-10 mt-3 flex flex-wrap gap-2">
-                      {state.cities.map((city) => (
+                      {(state.cities.length
+                        ? state.cities
+                        : getRegionPages(state.slug).map((page) => ({ slug: page.slug, name: getRegion(page.slug)!.name }))
+                      ).map((city) => (
                         <li key={city.slug}>
                           <Link
                             href={`/locations/${state.slug}/${city.slug}`}

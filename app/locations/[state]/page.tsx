@@ -6,10 +6,12 @@ import CtaBanner from "../../components/CtaBanner";
 import FaqSection from "../../components/FaqSection";
 import PageHeader from "../../components/PageHeader";
 import SectionHeading from "../../components/SectionHeading";
+import RegionCards from "../../components/RegionCards";
 import RegionAccordions from "../../components/providers/RegionAccordions";
 import { getCategories } from "../../lib/categories";
-import { getState, statePopularEquipment, states } from "../../lib/locations";
+import { getFeaturedPlaces, getState, statePopularEquipment, states } from "../../lib/locations";
 import { groupProvidersByRegion, providerCountByState } from "../../lib/provider-directory";
+import { getRegionPages } from "../../lib/region-pages";
 import type { StateSlug } from "../../lib/regions";
 import { pageMetadata } from "../../lib/seo";
 
@@ -24,10 +26,9 @@ export async function generateMetadata({ params }: PageProps<"/locations/[state]
   const state = getState(stateSlug);
   if (!state) return {};
 
-  const cityNames = state.cities.slice(0, 3).map((city) => city.name);
   return pageMetadata({
     title: `Construction Equipment Rentals in ${state.name}`,
-    description: `Find construction equipment rentals in ${state.name}, including ${cityNames.join(", ")}. Browse excavators, skid steers, lifts and more.`,
+    description: `Find construction equipment rentals in ${state.name}, including ${getFeaturedPlaces(state).join(", ")}. Browse excavators, skid steers, lifts and more.`,
     path: `/locations/${state.slug}`,
     image: state.image,
   });
@@ -89,6 +90,24 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
         </div>
       </section>
 
+      {state.cities.length === 0 && (
+        <section aria-labelledby="regions-heading" className="bg-white py-14 sm:py-16 lg:py-20">
+          <div className="container-page">
+            <SectionHeading id="regions-heading" eyebrow="Browse by Region" title={`Equipment Rentals Across ${state.name}`} />
+            <RegionCards pages={getRegionPages(state.slug)} />
+            <p className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <span className="font-heading font-bold text-navy">Other launch markets:</span>
+              {otherStates.map((other) => (
+                <Link key={other.slug} href={`/locations/${other.slug}`} className="font-semibold text-navy hover:underline">
+                  {`${other.name} equipment rentals`}
+                </Link>
+              ))}
+            </p>
+          </div>
+        </section>
+      )}
+
+      {state.cities.length > 0 && (
       <section aria-labelledby="cities-heading" className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page">
           <SectionHeading id="cities-heading" eyebrow="Cities We Serve" title={`Equipment Rentals Across ${state.name}`} />
@@ -127,6 +146,7 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
           </ul>
         </div>
       </section>
+      )}
 
       <section aria-labelledby="state-providers-heading" className="bg-sand py-14 sm:py-16 lg:py-20">
         <div className="container-page">

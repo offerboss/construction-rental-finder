@@ -126,7 +126,10 @@ export type State = {
   terrainTip: string;
   /** Scheduling tip reused on city pages */
   seasonTip: string;
+  /** City pages. Empty for states organized by region pages (see lib/region-pages.ts). */
   cities: City[];
+  /** Places named on state cards and in metadata when the state has no city pages */
+  featuredPlaces?: string[];
   faqs: Faq[];
 };
 
@@ -281,7 +284,40 @@ export const states: State[] = [
       { question: "Can providers deliver between Texas metro areas?", answer: "Delivery ranges vary by provider. For sites outside a provider's usual area, ask about delivery fees and lead time when requesting a quote." },
     ],
   },
+  {
+    name: "Wyoming",
+    abbreviation: "WY",
+    slug: "wyoming",
+    // Neutral brand photo until a Wyoming state image is supplied.
+    image: "/images/construction rental finder hero image.png",
+    imageAlt: "Yellow wheel loader on a construction site at sunset",
+    description:
+      "From Cheyenne and Casper to Gillette and Rock Springs, find rental companies across a state where the closest yard matters.",
+    intro:
+      "Find construction equipment rentals across Wyoming, from Cheyenne and Laramie to Casper, Gillette, Rock Springs and Jackson. Compare local companies by region and the equipment they rent.",
+    overview: [
+      "Wyoming's rental companies are spread across a large state with long distances between towns. Cheyenne has the most options in our directory, while many other towns have one or two companies, so it pays to check what each one rents before you plan around a machine.",
+      "Delivery is often a bigger part of the decision here than in a large metro. Share your exact site address, road access and dates when you call, and ask about nearby companies in the same region if the first one doesn't have what you need.",
+    ],
+    terrainTip:
+      "Wyoming sites can include rocky or frozen ground, steep grades and strong wind. Ask about tracked machines, frost or rock attachments and wind limits for aerial lifts.",
+    seasonTip:
+      "Winter weather can close highways and delay deliveries, so build in extra time and reserve early for the warmer building months.",
+    cities: [],
+    featuredPlaces: ["Cheyenne", "Casper", "Gillette"],
+    faqs: [
+      { question: "Where in Wyoming can I rent construction equipment?", answer: "Our directory lists companies in the southeast, southwest, central, northeast and northwest parts of the state. Cheyenne has the most listings. Expand a region on this page to see each company's town, phone number and equipment categories." },
+      { question: "Do Wyoming rental companies deliver to remote jobsites?", answer: "Some do, but delivery areas and fees vary by company. Give the exact address or location, describe the road and ask how delivery, pickup and service calls are priced for that distance." },
+      { question: "How does wind affect a boom lift or scissor lift rental?", answer: "Manufacturers set a maximum wind speed for each lift, and some models are rated for indoor use only. Ask for the rating before you book, check the forecast and stop work when wind exceeds the limit." },
+      { question: "Can I dig in frozen ground with a rental excavator?", answer: "It depends on the frost depth and machine size. A larger excavator or a ripper, frost tooth or breaker may be needed. Describe the conditions to the rental company, and call 811 before you dig in any season." },
+    ],
+  },
 ];
+
+/** Place names for state cards and metadata. */
+export function getFeaturedPlaces(state: State) {
+  return state.featuredPlaces ?? state.cities.slice(0, 3).map((city) => city.name);
+}
 
 export const statePopularEquipment: CategorySlug[] = [
   "excavator-rental",

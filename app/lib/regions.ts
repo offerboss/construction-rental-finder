@@ -1,9 +1,10 @@
-// The 20 provider directory regions, shared with the PTF/RDF/ERF directories.
+// The provider directory regions. The 20 AZ/CO/TX regions are shared with the
+// PTF/RDF/ERF directories; the five Wyoming regions are specific to CRF.
 // Order here is display order. A provider's region comes from its physical
 // (yard) city via data/atlas-import/<export>/region-map.json; see
-// scripts/import-providers.mjs.
+// scripts/import-providers.mjs (AZ/CO/TX) and scripts/import-wyoming-providers.mjs.
 
-export type StateSlug = "arizona" | "colorado" | "texas";
+export type StateSlug = "arizona" | "colorado" | "texas" | "wyoming";
 
 export type RegionSlug =
   | "phoenix-metro"
@@ -25,7 +26,12 @@ export type RegionSlug =
   | "houston-metro"
   | "central-tx"
   | "west-tx"
-  | "east-south-tx";
+  | "east-south-tx"
+  | "southeast-wyoming"
+  | "southwest-wyoming"
+  | "central-wyoming"
+  | "northeast-wyoming"
+  | "northwest-wyoming";
 
 export type Region = {
   slug: RegionSlug;
@@ -56,6 +62,12 @@ export const regions: Region[] = [
   { slug: "central-tx", name: "Central TX", stateSlug: "texas" },
   { slug: "west-tx", name: "West TX", stateSlug: "texas" },
   { slug: "east-south-tx", name: "East & South TX", stateSlug: "texas" },
+
+  { slug: "southeast-wyoming", name: "Southeast Wyoming", stateSlug: "wyoming" },
+  { slug: "southwest-wyoming", name: "Southwest Wyoming", stateSlug: "wyoming" },
+  { slug: "central-wyoming", name: "Central Wyoming", stateSlug: "wyoming" },
+  { slug: "northeast-wyoming", name: "Northeast Wyoming", stateSlug: "wyoming" },
+  { slug: "northwest-wyoming", name: "Northwest Wyoming", stateSlug: "wyoming" },
 ];
 
 /**

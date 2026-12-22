@@ -6,12 +6,14 @@ import CategoryCard from "../../../components/CategoryCard";
 import CtaBanner from "../../../components/CtaBanner";
 import FaqSection from "../../../components/FaqSection";
 import PageHeader from "../../../components/PageHeader";
+import RegionLandingPage from "../../../components/RegionLandingPage";
 import SectionHeading from "../../../components/SectionHeading";
 import CityProviderSection from "../../../components/providers/CityProviderSection";
 import { getCategories, getCategory } from "../../../lib/categories";
 import { cityPopularEquipment, getCity, getState, states, type City, type State } from "../../../lib/locations";
 import { projectTypes } from "../../../lib/projects";
-import { cityPageRegions } from "../../../lib/regions";
+import { allRegionPages, getRegionPage } from "../../../lib/region-pages";
+import { cityPageRegions, getRegion } from "../../../lib/regions";
 import { getPublishedGuide } from "../../../lib/resources";
 import { pageMetadata, type Faq } from "../../../lib/seo";
 
@@ -26,7 +28,8 @@ export function generateStaticParams() {
       `City pages missing from cityPageRegions in app/lib/regions.ts: ${unmapped.map(({ state, city }) => `${state}/${city}`).join(", ")}`,
     );
   }
-  return params;
+  // Region pages share this URL level: /locations/wyoming/southeast-wyoming
+  return [...params, ...allRegionPages.map((page) => ({ state: page.stateSlug, city: page.slug }))];
 }
 
 function resolve(stateSlug: string, citySlug: string) {
@@ -37,6 +40,15 @@ function resolve(stateSlug: string, citySlug: string) {
 
 export async function generateMetadata({ params }: PageProps<"/locations/[state]/[city]">) {
   const { state: stateSlug, city: citySlug } = await params;
+  const regionPage = getRegionPage(stateSlug, citySlug);
+  if (regionPage) {
+    return pageMetadata({
+      title: `Construction Equipment Rentals in ${getRegion(regionPage.slug)!.name}`,
+      description: regionPage.metaDescription,
+      path: `/locations/${stateSlug}/${regionPage.slug}`,
+      image: getState(stateSlug)?.image,
+    });
+  }
   const match = resolve(stateSlug, citySlug);
   if (!match) return {};
   const { state, city } = match;
@@ -293,6 +305,9 @@ function RichCityPage({ city, state }: { city: City; state: State }) {
 
 export default async function CityPage({ params }: PageProps<"/locations/[state]/[city]">) {
   const { state: stateSlug, city: citySlug } = await params;
+  const regionPage = getRegionPage(stateSlug, citySlug);
+  const regionState = regionPage && getState(stateSlug);
+  if (regionPage && regionState) return <RegionLandingPage page={regionPage} state={regionState} />;
   const match = resolve(stateSlug, citySlug);
   if (!match) notFound();
   const { state, city } = match;

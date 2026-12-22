@@ -47,3 +47,5 @@ next-env.d.ts
 # public repo only needs the generated dataset, region map and display names
 /data/atlas-import/**/reports/
 /data/atlas-import/**/overrides.json
+# raw research packages (approvals, holds and evidence notes)
+/data/atlas-import/**/pkg_*/

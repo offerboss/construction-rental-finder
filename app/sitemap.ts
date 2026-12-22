@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { equipmentCategories } from "./lib/categories";
 import { states } from "./lib/locations";
+import { allRegionPages } from "./lib/region-pages";
 import { guides } from "./lib/resources";
 import { absoluteUrl } from "./lib/site";
 
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...states.flatMap((state) =>
       state.cities.map((city) => entry(`/locations/${state.slug}/${city.slug}`, "monthly", 0.7)),
     ),
+    ...allRegionPages.map((page) => entry(`/locations/${page.stateSlug}/${page.slug}`, "monthly", 0.7)),
     entry("/resources", "weekly", 0.6),
     ...guides.map((guide) => entry(`/resources/${guide.slug}`, "monthly", 0.6)),
     entry("/providers", "monthly", 0.6),

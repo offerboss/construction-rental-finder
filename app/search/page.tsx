@@ -5,6 +5,8 @@ import PageHeader from "../components/PageHeader";
 import SectionHeading from "../components/SectionHeading";
 import { equipmentCategories } from "../lib/categories";
 import { allCities, getState, states } from "../lib/locations";
+import { allRegionPages, getRegionTowns } from "../lib/region-pages";
+import { getRegion } from "../lib/regions";
 
 export const metadata: Metadata = {
   title: "Search Equipment Rentals",
@@ -30,7 +32,7 @@ function matchCategories(query: string) {
   });
 }
 
-/** Existing state and city pages named in the query. */
+/** Existing state, city and region pages named in the query. */
 function matchLocations(query: string) {
   const q = ` ${normalize(query)} `;
   if (q.trim().length < 2) return [];
@@ -43,7 +45,13 @@ function matchLocations(query: string) {
   const stateMatches = states
     .filter((state) => q.includes(` ${normalize(state.name)} `) || q.includes(` ${state.abbreviation.toLowerCase()} `))
     .map((state) => ({ label: state.name, href: `/locations/${state.slug}` }));
-  return [...cityMatches, ...stateMatches];
+  // Region pages match on their name or a town with a listed company, unless the
+  // query names another state ("Douglas, AZ" is not Douglas, Wyoming).
+  const regionMatches = allRegionPages
+    .filter((page) => stateMatches.every((match) => match.href === `/locations/${page.stateSlug}`))
+    .filter((page) => [getRegion(page.slug)!.name, ...getRegionTowns(page.slug).map(({ town }) => town)].some((name) => q.includes(` ${normalize(name)} `)))
+    .map((page) => ({ label: getRegion(page.slug)!.name, href: `/locations/${page.stateSlug}/${page.slug}` }));
+  return [...cityMatches, ...regionMatches, ...stateMatches];
 }
 
 export default async function SearchPage({ searchParams }: PageProps<"/search">) {
@@ -134,7 +142,7 @@ export default async function SearchPage({ searchParams }: PageProps<"/search">)
             <Link href="/locations" className="group flex items-center justify-between gap-4 rounded-md bg-navy p-6 text-white transition-colors hover:bg-navy-deep">
               <span>
                 <span className="block font-heading text-xl font-extrabold">Browse Locations</span>
-                <span className="mt-1 block text-sm text-white/75">Colorado, Arizona and Texas</span>
+                <span className="mt-1 block text-sm text-white/75">Colorado, Arizona, Texas and Wyoming</span>
               </span>
               <ArrowRight aria-hidden className="size-6 shrink-0 text-yellow transition-transform group-hover:translate-x-1" />
             </Link>

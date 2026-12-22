@@ -1,5 +1,6 @@
 import type { CategorySlug } from "./categories";
 import { providerData } from "./provider-data.generated";
+import { wyomingProviderData } from "./provider-data-wyoming.generated";
 import { cityPageRegions, getRegion, getRegionsByState, type RegionSlug, type StateSlug } from "./regions";
 
 /**
@@ -16,7 +17,7 @@ export type Provider = {
   street?: string;
   city: string;
   stateSlug: StateSlug;
-  stateCode: "AZ" | "CO" | "TX";
+  stateCode: "AZ" | "CO" | "TX" | "WY";
   zip?: string;
   /** Hand-reviewed description; only present when it adds information beyond the listing fields */
   description?: string;
@@ -29,9 +30,11 @@ export type Provider = {
   regionSlug: RegionSlug;
   /** Existing CRF city pages ("texas/dallas") matched from the yard city and documented markets */
   cityPages: string[];
+  /** Documented service towns beyond the yard town. A service claim, never evidence of a branch there. */
+  serviceTowns?: { town: string; regionSlug: RegionSlug }[];
 };
 
-export const providers: Provider[] = providerData;
+export const providers: Provider[] = [...providerData, ...wyomingProviderData];
 
 export type ProviderFilter = {
   state?: StateSlug;

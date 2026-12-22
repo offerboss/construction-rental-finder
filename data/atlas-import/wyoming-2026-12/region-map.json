@@ -1,0 +1,31 @@
+{
+  "_about": "Wyoming town -> directory region slug (see app/lib/regions.ts). Covers every yard town and every documented service town in the export, or the import fails. No Wyoming region framework existed before this export; this grouping is a proposal for owner review.",
+  "WY": {
+    "Cheyenne": "southeast-wyoming",
+    "Laramie": "southeast-wyoming",
+    "Wheatland": "southeast-wyoming",
+    "Guernsey": "southeast-wyoming",
+    "Torrington": "southeast-wyoming",
+    "Rawlins": "southwest-wyoming",
+    "Rock Springs": "southwest-wyoming",
+    "Green River": "southwest-wyoming",
+    "Evanston": "southwest-wyoming",
+    "Casper": "central-wyoming",
+    "Evansville": "central-wyoming",
+    "Douglas": "central-wyoming",
+    "Glenrock": "central-wyoming",
+    "Riverton": "central-wyoming",
+    "Lander": "central-wyoming",
+    "Gillette": "northeast-wyoming",
+    "Buffalo": "northeast-wyoming",
+    "Sheridan": "northeast-wyoming",
+    "Cody": "northwest-wyoming",
+    "Worland": "northwest-wyoming",
+    "Jackson": "northwest-wyoming"
+  },
+  "_decisions": [
+    { "cities": ["Rawlins"], "region": "southwest-wyoming", "basis": "South-central (Carbon County). The one Rawlins provider documents service in both Rock Springs and Laramie; grouped with the I-80 towns to the west because Southeast already has the most providers." },
+    { "cities": ["Douglas", "Glenrock"], "region": "central-wyoming", "basis": "I-25 corridor east of Casper; the Douglas provider documents service in Glenrock, Evansville and Casper." },
+    { "cities": ["Worland", "Cody", "Jackson"], "region": "northwest-wyoming", "basis": "Bighorn Basin plus Jackson. Two separate markets, so the region is a directory section only and has no page of its own." }
+  ]
+}

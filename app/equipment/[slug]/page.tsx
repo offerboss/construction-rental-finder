@@ -70,7 +70,7 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
 
             <div className="mt-8 max-w-xl rounded-md border border-navy/10 bg-white p-4 shadow-sm sm:p-5">
               <p className="font-heading text-xs font-bold tracking-wide text-navy uppercase">Where do you need it?</p>
-              <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+              <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {states.map((state) => (
                   <li key={state.slug}>
                     <Link
@@ -143,7 +143,7 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
             eyebrow="Find Rentals by Location"
             title={`${category.singular} Rentals by State`}
           />
-          <ul className="mt-10 grid gap-5 lg:grid-cols-3 lg:gap-6">
+          <ul className="mt-10 grid gap-5 lg:grid-cols-4">
             {states.map((state) => (
               <li key={state.slug}>
                 <LocationCard state={state} />

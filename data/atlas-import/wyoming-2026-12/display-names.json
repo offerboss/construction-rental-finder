@@ -1,0 +1,9 @@
+{
+  "_about": "Public display names, keyed by source business_id. Same rules as crf-2026-11/display-names.json: drop internal chain branch/store numbers; keep trade-name aliases. 'from' must equal the source name or the import fails.",
+  "names": {
+    "XCRF-WY-B01-005": { "from": "United Rentals - Cheyenne (Branch F10)", "to": "United Rentals - Cheyenne", "rule": "branch number removed" },
+    "XCRF-WY-B01-006": { "from": "Sunbelt Rentals - Cheyenne (Branch 1535)", "to": "Sunbelt Rentals - Cheyenne", "rule": "branch number removed" },
+    "XCRF-WY-B01-007": { "from": "EquipmentShare - Cheyenne (Branch #104275)", "to": "EquipmentShare - Cheyenne", "rule": "branch number removed" },
+    "XCRF-WY-B01-008": { "from": "Herc Rentals - Cheyenne (Branch 9601)", "to": "Herc Rentals - Cheyenne", "rule": "branch number removed" }
+  }
+}

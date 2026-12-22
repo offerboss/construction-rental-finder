@@ -52,7 +52,7 @@ export default function EquipmentHubPage() {
       <section aria-labelledby="equipment-locations-heading" className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page">
           <SectionHeading id="equipment-locations-heading" eyebrow="Browse by Location" title="Find Equipment Where You Need It" />
-          <ul className="mt-10 grid gap-5 lg:grid-cols-3 lg:gap-6">
+          <ul className="mt-10 grid gap-5 lg:grid-cols-4">
             {states.map((state) => (
               <li key={state.slug}>
                 <LocationCard state={state} />
@@ -64,7 +64,7 @@ export default function EquipmentHubPage() {
 
       <CtaBanner
         title="Ready to Find Equipment Near Your Jobsite?"
-        text="Browse our launch markets in Colorado, Arizona and Texas to find local rental options."
+        text="Browse our launch markets in Colorado, Arizona, Texas and Wyoming to find local rental options."
         buttonLabel="Browse Locations"
         buttonHref="/locations"
       />

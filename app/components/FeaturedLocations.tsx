@@ -24,7 +24,7 @@ export default function FeaturedLocations() {
           </ArrowLink>
         </div>
 
-        <ul className="mt-10 grid gap-5 lg:grid-cols-3 lg:gap-6">
+        <ul className="mt-10 grid gap-5 lg:grid-cols-4">
           {states.map((state) => (
             <li key={state.slug}>
               <LocationCard state={state} />
