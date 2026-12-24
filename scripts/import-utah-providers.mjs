@@ -121,7 +121,10 @@ const records = proposed.flatMap((change) => {
   const withheld = override.withhold ?? [];
   for (const field of withheld) if (!["phone", "website"].includes(field) || !row[field]) fail(`${id}: nothing to withhold for "${field}"`);
   const publicPhone = withheld.includes("phone") ? "" : row.phone;
-  const website = withheld.includes("website") ? "" : row.website;
+  // An owner-approved replacement is allowed only for a withheld or missing website.
+  if (override.website && row.website && !withheld.includes("website")) fail(`${id}: website override would replace an approved website`);
+  if (override.website && !/^https:\/\//.test(override.website)) fail(`${id}: override website must be https`);
+  const website = override.website || (withheld.includes("website") ? "" : row.website);
   if (!publicPhone && !website) fail(`${id}: no public contact detail left`);
 
   // The export lists categories in taxonomy order, so the first is not a
@@ -155,8 +158,8 @@ const records = proposed.flatMap((change) => {
   // note is the only reliable signal.
   const basis = change.reason.startsWith("Not reviewed") ? "atlas_only" : "radar_reviewed";
   const flags = [
-    ...withheld.map((field) => `${field} withheld`),
-    ...(!row.website ? ["no website"] : []),
+    ...withheld.map((field) => `${field} ${override[field] ? "replaced" : "withheld"}`),
+    ...(!row.website && !website ? ["no website"] : []),
     ...(claimedTowns.length && !serviceTowns.length ? ["service area not published"] : []),
     ...(basis === "atlas_only" && row.verified_on ? ["verified_on set without Radar review"] : []),
   ];

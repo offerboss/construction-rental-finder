@@ -262,6 +262,7 @@ export const utahProviderData: Provider[] = [
     "id": "CRF-UT-0005",
     "name": "Rasmussen Equipment Co.",
     "phone": "(801) 972-5588",
+    "website": "https://www.raseq.com/",
     "city": "West Valley City",
     "stateSlug": "utah",
     "stateCode": "UT",
