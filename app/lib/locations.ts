@@ -312,6 +312,34 @@ export const states: State[] = [
       { question: "Can I dig in frozen ground with a rental excavator?", answer: "It depends on the frost depth and machine size. A larger excavator or a ripper, frost tooth or breaker may be needed. Describe the conditions to the rental company, and call 811 before you dig in any season." },
     ],
   },
+  {
+    name: "Utah",
+    abbreviation: "UT",
+    slug: "utah",
+    // Neutral brand photo until a Utah state image is supplied.
+    image: "/images/resources/short-term-vs-long-term-rentals.webp",
+    imageAlt: "Telehandler, boom lift and mini excavator beside a steel building frame at sunset",
+    description:
+      "From Logan and Ogden through Salt Lake City to Provo, compare rental companies along the Wasatch Front and in the valleys beside it.",
+    intro:
+      "Find construction equipment rentals in northern Utah, from Logan and Ogden to Salt Lake City, Provo, Park City and Heber City. Compare local companies by region and the equipment they rent.",
+    overview: [
+      "Most of the Utah rental companies in our directory sit along I-15 on the Wasatch Front. The Salt Lake City area has the largest group, with smaller groups around Ogden and in Utah County. Logan, Park City and Heber City are separate markets reached through canyons.",
+      "That layout makes the yard's location worth checking. A company 20 miles away on I-15 may be easier to work with than one on the far side of a canyon, so share your exact site address and ask how delivery is priced before you compare daily rates.",
+    ],
+    terrainTip:
+      "Utah sites range from soft lakebed clay on the valley floors to rocky, steep benches near the mountains. Ask about tracked machines, rock buckets or breakers and the slope limits for each machine.",
+    seasonTip:
+      "Snow can slow canyon deliveries in winter, and machines book up during the warmer building months, so reserve early.",
+    cities: [],
+    featuredPlaces: ["Salt Lake City", "Ogden", "Provo"],
+    faqs: [
+      { question: "Where in Utah can I rent construction equipment?", answer: "Our directory lists companies in the Salt Lake City and Ogden areas, Cache Valley, Utah County, Park City and Heber City. The Salt Lake City area has the most listings. Expand a region on this page to see each company's town, contact details and equipment categories." },
+      { question: "Do you list rental companies in St. George, Cedar City or Moab?", answer: "Not yet. Our Utah listings currently cover the northern part of the state. For a job in southern or eastern Utah, ask a listed company whether it has a branch near your site or can deliver there, and what the haul adds to the cost." },
+      { question: "What should I ask about delivery to a canyon or mountain site?", answer: "Describe the road grade, turnaround space and surface, and ask what truck the company will send. In winter, also ask how a road closure or chain requirement affects the delivery date and your rental charges." },
+      { question: "Who do I call before digging in Utah?", answer: "Call 811 or submit a request through Blue Stakes of Utah before you dig, and wait for utilities to be marked. This applies to small rental machines such as trenchers and mini excavators too." },
+    ],
+  },
 ];
 
 /** Place names for state cards and metadata. */

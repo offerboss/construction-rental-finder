@@ -7,7 +7,7 @@ type LocationCardProps = {
   state: State;
 };
 
-/** Photographic state card. Stacked on mobile, horizontal from sm to lg, stacked in a 4-up grid on desktop. */
+/** Photographic state card. Stacked on mobile, horizontal from sm to lg, stacked in a 3-up or 5-up grid on desktop. */
 export default function LocationCard({ state }: LocationCardProps) {
   const featuredCities = getFeaturedPlaces(state);
 
@@ -18,7 +18,7 @@ export default function LocationCard({ state }: LocationCardProps) {
           src={state.image}
           alt={state.imageAlt}
           fill
-          sizes="(min-width: 1280px) 300px, (min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+          sizes="(min-width: 1280px) 240px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-navy-deep/90 via-navy-deep/40 to-transparent" />

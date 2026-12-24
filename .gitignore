@@ -49,3 +49,5 @@ next-env.d.ts
 /data/atlas-import/**/overrides.json
 # raw research packages (approvals, holds and evidence notes)
 /data/atlas-import/**/pkg_*/
+# research exports delivered without a package folder
+/data/atlas-import/**/CRF_*.csv

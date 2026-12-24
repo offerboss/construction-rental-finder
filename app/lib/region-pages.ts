@@ -128,6 +128,106 @@ const regionPageContent: RegionPage[] = [
       answer: "Possibly. Gillette companies list more equipment types, but delivery areas vary. Ask whether they serve your address on the I-90 corridor and compare the total with the local company's price.",
     },
   },
+  {
+    slug: "salt-lake-city-metro",
+    stateSlug: "utah",
+    shortDescription: "Salt Lake City, West Valley City, Murray, Sandy and neighboring cities.",
+    metaDescription:
+      "Compare construction equipment rental companies in the Salt Lake City metro, including West Valley City, Murray, Midvale and Sandy, by equipment type.",
+    intro: [
+      "The Salt Lake City area has more than half of the Utah rental companies in our directory, from national branches and equipment dealers to local rental yards.",
+      "With this many options, start with the machine you need. Some companies below rent a full range, while others focus on forklifts, trenchers or concrete equipment.",
+    ],
+    context: [
+      "Many of the listed companies are in Salt Lake City and West Valley City. Murray, Midvale and Sandy have options farther south in the valley, and South Salt Lake and North Salt Lake each have national branches.",
+      "The companies fall into three broad groups. National and Cat rental branches list nearly every category, brand dealers rent the machines they sell, and local yards tend to concentrate on compact equipment. If one job needs several machine types, compare a single supplier against two specialists.",
+    ],
+    considerations: [
+      { title: "Soft valley ground", text: "Much of the valley floor is old lakebed, and clay or a high water table can leave a site soft. Ask about tracked machines or ground mats, and check lift setup with the rental company." },
+      { title: "Bench and foothill lots", text: "Sites on the east and west benches can be steep and rocky. Share the grade and ask about slope limits, rock buckets and breakers before you choose a machine." },
+      { title: "Tight city sites", text: "Downtown and infill jobs may have little room to unload. Agree on a delivery window and a drop location, and check whether the city requires a permit to use the street." },
+    ],
+    spotlight: "trencher-rental",
+    localFaq: {
+      question: "Should I rent from a national branch, a dealer or a local yard in Salt Lake City?",
+      answer: "It depends on the job. A national branch may cover more machine types, a dealer knows its own brand well, and a local yard may suit a short compact-equipment rental. Get quotes for the same machine class, dates and delivery address, then compare the totals.",
+    },
+  },
+  {
+    slug: "ogden-metro",
+    stateSlug: "utah",
+    shortDescription: "Ogden, Farr West, West Haven, Clearfield and Morgan.",
+    metaDescription:
+      "Find construction equipment rentals in the Ogden metro. Compare companies in Ogden, Clearfield, Farr West, West Haven and Morgan and what each one rents.",
+    intro: [
+      "Rental companies in the Ogden area are spread across several cities, with one listed in each of Ogden, Farr West, West Haven, Clearfield and Morgan.",
+      "Their equipment lists vary, so check which company rents your machine first and then compare the distance to your site.",
+    ],
+    context: [
+      "Ogden, Farr West, West Haven and Clearfield are all close to I-15, so a yard in a neighboring city may still be a short haul. The company in Clearfield lists the widest range of equipment in this group.",
+      "Morgan is different. It sits in a mountain valley east of Ogden, reached by I-84 through Weber Canyon. For work there, check the local company first, then ask yards on the Ogden side what they charge to deliver through the canyon.",
+    ],
+    considerations: [
+      { title: "Canyon wind", text: "Strong east winds can blow out of the canyons onto the valley. Boom and scissor lifts have a maximum wind speed, so ask for the rating and check the forecast before lift work." },
+      { title: "Between two markets", text: "Southern Davis County sites are between Ogden and Salt Lake City. Get a quote from each side, because the closer yard may not be the cheaper one once delivery is included." },
+      { title: "Self-hauling", text: "If you plan to pick up a compact machine, confirm the weight with attachments and trailer included, and check it against your truck's towing limit." },
+    ],
+    spotlight: "excavator-rental",
+    localFaq: {
+      question: "Can I rent in Ogden for a job in Brigham City?",
+      answer: "Ask the companies in Ogden and Farr West whether they deliver to your address. A company based in Hyde Park, near Logan, also lists service in Brigham City, so compare delivery from both directions.",
+    },
+  },
+  {
+    slug: "logan-cache-valley",
+    stateSlug: "utah",
+    shortDescription: "Logan, Hyde Park and Hyrum in the valley northeast of Brigham City.",
+    metaDescription:
+      "Compare construction equipment rental companies in Logan and Cache Valley, including Hyde Park and Hyrum, with contact details and equipment categories.",
+    intro: [
+      "Cache Valley has its own small group of rental companies in Logan, Hyde Park and Hyrum.",
+      "All of them list compact equipment. Larger excavators, wheel loaders and telehandlers are harder to find here, so check those early.",
+    ],
+    context: [
+      "Logan, Hyde Park and Hyrum are a short drive apart, so most jobs in the valley can be quoted by every company on this page. Compare the machine and the total cost before you worry about which town the yard is in.",
+      "The valley is separated from the Wasatch Front by mountains, with US-89/91 through Sardine Canyon as the main route from Brigham City. A machine brought in from Ogden or Salt Lake City adds that trip to the bill, so ask for the delivery price up front.",
+    ],
+    considerations: [
+      { title: "Large machines", text: "Only one company here lists full-size excavators, wheel loaders and telehandlers. Reserve early, and have a second option on the Wasatch Front in mind." },
+      { title: "Cold winters", text: "Cache Valley can get very cold. Ask about cold-weather starting, fuel and block heaters, and expect frozen ground to slow small digging machines." },
+      { title: "Sardine Canyon", text: "Snow can slow or close the canyon route. If your machine is coming from outside the valley, leave extra time and ask how weather delays are billed." },
+    ],
+    spotlight: "boom-lift-rental",
+    localFaq: {
+      question: "Should I rent in Logan or bring equipment from Ogden?",
+      answer: "Start in Cache Valley for compact machines, since several local companies list them. For a larger machine that isn't available locally, ask Ogden-area companies whether they deliver to the valley and compare the full cost, including the haul through Sardine Canyon.",
+    },
+  },
+  {
+    slug: "provo-utah-county",
+    stateSlug: "utah",
+    shortDescription: "Lehi, American Fork, Lindon, Provo and Springville along I-15.",
+    metaDescription:
+      "Compare construction equipment rental companies in Provo and Utah County. See listings in Lehi, American Fork, Lindon and Springville by equipment type.",
+    intro: [
+      "Utah County's listed rental companies follow I-15 from Lehi in the north through American Fork, Lindon and Provo to Springville in the south.",
+      "All seven rent skid steers, and most also rent compact excavators and lifts. Use the listings below to see what each one carries.",
+    ],
+    context: [
+      "Because the yards are spread along one highway corridor, location is a useful tie-breaker. Lehi and American Fork are closer to jobs at the north end of the county, and Springville is better placed for the south end.",
+      "Several companies here list both earthmoving equipment and lifts. If your project moves from site work to framing, ask one yard to quote the whole sequence, then compare it with renting each machine separately.",
+    ],
+    considerations: [
+      { title: "Fast-growing areas", text: "New subdivisions may not show up correctly on maps. Send the delivery driver a pin and a contact number, and confirm the access road can take a loaded truck." },
+      { title: "Ground near Utah Lake", text: "Low-lying sites near the lake can have soft soil and shallow groundwater. Ask about tracked machines and plan for dewatering before you trench." },
+      { title: "I-15 traffic", text: "Deliveries share a busy commuter corridor. Ask for a morning drop the day before you need the machine if a crew will be waiting on it." },
+    ],
+    spotlight: "telehandler-rental",
+    localFaq: {
+      question: "Can I use a Salt Lake City company for a job in Utah County?",
+      answer: "Often, but ask first. The two areas meet at the Point of the Mountain on I-15, so jobs in Lehi may be in range for both. Compare the delivery charge and response time for repairs with a Utah County yard.",
+    },
+  },
 ];
 
 export function getRegionPages(stateSlug: string) {

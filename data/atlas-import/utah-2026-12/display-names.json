@@ -1,0 +1,25 @@
+{
+  "_about": "Public display names, keyed by source record_id. Same rules as wyoming-2026-12/display-names.json: drop internal chain branch/store numbers; keep trade-name aliases. 'from' must equal the source name or the import fails.",
+  "names": {
+    "XCRF-UT-B01-022": {
+      "from": "United Rentals - Equipment & Tool Rentals (Salt Lake City DM5)",
+      "to": "United Rentals - Equipment & Tool Rentals (Salt Lake City)",
+      "rule": "branch number removed"
+    },
+    "XCRF-UT-B01-025": {
+      "from": "Sunbelt Rentals - General Equipment & Tools (South Salt Lake #505)",
+      "to": "Sunbelt Rentals - General Equipment & Tools (South Salt Lake)",
+      "rule": "branch number removed"
+    },
+    "XCRF-UT-B01-028": {
+      "from": "Herc Rentals - Salt Lake City / West Valley (#9615)",
+      "to": "Herc Rentals - Salt Lake City / West Valley",
+      "rule": "branch number removed"
+    },
+    "XCRF-UT-B01-030": {
+      "from": "EquipmentShare - Salt Lake City / North Salt Lake (#15962)",
+      "to": "EquipmentShare - Salt Lake City / North Salt Lake",
+      "rule": "branch number removed"
+    }
+  }
+}

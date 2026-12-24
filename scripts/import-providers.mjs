@@ -85,7 +85,8 @@ if (categories.length !== 12) fail(`Expected 12 categories in categories.ts, fou
 
 const regions = [...read("app/lib/regions.ts").matchAll(/\{ slug: "([a-z0-9-]+)", name: "([^"]+)", stateSlug: "([a-z]+)" \}/g)]
   .map(([, slug, name, stateSlug]) => ({ slug, name, stateSlug }))
-  // Wyoming has its own export schema and importer: scripts/import-wyoming-providers.mjs.
+  // Wyoming and Utah have their own export schemas and importers
+  // (scripts/import-wyoming-providers.mjs, scripts/import-utah-providers.mjs).
   .filter((region) => STATES.some((state) => state.slug === region.stateSlug));
 const regionBySlug = new Map(regions.map((r) => [r.slug, r]));
 if (regions.length !== 20) fail(`Expected 20 regions in regions.ts, found ${regions.length}`);

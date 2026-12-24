@@ -13,7 +13,7 @@ import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata({
   title: "Construction Equipment Rentals by Location",
   description:
-    "Find construction equipment rentals in Colorado, Arizona, Texas and Wyoming. Browse launch markets and cities to connect with local rental providers.",
+    "Find construction equipment rentals in Colorado, Arizona, Texas, Wyoming and Utah. Browse launch markets and cities to connect with local rental providers.",
   path: "/locations",
 });
 
@@ -30,7 +30,7 @@ export default function LocationsHubPage() {
       >
         <p>
           Browse construction equipment rental options across our launch markets in Colorado,
-          Arizona, Texas and Wyoming.
+          Arizona, Texas, Wyoming and Utah.
         </p>
       </PageHeader>
 

@@ -142,7 +142,7 @@ export default async function SearchPage({ searchParams }: PageProps<"/search">)
             <Link href="/locations" className="group flex items-center justify-between gap-4 rounded-md bg-navy p-6 text-white transition-colors hover:bg-navy-deep">
               <span>
                 <span className="block font-heading text-xl font-extrabold">Browse Locations</span>
-                <span className="mt-1 block text-sm text-white/75">Colorado, Arizona, Texas and Wyoming</span>
+                <span className="mt-1 block text-sm text-white/75">Colorado, Arizona, Texas, Wyoming and Utah</span>
               </span>
               <ArrowRight aria-hidden className="size-6 shrink-0 text-yellow transition-transform group-hover:translate-x-1" />
             </Link>

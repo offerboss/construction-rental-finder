@@ -1,0 +1,56 @@
+{
+  "_about": "Utah town -> directory region slug (see app/lib/regions.ts). Covers every yard town and every published service town, or the import fails. This grouping is a proposal for owner review.",
+  "UT": {
+    "Salt Lake City": "salt-lake-city-metro",
+    "West Valley City": "salt-lake-city-metro",
+    "South Salt Lake": "salt-lake-city-metro",
+    "North Salt Lake": "salt-lake-city-metro",
+    "Murray": "salt-lake-city-metro",
+    "Midvale": "salt-lake-city-metro",
+    "Sandy": "salt-lake-city-metro",
+    "Ogden": "ogden-metro",
+    "Farr West": "ogden-metro",
+    "West Haven": "ogden-metro",
+    "Clearfield": "ogden-metro",
+    "Morgan": "ogden-metro",
+    "Brigham City": "ogden-metro",
+    "Logan": "logan-cache-valley",
+    "North Logan": "logan-cache-valley",
+    "Hyde Park": "logan-cache-valley",
+    "Smithfield": "logan-cache-valley",
+    "Hyrum": "logan-cache-valley",
+    "Lehi": "provo-utah-county",
+    "American Fork": "provo-utah-county",
+    "Lindon": "provo-utah-county",
+    "Provo": "provo-utah-county",
+    "Springville": "provo-utah-county",
+    "Park City": "park-city-heber",
+    "Heber City": "park-city-heber"
+  },
+  "_decisions": [
+    {
+      "cities": [
+        "North Salt Lake"
+      ],
+      "region": "salt-lake-city-metro",
+      "basis": "In Davis County, but it adjoins Salt Lake City and the listing is that company's Salt Lake City branch."
+    },
+    {
+      "cities": [
+        "Clearfield",
+        "Morgan",
+        "Brigham City"
+      ],
+      "region": "ogden-metro",
+      "basis": "Davis, Morgan and Box Elder counties are part of the Ogden metropolitan area. Brigham City is a documented service town only; no listed company is based there."
+    },
+    {
+      "cities": [
+        "Park City",
+        "Heber City"
+      ],
+      "region": "park-city-heber",
+      "basis": "Two listings, below the four a region page needs, so the region is a directory section only and has no page of its own."
+    }
+  ]
+}
