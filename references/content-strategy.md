@@ -1,6 +1,6 @@
 # CRF Content Strategy
 
-Last updated: 2026-12-17 (Batch 12 + Resource Run 11 with heroes)
+Last updated: 2026-12-24 (Batch 12 published on top of the Utah launch; Batch 13 + Resource Run 12 with heroes)
 
 ## Goal
 
@@ -63,6 +63,8 @@ Run the similarity gate before each rebuild ships; record before/after in `publi
 | `/resources/working-near-overhead-power-lines` | Built 2026-12-10 (Resource Run 10) with hero |
 | `/resources/erosion-and-sediment-control` | Built 2026-12-17 (Resource Run 11) with hero |
 | `/resources/hauling-rental-equipment` | Built 2026-12-17 (Resource Run 11) with hero |
+| `/resources/what-size-forklift-do-i-need` | Built 2026-12-24 (Resource Run 12) with hero |
+| `/resources/construction-dust-control` | Built 2026-12-24 (Resource Run 12) with hero |
 
 How a guide works (no CMS):
 
@@ -249,3 +251,18 @@ template unchanged.
 - Similarity gate against all 70 city pages: all five PASS (max cosine 0.401, Terrell vs Forney). See published-pages.md.
 - Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
 - Next in line for Batch 13 (verify first): Princeton (not evaluated this run; check its 2020 count and documents), White Settlement (only if a distinct local angle can be sourced), then the next uncovered DFW places below Red Oak 14,222 by 2020 Census. Watauga, Balch Springs, Crowley, Fate, Celina, Addison and Glenn Heights stay open until their codes or documents can be read.
+
+- Batch 13 (2026-12-24; next uncovered DFW places below Red Oak 14,222 by 2020 Census that could be sourced from official documents: Forest Hill 13,955, Melissa 13,901, Royse City 13,508, Fairview 10,372, Roanoke 9,665. Princeton evaluated and skipped (ordinances on municode, 403; engineering page "coming soon"). Watauga, Balch Springs, Crowley, Fate, Celina, Addison, Glenn Heights still blocked; White Settlement still not distinct from Saginaw; Trophy Club 403; Azle bot challenge):
+  - Forest Hill: I-20/820 and SH 496, south central Tarrant County; art. 10.04 (permit, TMUTCD, restoration bond, boring may be required, drainage obstruction, NCTCOG specs); ROW use permit (reviewed route map, bore details, locates marked, pre-construction meeting); grading permit (fill cubic yards, erosion control plan, 180-day invalidation); noise art. 8.03 (7–7 weekdays, Sat from 8, no Sunday, 500 ft after-hours rule).
+  - Melissa: US 75, north central Collin County; design manual (ECP for all sites regardless of size, City notice under 1 acre two days prior, dust wetting, 14-day stabilization, inspections every two weeks and after half-inch storms, SUE quality levels); utility installation request (48 h notice, BMPs, 91st-day expiry); sidewalk/driveway/culvert permit (NCTCOG standards).
+  - Royse City: SH 66, NE Rockwall County; locates page (not on 811, 72 h, white paint, no weekends); ROW permit (Mon–Fri 7–6); Section 7 (sheepsfoot fill, grading permit, PE plans, concrete streets bored, 95% backfill, no jetting, grass in 21 days, 3:1 slopes).
+  - Fairview: FM 1378 and SH 5, central Collin County; ch. 15 (registration by Sept 30, no-cut policy, trenchless preference, deeper boring or open cut near mains, dry bores under 5 ft, bore depth marks, hours, lane closures, 3x3 sign, daily backfill, 10-working-day restoration, 90-day invalidation).
+  - Roanoke: US 377 and SH 114, south central Denton County; construction requirements (no tracked equipment on streets, timbers/tires/mounded earth, 7–7 weekdays and 9–5 Saturday, 1,000 ft after-hours rule, Sunday consent, pre-con 5 working days, inspector 2 working days, NOI copy, SWPPP on site); general standards (traffic control plan).
+- Resource Run 12: what-size-forklift-do-i-need (Toyota core IC pneumatic 3,000–6,500 lb at 24 in load center and right angle stack; OSHA 1910.178 load center, data plate, attachments and markings; 1926.602(d) operator training) — forklift sizing wasn't covered by telehandler-vs-forklift; construction-dust-control (30 TAC 111.145 over one acre; Melissa dust wetting; OSHA silica housekeeping and Table 1 pointer) — dust was only mentioned in passing in other guides.
+
+## Batch 13 notes — 2026-12-24
+
+- Batch 12 was published first as merge commit `c902d35` on top of the Utah launch (c4cd606).
+- Similarity gate against all 75 city pages: all five PASS (max cosine 0.364, Forest Hill vs Lancaster). See published-pages.md.
+- Provider data not regenerated; new pages use the DFW Metro regional fallback via `cityPageRegions`.
+- Next in line for Batch 14 (verify first): Sunnyvale 7,893 (sourceable), then the next uncovered DFW places by 2020 Census. Watauga, Balch Springs, Crowley, Fate, Celina, Addison, Glenn Heights and Princeton stay open until their codes or documents can be read.

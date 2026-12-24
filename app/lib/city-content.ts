@@ -312,6 +312,24 @@ export const sources = {
   redOakRowCode: { label: "City of Red Oak Code ch. 13, Art. 13.06, Div. 1, Generally (right-of-way work)", url: "https://ecode360.com/39818604" },
   redOakExcavationPermit: { label: "City of Red Oak Code ch. 13, Art. 13.06, Div. 3, Excavation Permit", url: "https://ecode360.com/39818751" },
   redOakRowInstructions: { label: "City of Red Oak Public Works: Utility and Right-of-Way Contractor Registration and ROW Permit Instructions (PDF)", url: "https://www.redoaktx.org/DocumentCenter/View/5470/ROW-Instructions" },
+  tshaForestHill: { label: "Handbook of Texas: Forest Hill, TX", url: "https://www.tshaonline.org/handbook/entries/forest-hill-tx-tarrant-county" },
+  forestHillExcavationCode: { label: "City of Forest Hill Code ch. 10, art. 10.04, Streets and Sidewalks", url: "https://ecode360.com/40589538" },
+  forestHillRowPermit: { label: "City of Forest Hill Right-of-Way Use Permit Application (Ordinance #200120, PDF)", url: "https://www.foresthilltx.org/DocumentCenter/View/257" },
+  forestHillGradingPermit: { label: "City of Forest Hill Grading/Cement/Asphalt/Construction Permit Application (PDF)", url: "https://www.foresthilltx.org/DocumentCenter/View/208" },
+  forestHillNoiseCode: { label: "City of Forest Hill Code ch. 8, art. 8.03, Noise (Ord. 2025-24)", url: "https://ecode360.com/40589085" },
+  tshaMelissa: { label: "Handbook of Texas: Melissa, TX", url: "https://www.tshaonline.org/handbook/entries/melissa-tx" },
+  melissaDesignManual: { label: "City of Melissa Engineering Design Manual (PDF)", url: "https://www.cityofmelissa.com/DocumentCenter/View/2969" },
+  melissaUtilityRequest: { label: "City of Melissa Utility Installation Request (PDF)", url: "https://www.cityofmelissa.com/DocumentCenter/View/148" },
+  melissaSidewalkPermit: { label: "City of Melissa Permit to Construct Access Sidewalk, Driveway and Culvert (PDF)", url: "https://www.cityofmelissa.com/DocumentCenter/View/155" },
+  tshaRoyseCity: { label: "Handbook of Texas: Royse City, TX", url: "https://www.tshaonline.org/handbook/entries/royse-city-tx" },
+  royseCityLocates: { label: "City of Royse City Public Works: ROW Permits and Line Locates", url: "https://www.roysecity.com/416/ROW-Permits-and-Line-Locates" },
+  royseCityRowPermit: { label: "City of Royse City ROW Permit Application (PDF)", url: "https://www.roysecity.com/DocumentCenter/View/1808/ROW-Permit" },
+  royseCityMiscStandards: { label: "City of Royse City Standards of Design, Section 7, Miscellaneous Requirements (PDF)", url: "https://www.roysecity.com/DocumentCenter/View/201" },
+  tshaFairview: { label: "Handbook of Texas: Fairview, TX", url: "https://www.tshaonline.org/handbook/entries/fairview-tx-collin-county" },
+  fairviewRowCode: { label: "Town of Fairview Code ch. 15, Public Right-Of-Way Management", url: "https://ecode360.com/40834704" },
+  tshaRoanoke: { label: "Handbook of Texas: Roanoke, TX", url: "https://www.tshaonline.org/handbook/entries/roanoke-tx" },
+  roanokeConstructionRequirements: { label: "City of Roanoke Construction Standards, II. Construction Requirements (PDF)", url: "https://www.roanoketexas.gov/DocumentCenter/View/6916" },
+  roanokeGeneralStandards: { label: "City of Roanoke Construction Standards, Part A General Standards (PDF)", url: "https://www.roanoketexas.gov/DocumentCenter/View/6914" },
 } satisfies Record<string, SourceLink>;
 
 // Guide links render only once the guide is published in resources.ts.
@@ -431,7 +449,7 @@ export const arlington: CityEntry = {
     { question: "What lift should I rent for storefront and facade work?", answer: "If the lift can sit on level pavement directly below the work, a scissor lift is often simplest. If you need to reach over landscaping, a canopy or a lower roof, an articulating boom lift is the usual choice. Give the provider your working height, the outreach you need and the surface the lift will sit on." },
     { question: "When should I schedule equipment deliveries in Arlington?", answer: "If a delivery needs a lane on a city thoroughfare, avoid the weekday 7 to 9 a.m. and 4 to 6 p.m. windows when right-of-way work can't interfere with traffic, and avoid event days near the Entertainment District. Confirm the delivery window and the unloading spot with the provider." },
   ],
-  nearbyCities: ["irving", "grand-prairie", "mansfield", "euless", "north-richland-hills", "dallas", "fort-worth"],
+  nearbyCities: ["irving", "grand-prairie", "mansfield", "euless", "north-richland-hills", "forest-hill", "dallas", "fort-worth"],
   heroImage: {
     src: "/images/locations/arlington-tx-construction-equipment-rental.webp",
     alt: "Telehandler placing a pallet beside a steel-frame commercial building on a clay pad in Arlington, Texas",
@@ -575,7 +593,7 @@ export const plano: CityEntry = {
     { question: "How does clay soil affect equipment in Plano-area projects?", answer: "Expansive clay like Houston Black is very hard when dry and sticky when wet. Rubber tracks keep traction better than tires on soft ground, ground mats protect drives and lawns, and padfoot rollers are a common choice for compacting clay fill." },
     { question: "Should I rent a mini excavator or a full-size excavator for a teardown?", answer: "For most residential teardowns, utility tie-ins and footing work, a mini excavator fits the lot and leaves less surface damage. A larger excavator makes sense for commercial demolition or deep cuts where there's room to stage it and load trucks. Share the depth, access width and what has to be hauled off." },
   ],
-  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "sachse", "murphy", "dallas"],
+  nearbyCities: ["frisco", "mckinney", "richardson", "carrollton", "allen", "sachse", "murphy", "fairview", "dallas"],
   heroImage: {
     src: "/images/locations/plano-tx-construction-equipment-rental.webp",
     alt: "Mini excavator digging a footing trench beside a compact track loader on an infill lot between homes in Plano, Texas",
@@ -719,7 +737,7 @@ export const mckinney: CityEntry = {
     { question: "Can I pour concrete at night in McKinney?", answer: "Standard construction hours start at 6 a.m. on weekdays. The City considers overnight pours case by case, and a noise exception can be requested when the pour area is at least 500 feet from residential property. Confirm before you schedule a truck and a finishing crew." },
     { question: "Does the City mark its own lines when I call 811 in McKinney?", answer: "Yes. McKinney participates in the One Call system and marks City water, wastewater, drainage and traffic or fiber lines through Texas 811 requests. The City's right-of-way manual notes that the customer's section of a service line typically runs from the water meter or sewer cleanout to the building." },
   ],
-  nearbyCities: ["plano", "frisco", "allen", "prosper", "anna", "dallas"],
+  nearbyCities: ["plano", "frisco", "allen", "prosper", "anna", "melissa", "fairview", "dallas"],
   heroImage: {
     src: "/images/locations/mckinney-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching beside concrete forms and a skid steer next to historic brick buildings in McKinney, Texas",
@@ -1292,7 +1310,7 @@ export const allen: CityEntry = {
     { question: "What equipment is common on new Allen subdivision pads?", answer: "Early work usually needs excavators, compact track loaders or skid steers, trenchers and rollers. As homes and commercial buildings rise, telehandlers and boom lifts take over for materials and exterior finishes." },
     { question: "How long does an Allen ROW permit take?", answer: "Allen asks applicants to allow about 10 business days after reviewing the GIS utility map. Confirm current intake steps on the City's Right-of-Way Management page, which notes the FY2027 online application path." },
   ],
-  nearbyCities: ["plano", "mckinney", "frisco", "wylie", "anna", "dallas"],
+  nearbyCities: ["plano", "mckinney", "frisco", "wylie", "anna", "melissa", "fairview", "dallas"],
   heroImage: {
     src: "/images/locations/allen-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching along a new curb with utility flags, a skid steer and new brick homes in Allen, Texas",
@@ -1434,7 +1452,7 @@ export const mansfield: CityEntry = {
     { question: "What equipment suits a new Mansfield subdivision?", answer: "Early phases usually need excavators, wheel loaders or skid steers, trenchers and rollers. Telehandlers and boom lifts arrive when framing and exterior finishes start. Share pad size, soil report and schedule with the provider." },
     { question: "Where is industrial construction concentrated in Mansfield?", answer: "The 2012 Land Use Plan places most industrial land south of downtown along S. Main Street and notes remaining industrial acreage whose readiness depends on water and sewer infrastructure. Confirm current zoning and utilities with the City before planning heavy equipment." },
   ],
-  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "midlothian", "cleburne", "benbrook", "dallas", "fort-worth"],
+  nearbyCities: ["arlington", "grand-prairie", "desoto", "cedar-hill", "burleson", "midlothian", "cleburne", "benbrook", "forest-hill", "dallas", "fort-worth"],
   heroImage: {
     src: "/images/locations/mansfield-tx-construction-equipment-rental.webp",
     alt: "Motor grader and smooth-drum roller working a large graded clay site with two workers in hi-vis in Mansfield, Texas",
@@ -1720,7 +1738,7 @@ export const wylie: CityEntry = {
     { question: "Where do I file engineering and ROW permits in Wylie?", answer: "Online through the City's CitizenServe portal. Construction Permit and Contractor Registration applications for the right-of-way are filed there, registration is good for one year, and the old ROW permit email has been discontinued." },
     { question: "What equipment suits a new Wylie subdivision?", answer: "Excavators, trenchers, rollers and compact track loaders for early site work, then telehandlers for framing and roofing. Share pad size, soil report and delivery windows with the provider." },
   ],
-  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "greenville", "sachse", "murphy", "dallas"],
+  nearbyCities: ["allen", "rowlett", "garland", "rockwall", "greenville", "sachse", "murphy", "royse-city", "dallas"],
   heroImage: {
     src: "/images/locations/wylie-tx-construction-equipment-rental.webp",
     alt: "Trencher and compact track loader beside a fresh utility trench in a subdivision with framed houses at golden hour",
@@ -1862,7 +1880,7 @@ export const grapevine: CityEntry = {
     { question: "Do I need to pothole City lines in Grapevine?", answer: "Yes. City water, wastewater, drainage and telecom lines in the project area are potholed at 100-foot intervals and at every crossing, and each service or lateral is uncovered where it crosses. The contractor provides the potholing equipment." },
     { question: "Is Saturday work allowed in Grapevine?", answer: "For right-of-way work, only with 48 hours' notice to the Chief Construction Inspector. The public-improvement overtime policy allows 7 a.m. to 7 p.m. Monday through Saturday, and there is no Sunday work." },
   ],
-  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "southlake", "colleyville", "dallas"],
+  nearbyCities: ["euless", "bedford", "irving", "flower-mound", "keller", "coppell", "southlake", "colleyville", "roanoke", "dallas"],
   heroImage: {
     src: "/images/locations/grapevine-tx-construction-equipment-rental.webp",
     alt: "Mini excavator trenching along a curb beside a plate compactor and cones on a tree-lined street in Grapevine, Texas",
@@ -2080,7 +2098,7 @@ export const burleson: CityEntry = {
     { question: "What forms come before grading in Burleson?", answer: "Development Engineering lists an Early Grading Notification, a Floodplain Development Permit where it applies, a letter of permission for grading or concentrating flow onto neighboring property, and SWPPP checklists for large and small sites." },
     { question: "What equipment fits a new Burleson subdivision?", answer: "Excavators, trenchers, rollers and wheel loaders for grading and utilities, then telehandlers and skid steers as houses go up. Share phase size, soil report and access with the provider." },
   ],
-  nearbyCities: ["mansfield", "cleburne", "benbrook", "fort-worth", "dallas"],
+  nearbyCities: ["mansfield", "cleburne", "benbrook", "fort-worth", "forest-hill", "dallas"],
   heroImage: {
     src: "/images/locations/burleson-tx-construction-equipment-rental.webp",
     alt: "Excavator setting sewer pipe in a trench box beside a smooth-drum roller on a new subdivision street in Burleson, Texas",
@@ -2151,7 +2169,7 @@ export const rockwall: CityEntry = {
     { question: "Can I deliver a rental on Saturday in Rockwall?", answer: "Deliveries fall under the same hours as the work: 8 a.m. to 7 p.m. on Saturday. If the job needs a City Engineering inspection that day, request it in writing by noon Thursday." },
     { question: "What do I need before building a seawall on Lake Ray Hubbard in Rockwall?", answer: "A takeline lease from Building Inspections, then a seawall permit from the Engineering Department with a sealed structural design before any boat-related structure is permitted." },
   ],
-  nearbyCities: ["rowlett", "garland", "wylie", "greenville", "forney", "terrell", "dallas"],
+  nearbyCities: ["rowlett", "garland", "wylie", "greenville", "forney", "terrell", "royse-city", "dallas"],
   heroImage: {
     src: "/images/locations/rockwall-tx-construction-equipment-rental.webp",
     alt: "Padfoot roller and skid steer compacting a fenced fill pad on a lakeside lot in Rockwall, Texas",
@@ -3353,7 +3371,7 @@ export const southlake: CityEntry = {
     { question: "When can a Southlake lane be closed for utility work?", answer: "Approved lane closures can run only from 9 a.m. to 3 p.m., with at least two business days' notice so the public can be notified." },
     { question: "How is a septic tank abandoned in Southlake?", answer: "After the house is connected to City sewer, a licensed pumper empties the tank, its top and bottom are broken, and it is collapsed and backfilled. The City then inspects the connection and the tank." },
   ],
-  nearbyCities: ["grapevine", "keller", "flower-mound", "colleyville", "fort-worth", "dallas"],
+  nearbyCities: ["grapevine", "keller", "flower-mound", "colleyville", "fort-worth", "roanoke", "dallas"],
   heroImage: {
     src: "/images/locations/southlake-tx-construction-equipment-rental.webp",
     alt: "Walk-behind trencher in a fresh trench past orange tree-protection fencing on a wooded lot in Southlake, Texas",
@@ -3495,7 +3513,7 @@ export const prosper: CityEntry = {
     { question: "How deep must bores be in Prosper?", answer: "At least 36 inches under streets and fire lanes. Pothole gas crossings and water lines 16 inches and larger before boring, and don't use missiles for tunneling." },
     { question: "Can developer crews work Saturdays in Prosper?", answer: "Under the General Construction Notes, Saturday work from 8 a.m. to 5 p.m. is allowed with written notice to the construction inspector before noon the preceding Thursday. ROW permit work has no weekend hours." },
   ],
-  nearbyCities: ["frisco", "mckinney", "little-elm", "anna", "dallas"],
+  nearbyCities: ["frisco", "mckinney", "little-elm", "anna", "melissa", "dallas"],
   heroImage: {
     src: "/images/locations/prosper-tx-construction-equipment-rental.webp",
     alt: "Mini excavator on plywood potholing beside a tarped spoil pile in a new Prosper, Texas subdivision",
@@ -3815,7 +3833,7 @@ export const greenville: CityEntry = {
     { question: "Do I need test holes before boring in Greenville?", answer: "Yes. Dig one at every City water, sewer and storm main and lateral the bore crosses to confirm location and depth, and keep at least 36 inches of separation from those lines." },
     { question: "How far ahead should I apply for a Greenville ROW permit?", answer: "At least a week before construction so locates can be finished. Keep the requested limits tight and white-line the route, pits and work area before the locators arrive." },
   ],
-  nearbyCities: ["rockwall", "rowlett", "wylie", "garland", "dallas"],
+  nearbyCities: ["rockwall", "rowlett", "wylie", "garland", "royse-city", "dallas"],
   heroImage: {
     src: "/images/locations/greenville-tx-construction-equipment-rental.webp",
     alt: "Tracked trencher and mini excavator on a white-lined utility route in a grassy easement in Greenville, Texas",
@@ -4687,7 +4705,7 @@ export const anna: CityEntry = {
     { question: "What hours can I bore in Anna's right-of-way?", answer: "Right-of-way work runs 7 a.m. to 7 p.m. on weekdays, but boring stops at 5 p.m. Saturday work needs prior approval." },
     { question: "How much compaction testing does Anna require?", answer: "For excavations deeper than 3 feet, a lab test for each foot of backfill, at 95 percent density under paving and 90 percent elsewhere, in reports signed by a professional engineer." },
   ],
-  nearbyCities: ["mckinney", "allen", "prosper", "dallas"],
+  nearbyCities: ["mckinney", "allen", "prosper", "melissa", "dallas"],
   heroImage: {
     src: "/images/locations/anna-tx-construction-equipment-rental.webp",
     alt: "Trailer-mounted vacuum excavator beside a round test hole in a grass parkway on a new street in Anna, Texas",
@@ -4835,4 +4853,365 @@ export const redOak: CityEntry = {
     alt: "Excavator beside a trench with a steel trench box along a two-lane road lined with cones in Red Oak, Texas",
   },
   guides: [utilityLocatesGuideLink, laneClosureGuideLink, trenchSafetyGuideLink],
+};
+
+
+const dustControlGuideLink: CityGuideLink = {
+  slug: "construction-dust-control",
+  reason: "Texas dust rules for sites over an acre, watering and sweeping, and OSHA silica controls.",
+};
+
+export const forestHill: CityEntry = {
+  name: "Forest Hill",
+  slug: "forest-hill",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Forest Hill is at Interstate 20/820 and State Highway 496, eight miles southeast of Fort Worth in south central Tarrant County.",
+  metaDescription:
+    "Construction equipment rentals in Forest Hill, TX: mini excavators, trenchers and skid steers for street excavations that the City can require to be bored, with grading permits and noise limits.",
+  localIntro: [
+    "Forest Hill is at the intersection of Interstate 20/820 and State Highway 496, eight miles southeast of Fort Worth in south central Tarrant County. It began as a residential suburb of Fort Worth by 1896, and the Handbook of Texas lists 13,955 residents in the 2020 Census.",
+    "The City's excavation rules let it require crossings under streets, alleys and sidewalks to be bored instead of open cut.",
+  ],
+  useCaseContext: [
+    "No one may occupy, obstruct or do work in, on, over or under a street, public right-of-way or other public property without a City permit. Public agencies and franchised utilities are exempt from the permit but still have to meet the notice, approval and warning device requirements.",
+    "The City's right-of-way use permit application, granted under Ordinance 200120, asks for a route map that has been flagged or staked and reviewed by the Public Works Director, plus construction drawings that identify every bore by depth, length and location and show trenching activity. Underground utility lines have to be marked above ground before construction starts, and the contractor agrees to a pre-construction meeting when the director requires one.",
+    "Separate permits cover grading. The grading, cement, asphalt and construction permit application asks for the cubic yards of fill and the erosion control plan, and it becomes invalid if work hasn't started within 180 days or stops for 180 days.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Digging bore pits and trenches along older residential streets." },
+    { slug: "trencher-rental", reason: "Narrow service trenches where the City doesn't require boring." },
+    { slug: "skid-steer-rental", reason: "Clearing spoil and backfilling trenches before street plates go down." },
+    { slug: "concrete-equipment-rental", reason: "Saw-cutting pavement and replacing sidewalks and drive approaches to City specifications." },
+    { slug: "compactor-rental", reason: "Compacting backfill in trenches and bore pits." },
+    { slug: "generator-rental", reason: "Power for lights and tools on repairs finished inside the weekday noise window." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Right-of-way permits",
+      text: "Work in, on, over or under a street, public right-of-way or other public property needs a City permit first. The right-of-way use permit application asks for a reviewed route map and drawings showing which side of the street the installation uses, each bore's depth, length and location, and trenching activity.",
+      sources: [sources.forestHillExcavationCode, sources.forestHillRowPermit, sources.tshaForestHill],
+    },
+    {
+      title: "Boring instead of cutting",
+      text: "The City manager or a designee may require work under the excavation division to be done by boring under streets, alleys, public highways or sidewalks. Plan bore pits and confirm with the City before planning an open cut.",
+      sources: [sources.forestHillExcavationCode],
+    },
+    {
+      title: "Traffic control and bonds",
+      text: "Permits follow the Texas Manual on Uniform Traffic Control Devices, and work in a public street or right-of-way has to comply with that manual and the permit conditions. The City estimates the cost of restoring an excavated street and requires a bond, or a cash deposit, in that amount.",
+      sources: [sources.forestHillExcavationCode],
+    },
+    {
+      title: "Grading permits",
+      text: "The grading, cement, asphalt and construction permit application records the cubic yards of fill and the erosion control plan. A permit becomes invalid if the work isn't started within 180 days, or is suspended or abandoned for 180 days.",
+      sources: [sources.forestHillGradingPermit],
+    },
+    {
+      title: "Construction noise",
+      text: "Under the noise article adopted in 2025, construction noise in or next to a residential zone is prohibited before 7 a.m. or after 7 p.m. Monday through Friday, before 8 a.m. or after 7 p.m. on Saturday, and all day Sunday. Nonemergency after-hours construction within 500 feet of an occupied home is also prohibited between 7 p.m. and 7 a.m.",
+      sources: [sources.forestHillNoiseCode],
+    },
+    {
+      title: "Drainage and street specs",
+      text: "Blocking, closing or filling a street gutter or public drainageway is unlawful. Streets, curbs, gutters, sidewalks and drive approaches are built to the NCTCOG public works specifications and the City's 1984 standard plans.",
+      sources: [sources.forestHillExcavationCode],
+    },
+  ],
+  faqs: [
+    { question: "Can Forest Hill require me to bore under a street?", answer: "Yes. The City code says the city manager or a designee may require work under the excavation division to be performed by boring under streets, alleys, public highways or sidewalks." },
+    { question: "What are construction hours in Forest Hill?", answer: "In or next to a residential zone, construction noise is prohibited before 7 a.m. or after 7 p.m. Monday through Friday and before 8 a.m. or after 7 p.m. on Saturday. It is prohibited on Sunday." },
+    { question: "Do I need a bond for a street excavation in Forest Hill?", answer: "The code requires a bond, or a cash deposit, equal to the City's estimate of the cost of restoring the street or highway to be excavated." },
+    { question: "How long is a Forest Hill grading permit good for?", answer: "It becomes invalid if the authorized work isn't started within 180 days, or is suspended or abandoned for 180 days." },
+  ],
+  nearbyCities: ["fort-worth", "arlington", "mansfield", "burleson", "dallas"],
+  heroImage: {
+    src: "/images/locations/forest-hill-tx-construction-equipment-rental.webp",
+    alt: "Mini excavator digging a trench along the edge of an older residential street with a steel plate on the asphalt in Forest Hill, Texas",
+  },
+  guides: [boringGuideLink, utilityLocatesGuideLink, trenchSafetyGuideLink],
+};
+
+export const melissa: CityEntry = {
+  name: "Melissa",
+  slug: "melissa",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Melissa is on U.S. Highway 75 seven miles northeast of McKinney in north central Collin County.",
+  metaDescription:
+    "Construction equipment rentals in Melissa, TX: track loaders, compactors and mini excavators for new subdivision grading, where every site needs an erosion control plan.",
+  localIntro: [
+    "Melissa is on U.S. Highway 75 seven miles northeast of McKinney in north central Collin County. The Handbook of Texas credits the Blackland Prairie soils and the Elm Fork of the Trinity River with drawing settlers in the 1840s, and lists 13,901 residents in the 2020 Census.",
+    "Melissa's design manual goes beyond the state stormwater permit on one point: it requires an erosion control plan for all sites, regardless of size.",
+  ],
+  useCaseContext: [
+    "Under the design manual, even a project that disturbs less than an acre, which doesn't need a TCEQ notice of intent or construction site notice, still has to provide a City of Melissa construction site notice and an erosion control plan. The City Manager or a designee approves them two days before construction starts.",
+    "Utility lines in the right-of-way go through a utility installation request to the City Engineer. The request commits the installer to best management practices that minimize erosion, revegetation under the City's special provisions, and traffic control that meets the Texas Manual on Uniform Traffic Control Devices, and the City is notified 48 hours before construction.",
+    "The manual also sets expectations for finding existing utilities. Quality Levels C and D subsurface utility data are gathered for all projects, and Quality Levels A and B are required for all projects where borings will be taken or an open cut is needed to install utilities.",
+  ],
+  featuredEquipment: [
+    { slug: "skid-steer-rental", reason: "Fine grading pads and spreading topsoil on new subdivision lots." },
+    { slug: "compactor-rental", reason: "Compacting fill and utility trench backfill on Blackland clay." },
+    { slug: "mini-excavator-rental", reason: "Digging trenches for silt fence toe-ins, inlets and utility services." },
+    { slug: "trencher-rental", reason: "Burying silt fence fabric in the 6-inch trench the City's standard drawing shows." },
+    { slug: "wheel-loader-rental", reason: "Moving and stockpiling soil across larger grading sites." },
+    { slug: "excavator-rental", reason: "Drainage and utility work on subdivision infrastructure." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Erosion control plan for every site",
+      text: "An erosion control plan is required for all sites regardless of size. It has to protect disturbed areas from erosion and keep sediment out of storm drains and natural watercourses, and the minimum design storm for temporary controls is the 2-year, 24-hour event.",
+      sources: [sources.melissaDesignManual, sources.tshaMelissa],
+    },
+    {
+      title: "Small sites still notify the City",
+      text: "Sites disturbing less than an acre don't need a TCEQ notice of intent or site notice, but they still need a City of Melissa construction site notice and erosion control plan, approved two days before work starts. Sites of 1 to 5 acres submit a copy of the construction site notice to Engineering at least two days before construction, and sites of 5 acres or more also submit the notice of intent.",
+      sources: [sources.melissaDesignManual, sources.tceqConstructionStormwater],
+    },
+    {
+      title: "Dust, stabilization and inspections",
+      text: "Temporary controls must include ways to reduce dust, such as wetting haul roads or excavation areas before work. Disturbed areas left alone for more than 21 days are temporarily stabilized within 14 days, and controls are inspected at least every two weeks and within 24 hours after a storm of half an inch or more.",
+      sources: [sources.melissaDesignManual],
+    },
+    {
+      title: "Utility installation requests",
+      text: "Placing or repairing a line in the City right-of-way starts with a utility installation request to the City Engineer, with drawings showing location, depth and existing utilities. The City is notified 48 hours before construction begins, and an approved request expires on the 91st calendar day if installation hasn't started.",
+      sources: [sources.melissaUtilityRequest],
+    },
+    {
+      title: "Finding existing utilities",
+      text: "The design manual requires Quality Level C and D subsurface utility data for all projects. Quality Levels A and B are required in areas with congested utilities, where utility information is sparse, where a high-importance utility such as a gas line is crossed, or as the Director of Engineering requires, and for all projects where borings will be taken or an open cut is needed to install utilities.",
+      sources: [sources.melissaDesignManual, sources.utilitiesCode251],
+    },
+    {
+      title: "Sidewalks, driveways and culverts",
+      text: "Building or repairing a sidewalk, driveway or drainage facility in City streets and alleys needs a permit, with plans approved first. The work follows the NCTCOG public works construction standards.",
+      sources: [sources.melissaSidewalkPermit],
+    },
+  ],
+  faqs: [
+    { question: "Does a small lot in Melissa need an erosion control plan?", answer: "Yes. Melissa's design manual requires an erosion control plan for all sites regardless of size, and sites under an acre also need a City construction site notice approved two days before construction." },
+    { question: "How does a utility company get approval to work in Melissa's right-of-way?", answer: "By submitting a utility installation request to the City Engineer with drawings. The City is notified 48 hours before construction, and approval expires on the 91st calendar day if work hasn't started." },
+    { question: "What does Melissa require for locating existing utilities?", answer: "Quality Levels C and D subsurface utility data for all projects, and Quality Levels A and B for all projects where borings will be taken or an open cut is needed to install utilities." },
+    { question: "How often are erosion controls inspected in Melissa?", answer: "At least every two weeks during construction and within 24 hours after a storm of half an inch or more, with damaged controls repaired within 24 hours of the inspection." },
+  ],
+  nearbyCities: ["mckinney", "anna", "allen", "prosper", "fairview", "dallas"],
+  heroImage: {
+    src: "/images/locations/melissa-tx-construction-equipment-rental.webp",
+    alt: "Compact track loader grading dark clay soil on open prairie beside a new subdivision with a silt fence in Melissa, Texas",
+  },
+  guides: [erosionGuideLink, dustControlGuideLink, sitePrepGuide],
+};
+
+export const royseCity: CityEntry = {
+  name: "Royse City",
+  slug: "royse-city",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Royse City is on State Highway 66 five miles northeast of Rockwall in the northeastern corner of Rockwall County.",
+  metaDescription:
+    "Construction equipment rentals in Royse City, TX: sheepsfoot rollers, excavators and trenchers for fill, grading and utility work, with City water locates and weekday-only contractor hours.",
+  localIntro: [
+    "Royse City is on State Highway 66 five miles northeast of Rockwall, in the northeastern corner of Rockwall County. It was named for G. B. Royse, who platted the townsite in 1886, and the Handbook of Texas lists 13,508 residents in the 2020 Census.",
+    "Two local rules shape equipment work here. The City isn't part of the 811 system for its own water and wastewater lines, and contractor work in the right-of-way runs on weekdays only.",
+  ],
+  useCaseContext: [
+    "Public Works locates the City's water and wastewater lines. It asks for at least 72 hours' notice for locates, except emergencies, and the area has to be marked in white paint before locates are done. If excavation touches an underground water or wastewater line, even without visible damage, the contractor stops and contacts the City.",
+    "The City's right-of-way permit application lists contractor hours of 7 a.m. to 6 p.m., Monday through Friday, and says no work is authorized on weekends or holidays.",
+    "Fill is its own process. A grading permit is required before stockpiling or filling property in the City limits, fill is compacted with a sheepsfoot roller, and erosion protection stays around stored material until grass is established.",
+  ],
+  featuredEquipment: [
+    { slug: "compactor-rental", reason: "Sheepsfoot compaction of fill, which the City's standards call for." },
+    { slug: "excavator-rental", reason: "Placing and spreading fill on graded pads." },
+    { slug: "skid-steer-rental", reason: "Cleaning parkways and spreading sod after utility trenches." },
+    { slug: "mini-excavator-rental", reason: "Digging around located City water and wastewater lines." },
+    { slug: "wheel-loader-rental", reason: "Moving fill and stockpiled material." },
+    { slug: "trencher-rental", reason: "Utility runs in parkways and easements." },
+  ],
+  siteConsiderations: [
+    {
+      title: "City locates, not 811",
+      text: "Royse City isn't affiliated with 811, so Public Works locates water and wastewater lines. Give at least 72 hours' notice except for emergencies, and mark the area in white paint first. Work isn't authorized on weekends or holidays.",
+      sources: [sources.royseCityLocates, sources.tshaRoyseCity],
+    },
+    {
+      title: "Right-of-way hours",
+      text: "The right-of-way permit application lists contractor hours of 7 a.m. to 6 p.m., Monday through Friday, with no work authorized on weekends or holidays. The application also asks how the work will be installed: open trench, boring or another method.",
+      sources: [sources.royseCityRowPermit],
+    },
+    {
+      title: "Grading and fill permits",
+      text: "A grading permit is required before stockpiling or filling property in the City limits. Fill placed for anything other than stockpiling needs a grading plan by a professional engineer, and a professional engineer certifies that the fill isn't in a stream or creek floodplain.",
+      sources: [sources.royseCityMiscStandards],
+    },
+    {
+      title: "Compaction of fill",
+      text: "A sheepsfoot roller is used to compact all fill material. Permanent fill is compacted to 95 percent density with a sheepsfoot roller in 8- to 12-inch lifts, verified by a certified materials testing lab, and grass is established within 21 days.",
+      sources: [sources.royseCityMiscStandards],
+    },
+    {
+      title: "Street crossings and trench backfill",
+      text: "Utility companies can't open cut concrete streets without City approval by permit; utilities crossing concrete streets are tunneled or bored. Asphalt streets may be open cut by permit, with concrete stabilized sand or cement backfill above the utility. Trench backfill in City rights-of-way is compacted to 95 percent Standard Proctor density, with no water jetting.",
+      sources: [sources.royseCityMiscStandards],
+    },
+    {
+      title: "Erosion control and slopes",
+      text: "Erosion protection is installed around stockpiled material until grass is established, and silt fence may be required and inspected before fill is placed. Slopes are limited to 3:1, and retaining walls are installed where a lot slope is steeper than that.",
+      sources: [sources.royseCityMiscStandards],
+    },
+  ],
+  faqs: [
+    { question: "Who locates water and sewer lines in Royse City?", answer: "City Public Works. Royse City isn't affiliated with 811, so it locates its own water and wastewater lines. Ask for locates at least 72 hours ahead and mark the area in white paint first." },
+    { question: "Can contractors work weekends in Royse City's right-of-way?", answer: "No. The right-of-way permit lists contractor hours of 7 a.m. to 6 p.m., Monday through Friday, and says no work is authorized on weekends or holidays." },
+    { question: "Do I need a permit to bring fill dirt onto a property in Royse City?", answer: "Yes. A grading permit is required before stockpiling or filling property within the City limits, and fill that isn't stockpiled needs a grading plan by a professional engineer." },
+    { question: "Can a utility cross a concrete street with an open cut in Royse City?", answer: "Not without City approval by permit. Utilities crossing concrete streets are tunneled or bored, while asphalt streets may be open cut by permit." },
+  ],
+  nearbyCities: ["rockwall", "greenville", "wylie", "dallas"],
+  heroImage: {
+    src: "/images/locations/royse-city-tx-construction-equipment-rental.webp",
+    alt: "Sheepsfoot roller compacting fill while an excavator places soil on a graded pad with silt fence in Royse City, Texas",
+  },
+  guides: [compactionGuideLink, utilityLocatesGuideLink, sitePrepGuide],
+};
+
+export const fairview: CityEntry = {
+  name: "Fairview",
+  slug: "fairview",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Fairview is on Farm Road 1378 and State Highway 5, three miles south of McKinney and six miles northeast of Plano in central Collin County.",
+  metaDescription:
+    "Construction equipment rentals in Fairview, TX: directional drills, mini excavators and trenchers for right-of-way work with registration, trenchless preference and bore depth rules.",
+  localIntro: [
+    "Fairview is on Farm Road 1378 and State Highway 5, three miles south of McKinney and six miles northeast of Plano in central Collin County. The Handbook of Texas lists 10,372 residents in the 2020 Census.",
+    "Its right-of-way chapter is written around utility construction. It favors trenchless installation, lets the Town require deeper bores or open cuts near its mains, and sets bore marking rules for directional drilling.",
+  ],
+  useCaseContext: [
+    "Owners of facilities in the right-of-way register with the Town before a construction permit is issued, and registration is renewed on or before September 30 each year. A permit that isn't acted on within 90 calendar days of issuance becomes invalid.",
+    "The Town's policy is not to cut streets or sidewalks. When a cut is needed, except in an emergency, prior approval is required, and repairs follow the Town's standard specifications and details.",
+    "Construction methods, dates and times are subject to the director's approval, and the application includes an erosion control plan when the director asks for one.",
+  ],
+  featuredEquipment: [
+    { slug: "mini-excavator-rental", reason: "Digging bore pits and potholing to verify utility locations before boring." },
+    { slug: "trencher-rental", reason: "Utility runs where trenchless installation isn't practical." },
+    { slug: "skid-steer-rental", reason: "Backfilling bore pits daily and leveling trenches and backhoe lines." },
+    { slug: "compactor-rental", reason: "Compacting backfill in bore pits and trenches before restoration." },
+    { slug: "excavator-rental", reason: "Open cut installation where the Town requires it near its mains." },
+    { slug: "generator-rental", reason: "Power for pumps that keep water or mud contained when an excavation is dewatered." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Registration and permits",
+      text: "Facility owners register with the Town, and registration comes before a construction permit. The application includes three sets of engineering plans with plan and profile, details of existing utilities, and drawings of bores and trenches with depth and elevation.",
+      sources: [sources.fairviewRowCode, sources.tshaFairview],
+    },
+    {
+      title: "Boring and trenchless work",
+      text: "Right-of-way work uses trenchless technology whenever it's commercially economical and practical, unless field conditions justify a waiver. The Town can require directional boring to go deeper than existing water, sewer or storm sewer mains, can require open cut near those mains, and can require dry bores under roads where depth is less than 5 feet under pavement. A locator marks bore depth at least every other stem while a directional bore is in progress.",
+      sources: [sources.fairviewRowCode],
+    },
+    {
+      title: "Locates and potholing",
+      text: "Anyone working in the right-of-way gets line locates from all affected utilities before excavating, and GIS or record plans don't satisfy that. When the department requires it, the owner verifies locations by potholing, hand digging or another approved method before excavating or boring. The department is notified two business days before construction is ready to proceed, with the one-call ticket number.",
+      sources: [sources.fairviewRowCode, sources.utilitiesCode251],
+    },
+    {
+      title: "Hours",
+      text: "Nonemergency construction may not start before 7 a.m. on weekdays or continue after dark without Town permission. Saturday work may not start before 7 a.m. and must be approved by noon the Thursday before, and Sunday work needs special permission from the town manager. No construction on recognized Town holidays.",
+      sources: [sources.fairviewRowCode],
+    },
+    {
+      title: "Lane closures and notices",
+      text: "Lane closures on major thoroughfares are limited to one lane between 9 a.m. and 3:30 p.m. unless approved, with arrow boards on arterials and collectors, and no work starts before the traffic control plan is approved. Projects longer than seven days post a 3-by-3-foot information sign 48 hours before work and notify adjacent occupants in writing.",
+      sources: [sources.fairviewRowCode],
+    },
+    {
+      title: "Erosion control and restoration",
+      text: "Silt fence and warning devices are in place before work begins, excavations left overnight are fenced, and high erosion areas need wire-backed silt fence. Bore pits, potholes and trenches are backfilled daily, and restoration is finished within ten working days of completing trench backfill for a 300-foot length or one Town block.",
+      sources: [sources.fairviewRowCode],
+    },
+  ],
+  faqs: [
+    { question: "Does Fairview allow street cuts for utilities?", answer: "The Town's policy is not to cut streets or sidewalks. When a cut is required, except in an emergency, prior approval from the department is needed." },
+    { question: "What are right-of-way construction hours in Fairview?", answer: "Weekday work may not start before 7 a.m. or continue after dark without permission. Saturday work needs approval by noon the Thursday before, and Sunday work needs special permission from the town manager." },
+    { question: "How deep can the Town require a bore under a Fairview road?", answer: "The Town can require directional boring deeper than existing water, sewer or storm sewer mains, and can require dry bores under roads where the depth is less than 5 feet under pavement." },
+    { question: "How long does a Fairview right-of-way permit last if work doesn't start?", answer: "Except for network providers, a permit that isn't acted on within 90 calendar days of issuance becomes invalid, and the owner has to get another permit." },
+  ],
+  nearbyCities: ["mckinney", "allen", "plano", "melissa", "dallas"],
+  heroImage: {
+    src: "/images/locations/fairview-tx-construction-equipment-rental.webp",
+    alt: "Directional drilling rig with bore rods on a grass parkway beside a bore pit on a tree-lined suburban street in Fairview, Texas",
+  },
+  guides: [boringGuideLink, utilityLocatesGuideLink, erosionGuideLink],
+};
+
+export const roanoke: CityEntry = {
+  name: "Roanoke",
+  slug: "roanoke",
+  region: "the Dallas–Fort Worth area",
+  shortDescription:
+    "Roanoke is at U.S. Highway 377 and State Highway 114, two miles south of Grapevine Lake in south central Denton County.",
+  metaDescription:
+    "Construction equipment rentals in Roanoke, TX: track loaders, rollers and skid steers for street and site work, with pavement protection rules for tracked equipment and weekday working hours.",
+  localIntro: [
+    "Roanoke is at the intersection of U.S. Highway 377 and State Highway 114, two miles south of Grapevine Lake and seventeen miles southwest of Denton in south central Denton County. The Handbook of Texas lists 9,665 residents in the 2020 Census.",
+    "Its construction requirements pay close attention to pavement. No tracked equipment may be used on City streets, and machines that have to cross pavement need timbers, tires or mounded earth under them.",
+  ],
+  useCaseContext: [
+    "Public works construction in Roanoke follows the City's construction standards and NCTCOG standards, and the City's standards take precedence where the two conflict. Plans for a project that interrupts traffic on an existing roadway include a detailed traffic control plan under the Texas Manual on Uniform Traffic Control Devices.",
+    "Before construction starts, the project needs approved permits and a pre-construction conference, requested in writing at least five working days ahead. The assigned construction inspector is notified two working days before work begins, and the City gets video of adjacent streets and other infrastructure.",
+    "On site, the contractor keeps copies of approved permits, approved drawings and the stormwater pollution prevention plan, plus the pre-construction conference form with a 24-hour contact.",
+  ],
+  featuredEquipment: [
+    { slug: "skid-steer-rental", reason: "Wheeled loaders for work on or beside existing pavement." },
+    { slug: "mini-excavator-rental", reason: "Utility and drainage trenches on development sites." },
+    { slug: "compactor-rental", reason: "Compacting base and trench backfill on new streets." },
+    { slug: "wheel-loader-rental", reason: "Moving base and soil without tracked machines on pavement." },
+    { slug: "concrete-equipment-rental", reason: "Concrete placement, which is scheduled to finish within standard daylight hours." },
+    { slug: "excavator-rental", reason: "Grading and drainage work on development sites." },
+  ],
+  siteConsiderations: [
+    {
+      title: "Tracked equipment on streets",
+      text: "No tracked equipment is used on the streets of Roanoke, and vehicles with steel lugs or plates aren't operated on them. Where such machinery must be used, or loaded and unloaded from carriers, the contractor uses timbers, tires or mounded earth to protect the paving and curbs.",
+      sources: [sources.roanokeConstructionRequirements, sources.tshaRoanoke],
+    },
+    {
+      title: "Working hours",
+      text: "Standard daylight hours are 7 a.m. to 7 p.m. Monday through Friday and 9 a.m. to 5 p.m. Saturday. No construction equipment or machinery is operated outside those hours within 1,000 feet of a residence, and Sunday or holiday work needs written consent from the Public Works Director.",
+      sources: [sources.roanokeConstructionRequirements],
+    },
+    {
+      title: "Before construction",
+      text: "All permits are approved and a pre-construction conference is held before work starts. The written request for the conference goes to Public Works at least five working days ahead, and the construction inspector is notified two working days before construction begins.",
+      sources: [sources.roanokeConstructionRequirements],
+    },
+    {
+      title: "Stormwater and site records",
+      text: "The notice of intent required for stormwater pollution control is filed and a copy goes to the Public Works Director. The contractor keeps the stormwater pollution prevention plan, approved permits and drawings on the project site.",
+      sources: [sources.roanokeConstructionRequirements, sources.tceqConstructionStormwater],
+    },
+    {
+      title: "Traffic control",
+      text: "Where a project interrupts traffic on an existing roadway, a detailed traffic control plan under the Texas Manual on Uniform Traffic Control Devices is included in the construction plans. Contractors working in the City right-of-way follow the latest edition of that manual, and the City can stop work that requires lane closures.",
+      sources: [sources.roanokeGeneralStandards, sources.roanokeConstructionRequirements],
+    },
+    {
+      title: "Final acceptance",
+      text: "Before final inspection, sidewalks, sodding and seeding are complete and damaged pavement, striping and lane buttons are replaced. Final inspection is requested in writing five days ahead.",
+      sources: [sources.roanokeConstructionRequirements],
+    },
+  ],
+  faqs: [
+    { question: "Can I drive a tracked machine on Roanoke streets?", answer: "No. The City's construction requirements say no tracked equipment is used on City streets. Where tracked machinery must be used or unloaded, timbers, tires or mounded earth protect the paving and curbs." },
+    { question: "What are construction hours in Roanoke?", answer: "Standard daylight hours are 7 a.m. to 7 p.m. Monday through Friday and 9 a.m. to 5 p.m. Saturday. Equipment isn't operated outside those hours within 1,000 feet of a residence." },
+    { question: "How far ahead is a pre-construction conference requested in Roanoke?", answer: "At least five working days before the requested meeting date, in a written request to the Public Works Department." },
+    { question: "Can construction happen on Sundays in Roanoke?", answer: "Not without written consent from the Director of Public Works, except for work to care for equipment, protect completed work or correct unsafe conditions." },
+  ],
+  nearbyCities: ["grapevine", "southlake", "fort-worth", "dallas"],
+  heroImage: {
+    src: "/images/locations/roanoke-tx-construction-equipment-rental.webp",
+    alt: "Compact track loader spreading crushed base on a new street beside stacked timber mats at golden hour in Roanoke, Texas",
+  },
+  guides: [sitePrepGuide, laneClosureGuideLink, haulingGuideLink],
 };

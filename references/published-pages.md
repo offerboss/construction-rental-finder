@@ -1,6 +1,6 @@
 # CRF Published Pages
 
-Last updated: 2026-12-17
+Last updated: 2026-12-24 (Batch 12 published on top of the Utah launch; Batch 13 + Resource Run 12 with heroes)
 
 ## Batch Log
 
@@ -705,3 +705,50 @@ Repeated copy is the shared section chrome, source labels and common factual phr
 
 ### Word counts (rendered <main>, Mac build)
 Saginaw 1,546 (slightly over the 1,500 target; report only); Terrell 1,322; Anna 1,353; Highland Village 1,355; Red Oak 1,414. Erosion and sediment control 2,208; hauling rental equipment 1,992. Not padded.
+
+## Batch 12 published on top of the Utah launch (2026-12-24)
+
+Batch 12 + Resource Run 11 (built 2026-12-17, moved off main on 2026-12-22 when Wyoming launched) was merged onto origin/main c4cd606 as merge commit `c902d35` and pushed over SSH. Sitemap went from 119 to 126 URLs; all 7 Batch 12 URLs returned 200, and the Utah and Wyoming pages stayed live.
+
+## Batch 13 + Resource Run 12 (2026-12-24)
+
+Cities (strategy order: the Batch 12 notes said to check Princeton first, then White Settlement only with a distinct angle, then the next uncovered DFW places below Red Oak 14,222 by 2020 Census): Forest Hill 13,955; Melissa 13,901; Royse City 13,508; Fairview 10,372; Roanoke 9,665.
+- Princeton (17,027) was evaluated and skipped: its site is readable, but its ordinances are on municode (403 bot check) and its engineering page says "More information coming soon," so no usable right-of-way or construction rules were found.
+- Watauga and Balch Springs skipped again (municode 403). Crowley (connection failed), Fate, Celina, Addison and Trophy Club (403). Glenn Heights: site readable, but its code redirects to municode (403) and its stormwater documents are MS4 reports, not construction rules. Azle: bot challenge. White Settlement not reopened (right-of-way guidance matches Saginaw's).
+- Sunnyvale (7,893) was fully sourceable (ROW permit, locates, code hours, grading permit over 2,500 sq ft) but ranks below the five selected by 2020 size. Kept as a backup.
+Sitemap target: 126 + 5 cities + 2 guides = 133. Heroes ship with the pages.
+
+Featured equipment: Forest Hill mini-excavator, trencher, skid-steer, concrete-equipment, compactor, generator; Melissa skid-steer, compactor, mini-excavator, trencher, wheel-loader, excavator; Royse City compactor, excavator, skid-steer, mini-excavator, wheel-loader, trencher; Fairview mini-excavator, trencher, skid-steer, compactor, excavator, generator; Roanoke skid-steer, mini-excavator, compactor, wheel-loader, concrete-equipment, excavator.
+
+City guides: Forest Hill (boring vs open cut, utility locates, trench safety); Melissa (erosion and sediment control, construction dust control, site preparation); Royse City (compaction, utility locates, site preparation); Fairview (boring vs open cut, utility locates, erosion and sediment control); Roanoke (site preparation, lane closures, hauling rental equipment).
+
+Nearby (reciprocal): Forest Hill ↔ Fort Worth, Arlington, Mansfield, Burleson, Dallas; Melissa ↔ McKinney, Anna, Allen, Prosper, Fairview, Dallas; Royse City ↔ Rockwall, Greenville, Wylie, Dallas; Fairview ↔ McKinney, Allen, Plano, Melissa, Dallas; Roanoke ↔ Grapevine, Southlake, Fort Worth, Dallas.
+
+### Sources (fetched 2026-12-24)
+- Handbook of Texas entries for all five (read through the fetch tool).
+- Forest Hill: Code art. 10.04 Streets and Sidewalks (ecode360 40589538); Code art. 8.03 Noise, Ord. 2025-24 (ecode360 40589085); Right-of-Way Use Permit application, Ordinance #200120 (DocumentCenter 257); Grading/Cement/Asphalt/Construction Permit application (DocumentCenter 208).
+- Melissa: Engineering Design Manual (DocumentCenter 2969); Utility Installation Request (DocumentCenter 148); Permit to Construct Access Sidewalk, Driveway & Culvert Facilities (DocumentCenter 155). Code is on municode and wasn't used.
+- Royse City: ROW Permits and Line Locates page (/416); ROW Permit application (DocumentCenter 1808); Standards of Design Section 7, Miscellaneous Requirements (DocumentCenter 201).
+- Fairview: Code ch. 15 Public Right-Of-Way Management (ecode360 40834704).
+- Roanoke: Construction Standards, II. Construction Requirements (DocumentCenter 6916); Part A General Standards (DocumentCenter 6914).
+- Resource Run 12: Toyota Material Handling Core IC Pneumatic Forklift specifications; eCFR 29 CFR 1910.178 and 1926.602(d); 30 TAC 111.145 via Cornell LII; OSHA 1926.1153; TCEQ construction stormwater; Melissa design manual.
+
+### Source conflicts and omissions (Batch 13 / Resource Run 12)
+- Melissa: the Utility Installation Request reads "91st calendar day" (superscript); confirmed by rendering the page. Fees omitted.
+- Fees, bonds amounts and fines omitted on all five city pages. Fairview Saturday inspection fee omitted.
+- Forklift guide: tire-type guidance limited to Toyota's statement that pneumatic tires grip uneven surfaces; no cushion-tire claim.
+- No prices used.
+
+### Similarity gate (Mac build copied to the box, all 75 city pages including Batch 12; same method as Batch 12)
+| Page | Highest cosine | Closest page | Jaccard5 | Repeated copy | Result |
+|---|---|---|---|---|---|
+| Forest Hill | 0.364 | Lancaster | 0.028 | 16.4% | PASS |
+| Melissa | 0.327 | Frisco | 0.027 | 14.0% | PASS |
+| Royse City | 0.335 | Lancaster | 0.028 | 17.0% | PASS |
+| Fairview | 0.362 | Prosper | 0.028 | 17.4% | PASS |
+| Roanoke | 0.325 | Benbrook | 0.037 | 15.9% | PASS |
+Pairwise among the five new pages: max cosine 0.311 (Fairview vs Forest Hill). `03_guardrail.py`: all five PASS (max cosine 0.382, Forest Hill vs Hurst).
+Guides: what-size-forklift-do-i-need cosine 0.561 vs telehandler-vs-forklift (Jaccard 0.038); construction-dust-control cosine 0.335 vs choosing-concrete-equipment (Jaccard 0.042).
+
+### Word counts (rendered <main>, Mac build)
+Forest Hill 1,264; Melissa 1,324; Royse City 1,186; Fairview 1,262; Roanoke 1,162. What size forklift do I need 1,362; construction dust control 1,103. Not padded.

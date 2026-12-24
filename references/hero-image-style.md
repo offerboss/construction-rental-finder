@@ -1,6 +1,6 @@
 # CRF Hero Image Style
 
-Last updated: 2026-12-17 (standard unchanged; Batch 12 + Resource Run 11 heroes, all 7)
+Last updated: 2026-12-24 (Batch 12 published on top of the Utah launch; Batch 13 + Resource Run 12 with heroes)
 
 **Approval status:** Unattended mode (2026-10-05) allows publishing heroes that pass this standard without per-image approval. Batch 4 city and Resource Run 3 guide heroes are not shipped yet — GenerateImage was unavailable to the Grok Bot executor on 2026-10-15; regenerate and add `heroImage` when compliant WebPs are ready.
 
@@ -210,3 +210,19 @@ Replaced before shipping: all first-round Forney images (a vertical drill mast a
 Inpainted before encoding (filled from adjacent paint): fake manufacturer-style lettering on the Saginaw boom, stick and track; the Highland Village boom lettering and two small body marks; a small cab label on the Red Oak excavator; a real-brand badge and plates on the erosion guide loader (rear, side and cab marks); lettering and badges on the hauling guide loader and a badge on the pickup; real-brand badges on the Terrell roller and loader. Some fills leave a faint soft patch at full size; no lettering remains legible.
 
 Replaced before shipping: a FLUX.1-schnell Highland Village image (floating forks, lettering, prominent worker), a weaker second Saginaw image, the first Terrell image (smooth roller on finished asphalt, off-topic for subgrade work), a Terrell image that merged a roller and a dozer, a Red Oak image that merged two excavators, an Anna image with the hole inside a concrete ring, an erosion image with lettering on the loader and an odd curb structure, and a hauling image with a merged truck bed and trailer.
+
+### Batch 13 + Resource Run 12 (2026-12-24)
+
+Generated on the box, center-cropped from 16:9 to 3:2 and encoded as 1080x720 WebP (quality 82). Checked at full size: no text, logos, signs or readable branding.
+
+| Page | File | Size | Scene |
+|---|---|---|---|
+| forest-hill | public/images/locations/forest-hill-tx-construction-equipment-rental.webp | 1080x720, 193 KB | Yellow mini excavator digging a trench along an older residential street, steel plate flat on the asphalt, cones, mature trees, brick ranch houses |
+| melissa | public/images/locations/melissa-tx-construction-equipment-rental.webp | 1080x720, 116 KB | Compact track loader grading dark clay beside a new subdivision, silt fence, golden hour |
+| royse-city | public/images/locations/royse-city-tx-construction-equipment-rental.webp | 1080x720, 146 KB | Sheepsfoot roller compacting fill, excavator placing soil, silt fence, open pasture |
+| fairview | public/images/locations/fairview-tx-construction-equipment-rental.webp | 1080x720, 203 KB | Directional drill on a grass parkway, bore pit, marking flags, mature oaks, brick homes |
+| roanoke | public/images/locations/roanoke-tx-construction-equipment-rental.webp | 1080x720, 152 KB | Compact track loader spreading base on a new street, stacked timber mats, golden hour |
+| what-size-forklift-do-i-need | public/images/resources/what-size-forklift-do-i-need.webp | 1080x720, 143 KB | Yellow forklift carrying a pallet of blocks beside a steel building frame, gravel yard |
+| construction-dust-control | public/images/resources/construction-dust-control.webp | 1080x720, 82 KB | Water truck spraying a dry haul road, motor grader behind |
+
+Replaced before shipping: the first Forest Hill image, which had an upright slab that looked like a blank sign.

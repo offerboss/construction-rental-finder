@@ -82,6 +82,9 @@ const sources = {
   cfr383_91: { label: "49 CFR 383.91, commercial motor vehicle groups", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91" },
   cfr393_130: { label: "49 CFR 393.130, securement of heavy vehicles, equipment and machinery", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-393/subpart-I/section-393.130" },
   cfr393_106: { label: "49 CFR 393.106, general cargo securement and aggregate working load limit", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-393/subpart-I/section-393.106" },
+  toyotaCorePneumatic: { label: "Toyota Material Handling: Core IC Pneumatic Forklift specifications (3,000–6,500 lb)", url: "https://www.toyotaforklift.com/lifts/internal-combustion-forklifts-pneumatic-tire/core-ic-pneumatic-forklift" },
+  tac111145: { label: "30 Tex. Admin. Code § 111.145, Construction and Demolition (via Cornell LII)", url: "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-111-145" },
+  melissaDesignManual: citySources.melissaDesignManual,
 } satisfies Record<string, SourceLink>;
 
 const shared = {
@@ -3545,4 +3548,246 @@ export const haulingGuide: Guide = {
     { slug: "telehandler-rental", reason: "Compact telehandlers that cross the 10,000 lb securement threshold." },
   ],
   relatedGuides: ["equipment-rental-checklist", "what-size-excavator-do-i-need", "what-size-skid-steer-do-i-need"],
+};
+
+export const forkliftSizeGuide: Guide = {
+  slug: "what-size-forklift-do-i-need",
+  title: "What Size Forklift Do You Need? Capacity, Load Center and Tires",
+  shortTitle: "What Size Forklift",
+  metaTitle: "What Size Forklift Do I Need?",
+  metaDescription:
+    "Size a rental forklift by the heaviest load and its load center, read the data plate, account for attachments, and match tires to the ground.",
+  summary:
+    "Start with the heaviest load and how far its center sits from the forks, then check the data plate, attachments, lift height and tires.",
+  intro: [
+    "Forklifts are sold and rented by rated capacity, but the rating only holds for a load of a certain size. A 5,000 lb forklift is rated with the load's center of gravity 24 inches from the face of the forks, and a longer or heavier-fronted load reduces what it can safely lift.",
+    "This guide uses Toyota's published figures for its core pneumatic-tire forklifts to show common capacity classes, then covers the data plate, attachments, lift height and ground conditions that change the choice. It doesn't publish prices.",
+  ],
+  heroImage: {
+    src: "/images/resources/what-size-forklift-do-i-need.webp",
+    alt: "Rough-terrain forklift carrying a pallet of concrete blocks across a gravel yard beside a steel building frame",
+  },
+  datePublished: "2026-12-24",
+  dateModified: "2026-12-24",
+  keyTakeaways: [
+    "Toyota lists its core IC pneumatic forklifts from 3,000 to 6,500 lb, at a 24-inch load center.",
+    "A load longer than 48 inches, or one with an offset center of gravity, moves the load center out and lowers the capacity you can use.",
+    "Attachments that weren't factory installed change capacity, and OSHA says the truck must be marked to show the combination.",
+    "Toyota fits its core IC pneumatic forklifts with pneumatic tires for grip on uneven surfaces.",
+  ],
+  sections: [
+    {
+      id: "capacity-classes",
+      heading: "Common Capacity Classes",
+      blocks: [
+        { type: "p", text: "Toyota describes its core internal combustion pneumatic forklift line as 3,000 to 6,500 lb of lifting capacity, aimed at typical material handling loads outdoors. The table shows the published classes." },
+        {
+          type: "table",
+          caption: "Toyota core IC pneumatic forklifts, published load capacity",
+          columns: ["Model", "Load capacity", "Basic right angle stack"],
+          rows: [
+            ["8FGU15", "3,000 lb", "92.1 in"],
+            ["8FGU18", "3,500 lb", "93.9 in"],
+            ["8FGU20", "4,000 lb", "103.2 in"],
+            ["8FGU25", "5,000 lb", "105.9 in"],
+            ["8FGU30", "6,000 lb", "111.6 in"],
+            ["8FGU32", "6,500 lb", "112.4 in"],
+          ],
+          note: "Capacities are based on a 24-inch load center. Right angle stack figures add load length and clearance. Toyota notes that specifications may not reflect the most current details and should be verified with a dealer.",
+        },
+        { type: "p", text: "Right angle stack is a planning figure for aisles: the space the truck needs to turn and place a load at a right angle. It grows with capacity, from about 92 inches on the 3,000 lb model to about 112 inches on the 6,500 lb model, before load length and clearance are added." },
+      ],
+      sources: [sources.toyotaCorePneumatic],
+    },
+    {
+      id: "load-center",
+      heading: "Load Center Changes Capacity",
+      blocks: [
+        { type: "p", text: "The load center is the distance from the front face of the forks to the load's center of gravity. A standard pallet puts that center about 24 inches out, which is the basis for the ratings above." },
+        { type: "p", text: "OSHA's stability guidance for powered industrial trucks explains that when a load is larger than 48 inches long, so its center of gravity is more than 24 inches out, or has an offset center of gravity, a maximum allowable load moment should be calculated to decide if the load can be handled safely. In practice, check the data plate for the maximum allowable weight at the rated load center, and ask the rental provider about long loads such as trusses, pipe bundles or long crates." },
+      ],
+      sources: [sources.osha1910178, sources.toyotaCorePneumatic],
+    },
+    {
+      id: "data-plate",
+      heading: "Read the Data Plate",
+      blocks: [
+        { type: "p", text: "Toyota notes that a forklift data plate is installed on every truck to show what it can do. OSHA requires the user to see that all nameplates and markings are in place and kept legible." },
+        {
+          type: "list",
+          items: [
+            "Find the rated capacity and the load center it applies to.",
+            "Check that the plate lists any attachment fitted to the truck.",
+            "Compare the heaviest load you plan to lift, at its actual load center, with the rating.",
+            "If the plate is missing or unreadable, ask the provider for a truck with a legible plate.",
+          ],
+        },
+      ],
+      sources: [sources.osha1910178, sources.toyotaCorePneumatic],
+    },
+    {
+      id: "attachments",
+      heading: "Attachments and Modifications",
+      blocks: [
+        { type: "p", text: "Side shifters, fork extensions, clamps and jibs change how a load sits and how much the truck can lift. OSHA says modifications and additions that affect capacity and safe operation can't be made by the customer or user without the manufacturer's prior written approval, and that capacity plates, tags or decals are changed to match." },
+        { type: "p", text: "If the truck has front-end attachments other than factory-installed ones, the user requests that the truck be marked to identify the attachments and show the approximate weight of the truck and attachment combination at maximum elevation with the load laterally centered." },
+      ],
+      sources: [sources.osha1910178],
+    },
+    {
+      id: "tires-and-ground",
+      heading: "Tires, Ground and Lift Height",
+      blocks: [
+        { type: "p", text: "Toyota equips its core IC pneumatic forklifts with pneumatic tires for grip on uneven surfaces, and describes the line as suited to most outdoor applications. For rough or soft ground, ask the provider about a rough-terrain forklift." },
+        { type: "p", text: "Lift height matters as well as capacity. If you need to place loads on upper floors or over obstacles, a telehandler may fit better; the [telehandler size guide](/resources/what-size-telehandler-do-i-need) and [telehandler vs forklift](/resources/telehandler-vs-forklift) cover that choice." },
+        { type: "p", text: "Ground conditions on Texas sites vary. Compacted gravel yards and new concrete suit most pneumatic forklifts, while soft clay after rain may call for a rough-terrain machine." },
+      ],
+      sources: [sources.toyotaCorePneumatic],
+    },
+    {
+      id: "operators",
+      heading: "Operators and Training",
+      blocks: [
+        { type: "p", text: "OSHA's construction rule for powered industrial truck operator training, 29 CFR 1926.602(d), is identical to the general industry rule at 1910.178(l). Renting a forklift doesn't change that requirement." },
+      ],
+      sources: [citySources.oshaMaterialHandling, sources.osha1910178],
+    },
+    {
+      id: "before-you-rent",
+      heading: "Before You Rent",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "List the heaviest load and its length, so you know the load center.",
+            "Note any attachment you need, and confirm the truck is marked for it.",
+            "Measure doorways, aisles and overhead clearance, and the height you need to reach.",
+            "Describe the ground: smooth floor, gravel yard or rough site.",
+            "Confirm who will operate the truck and that they are trained and certified.",
+            "Plan delivery or transport; see [hauling rental equipment](/resources/hauling-rental-equipment).",
+          ],
+        },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "What does a 5,000 lb forklift rating mean?", answer: "It means the truck is rated to lift 5,000 lb with the load's center of gravity 24 inches from the face of the forks. Longer loads or attachments can reduce the usable capacity." },
+    { question: "How do I know a rental forklift's capacity?", answer: "Check the data plate on the truck. OSHA requires nameplates and markings to be in place and legible, and the plate shows the rated capacity and load center." },
+    { question: "Do attachments change forklift capacity?", answer: "Yes. OSHA says modifications and additions that affect capacity need the manufacturer's prior written approval, and trucks with non-factory attachments must be marked to show the attachment and the combined capacity." },
+    { question: "Do I need training to operate a rented forklift?", answer: "Operators need training under OSHA's powered industrial truck rules. The construction rule, 29 CFR 1926.602(d), is identical to 1910.178(l)." },
+  ],
+  relatedEquipment: [
+    { slug: "forklift-rental", reason: "Warehouse and rough-terrain forklifts by capacity and tire type." },
+    { slug: "telehandler-rental", reason: "When loads need to go higher or farther forward than a forklift can reach." },
+    { slug: "skid-steer-rental", reason: "Pallet forks on a skid steer for lighter material moves on rough ground." },
+  ],
+  relatedGuides: ["telehandler-vs-forklift", "what-size-telehandler-do-i-need", "hauling-rental-equipment"],
+};
+
+export const dustControlGuide: Guide = {
+  slug: "construction-dust-control",
+  title: "Construction Dust Control: Texas Rules, Watering, Sweeping and Silica",
+  shortTitle: "Construction Dust Control",
+  metaTitle: "Construction Dust Control in Texas",
+  metaDescription:
+    "What Texas rules require for dust on construction and demolition sites over an acre, how water trucks and sweeping help, and OSHA silica controls for cutting and grinding.",
+  summary:
+    "Texas dust precautions for larger sites, practical watering and housekeeping, city requirements, and OSHA silica controls.",
+  intro: [
+    "Dust from grading, haul roads, demolition and cutting concrete is a nuisance for neighbors and, when it contains respirable crystalline silica, a health hazard for workers. Controlling it is part of planning equipment for a site, alongside erosion and sediment control.",
+    "This guide covers the Texas rule on dust from construction and demolition, practical ways to keep dust down, local requirements that go further, and OSHA's silica standard. It doesn't replace the rules themselves or a site's stormwater plan.",
+  ],
+  heroImage: {
+    src: "/images/resources/construction-dust-control.webp",
+    alt: "Water truck spraying a dry dirt haul road on a construction site with a motor grader behind it",
+  },
+  datePublished: "2026-12-24",
+  dateModified: "2026-12-24",
+  keyTakeaways: [
+    "Texas rule 30 TAC 111.145 applies where the land affected is more than one acre, and requires precautions such as water, or suitable oil or chemicals, to control dust.",
+    "Melissa's design manual says temporary controls must include ways to reduce dust, such as wetting haul roads or excavation areas before work.",
+    "Cutting, grinding and drilling concrete and masonry create silica dust, and OSHA's Table 1 lists controls such as water delivery for common tools.",
+    "OSHA says not to dry sweep or dry brush silica dust where wet sweeping or HEPA vacuuming is feasible.",
+  ],
+  sections: [
+    {
+      id: "texas-rule",
+      heading: "The Texas Dust Rule",
+      blocks: [
+        { type: "p", text: "Texas Commission on Environmental Quality rule 30 TAC 111.145 covers construction and demolition. Its restrictions apply if the area of land affected is more than one acre, except in the City of El Paso, where they apply regardless of size." },
+        { type: "p", text: "Under the rule, no person may allow a structure, road, street, alley or parking area to be constructed, altered, repaired or demolished, or land to be cleared, without taking at least these precautions: using water or suitable oil or chemicals to control dust, and using methods such as wet sandblasting and enclosure to prevent airborne particles during sandblasting." },
+      ],
+      sources: [sources.tac111145],
+    },
+    {
+      id: "watering",
+      heading: "Watering Haul Roads and Work Areas",
+      blocks: [
+        { type: "p", text: "A water truck or trailer can wet haul roads and excavation areas before and during work, and repeat as the surface dries. Wind, heat and traffic all speed drying, so the schedule depends on conditions." },
+        { type: "p", text: "Some cities spell this out. Melissa's design manual says temporary stormwater controls must include methods to reduce dust from the construction site, which may include wetting haul roads or areas of excavation before beginning work." },
+      ],
+      sources: [sources.tac111145, sources.melissaDesignManual],
+    },
+    {
+      id: "tracking-and-sweeping",
+      heading: "Tracking, Sweeping and Housekeeping",
+      blocks: [
+        { type: "p", text: "Mud tracked onto streets dries into dust. The TCEQ construction stormwater permit calls for measures that minimize off-site tracking of sediment, and stabilized construction exits help keep soil on site. See [erosion and sediment control](/resources/erosion-and-sediment-control)." },
+        { type: "p", text: "Where dust is silica, OSHA says not to dry sweep or dry brush where wet sweeping or HEPA vacuuming is feasible, and not to use compressed air to clean clothing or surfaces unless it's paired with a ventilation system that captures the dust, or no alternative is feasible." },
+      ],
+      sources: [shared.tceq, sources.osha1153],
+    },
+    {
+      id: "silica",
+      heading: "Silica Dust From Cutting and Grinding",
+      blocks: [
+        { type: "p", text: "Cutting, grinding and drilling concrete, masonry and stone release respirable crystalline silica. OSHA's construction silica standard, 29 CFR 1926.1153, includes Table 1, which lists engineering controls and respirators for common tools." },
+        {
+          type: "list",
+          items: [
+            "Handheld and walk-behind saws use integrated water delivery that feeds the blade continuously.",
+            "Tools are operated and maintained to the manufacturer's instructions to minimize dust.",
+            "Employers need a written exposure control plan for tasks that create silica exposure.",
+          ],
+        },
+        { type: "p", text: "The [concrete equipment guide](/resources/choosing-concrete-equipment) has the Table 1 details for concrete saws." },
+      ],
+      sources: [sources.osha1153],
+    },
+    {
+      id: "equipment",
+      heading: "Equipment for Dust Control",
+      blocks: [
+        {
+          type: "columns",
+          columns: [
+            { title: "Watering", items: ["Water trucks and trailers for haul roads and graded areas", "Hoses and sprinklers for small sites"] },
+            { title: "Cleanup", items: ["Skid steers and loaders with sweeper attachments for streets and slabs", "HEPA vacuums for silica dust indoors"] },
+            { title: "Site controls", items: ["Stabilized construction exits to reduce tracking", "Covered stockpiles and phased grading to limit exposed soil"] },
+          ],
+        },
+      ],
+    },
+    {
+      id: "local-rules",
+      heading: "Local Requirements",
+      blocks: [
+        { type: "p", text: "Cities can add their own requirements through stormwater and construction rules. [Melissa](/locations/texas/melissa) requires dust reduction as part of temporary controls,  Check the city page and the site's stormwater plan before work starts." },
+      ],
+      sources: [sources.melissaDesignManual],
+    },
+  ],
+  faqs: [
+    { question: "When does the Texas dust rule apply to a construction site?", answer: "When the area of land affected is more than one acre, except in El Paso, where it applies regardless of size. The rule requires precautions such as water or suitable oil or chemicals to control dust." },
+    { question: "What equipment helps control dust on a jobsite?", answer: "Water trucks or trailers for haul roads and graded areas, sweepers for streets and slabs, and stabilized construction exits to reduce tracking." },
+    { question: "Can I dry sweep concrete dust?", answer: "Not where the dust contains silica and wet sweeping or HEPA vacuuming is feasible. OSHA says not to dry sweep or dry brush silica dust in that case." },
+    { question: "Does Melissa require dust control?", answer: "Yes. Melissa's design manual says temporary controls must include methods to reduce dust, such as wetting haul roads or excavation areas before beginning work." },
+  ],
+  relatedEquipment: [
+    { slug: "skid-steer-rental", reason: "Sweeper attachments and cleanup of tracked mud and dust." },
+    { slug: "wheel-loader-rental", reason: "Moving soil and cleaning up stockpiles on larger sites." },
+    { slug: "concrete-equipment-rental", reason: "Saws and grinders that need water or dust collection for silica control." },
+    { slug: "generator-rental", reason: "Power for pumps, vacuums and dust collection where there's no site power." },
+  ],
+  relatedGuides: ["erosion-and-sediment-control", "choosing-concrete-equipment", "site-preparation-equipment"],
 };

@@ -159,6 +159,11 @@ export const cityPageRegions: Record<string, RegionSlug> = {
   "texas/anna": "dfw-metro",
   "texas/highland-village": "dfw-metro",
   "texas/red-oak": "dfw-metro",
+  "texas/forest-hill": "dfw-metro",
+  "texas/melissa": "dfw-metro",
+  "texas/royse-city": "dfw-metro",
+  "texas/fairview": "dfw-metro",
+  "texas/roanoke": "dfw-metro",
 };
 
 export function getRegion(slug: string) {
