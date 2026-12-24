@@ -1,11 +1,17 @@
-import Link from "next/link";
 import LegalPage from "../components/LegalPage";
 import { pageMetadata } from "../lib/seo";
+
+/** Published on the privacy page of Rental Growth Systems, the network this site belongs to. */
+const PRIVACY_EMAIL = "adam@rentalgrowthsystems.com";
+
+function PrivacyEmail() {
+  return <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>;
+}
 
 export const metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How Construction Rental Finder collects, uses and protects information submitted through the site, including form submissions, cookies and third-party links.",
+    "How Construction Rental Finder collects, uses and shares information, including how rental inquiries are shared with equipment rental providers and your choices.",
   path: "/privacy",
 });
 
@@ -19,40 +25,88 @@ export default function PrivacyPage() {
         { name: "Privacy", href: "/privacy" },
       ]}
       lastUpdated="December 24, 2026"
-      intro="This policy explains what information Construction Rental Finder collects, how we use it and the choices you have."
+      intro="This policy explains what information Construction Rental Finder collects, how we use and share it, and the choices you have."
     >
       <section>
         <h2>Who we are</h2>
         <p>
-          Construction Rental Finder (&ldquo;we,&rdquo; &ldquo;us&rdquo; or &ldquo;our&rdquo;) operates an online directory
-          that helps people find construction equipment rental providers. This policy applies to
-          this website and the forms on it.
+          Construction Rental Finder (&ldquo;we,&rdquo; &ldquo;us&rdquo; or &ldquo;our&rdquo;) is an online directory and
+          referral service that helps connect people with construction equipment rental providers.
+          We are part of the Rental Growth Systems network. We are not the company that supplies
+          the equipment: rentals are arranged directly between you and the provider. This policy
+          applies to this website and the forms on it.
         </p>
       </section>
 
       <section>
         <h2>Information you choose to submit</h2>
-        <p>We collect information you provide directly, such as when you:</p>
+        <p>When you send a rental inquiry, we collect:</p>
         <ul>
-          <li>request rental options (the equipment you need, jobsite location, dates, any project notes, and your name, email address and phone number);</li>
-          <li>send us a message through our contact form (name, email address, subject and message);</li>
-          <li>apply for featured placement as a rental company or jobsite service provider (company and contact details, service area, service categories and any other information the form requests);</li>
-          <li>enter an equipment type or location into the site search.</li>
+          <li>your name, email address and phone number;</li>
+          <li>the type of equipment you need;</li>
+          <li>your jobsite location, such as a city and state or ZIP code;</li>
+          <li>when you need the equipment and for how long;</li>
+          <li>any project notes or other requirements you choose to add.</li>
         </ul>
-        <p>Please don&apos;t include sensitive personal information in form messages.</p>
+        <p>
+          When a rental company or jobsite service provider applies for featured placement, we
+          collect the company name, a contact person&apos;s name, email address and phone number, the
+          company&apos;s location, service area and services, and any notes included.
+        </p>
+        <p>
+          We also receive the equipment type or location you enter into the site search. Please
+          don&apos;t include sensitive personal information in any form.
+        </p>
       </section>
 
       <section>
-        <h2>How we use form submissions</h2>
+        <h2>How we use this information</h2>
         <p>We use the information you submit to:</p>
         <ul>
-          <li>respond to your questions and requests;</li>
-          <li>help match rental requests with rental providers, which may include sharing your request and contact details with relevant providers so they can contact you;</li>
-          <li>review applications from rental companies and follow up about directory listings;</li>
+          <li>review rental inquiries and connect them with relevant rental providers;</li>
+          <li>contact you about your inquiry, application or question;</li>
+          <li>review applications from rental companies and follow up about directory listings and placements;</li>
+          <li>manage our relationships with providers, including paid referrals;</li>
+          <li>understand which pages and links lead to inquiries;</li>
           <li>operate, maintain and improve the directory;</li>
           <li>protect the site against spam, fraud and misuse.</li>
         </ul>
-        <p>We do not sell the personal information you submit.</p>
+      </section>
+
+      <section>
+        <h2>How we share rental inquiries</h2>
+        <p>
+          Connecting you with rental providers is the purpose of a rental inquiry. When you submit
+          one, we may share it with one or more providers that could fulfill the rental you
+          requested. The information shared may include your name and contact details, the equipment
+          you requested, your jobsite location, your rental timing and any relevant project notes.
+        </p>
+        <p>
+          Those providers may contact you about equipment availability, pricing, delivery and
+          rental arrangements. Each provider is an independent business that handles your
+          information under its own privacy practices, and we do not control how it does so.
+        </p>
+      </section>
+
+      <section>
+        <h2>Paid referrals and the sale of personal information</h2>
+        <p>
+          Participating providers may pay Rental Growth Systems for qualified leads,
+          introductions, directory placements or marketing services. This means payment may be
+          received in connection with a rental inquiry that is shared with a provider.
+        </p>
+        <p>
+          Privacy laws define a &ldquo;sale&rdquo; of personal information in different ways, and some
+          definitions may cover a paid referral. Where a privacy law that applies to us gives you
+          the right to opt out of the sale or sharing of your personal information, you can use that
+          right by emailing <PrivacyEmail />.
+        </p>
+        <p>
+          If you would rather not have your information shared with providers, don&apos;t submit a
+          rental inquiry. You can contact the companies in our directory yourself instead. If you
+          have already submitted one, email us and ask us to stop sharing it. We can&apos;t take back
+          information a provider has already received, but you can ask that provider directly.
+        </p>
       </section>
 
       <section>
@@ -64,32 +118,40 @@ export default function PrivacyPage() {
           deliver the site, keep it secure and troubleshoot problems.
         </p>
         <p>
-          When you follow a link to our rental request form, your browser stores which page and
-          link you came from. If you submit the form, that is included with your request so we
+          When you follow a link to our rental inquiry form, your browser stores which page and
+          link you came from. That information is included with your inquiry if you submit it, so we
           know which parts of the site are useful.
         </p>
         <p>
-          We may use analytics tools or cookies in the future to understand how visitors use the
-          site and to improve it. If we introduce them, we will update this policy to describe
-          what is collected and any choices available to you. Most browsers let you block or
-          delete cookies through their settings.
+          Our forms are embedded from a third-party service (see &ldquo;Service providers&rdquo; below).
+          On pages with a form, that service may use cookies or similar browser storage and collect
+          technical information, such as the page the form appears on, details about your browser
+          or device, and whether the form was viewed. It may also remember details you entered so it
+          can fill them in later, and run a security check to block automated submissions.
+        </p>
+        <p>
+          We do not currently run a separate website analytics or advertising tool on this site. If
+          we introduce one, we will update this policy to describe what is collected and any choices
+          available to you. Most browsers let you block or delete cookies and stored site data
+          through their settings, although the forms may not work properly without them.
         </p>
       </section>
 
       <section>
         <h2>Service providers</h2>
         <p>
-          We may rely on third-party service providers, such as website hosting, email and form
-          handling services, to operate the site. These providers may process information on our
-          behalf only as needed to provide their services to us.
+          We rely on third-party service providers to operate the site. They may process
+          information on our behalf as needed to provide their services to us. They include:
         </p>
-        <p>
-          The rental request form on our Find Rentals page and the featured placement application
-          on our For Rental Companies page are provided by a third-party form and customer
-          relationship management service. Information you submit there is collected and stored by
-          that service on our behalf, and the embedded forms may use cookies needed for them to
-          function.
-        </p>
+        <ul>
+          <li>
+            GoHighLevel, also known as LeadConnector, which provides the rental inquiry form on our
+            Find Rentals page and the featured placement application on our For Rental Companies
+            page. It collects and stores those submissions, and we use it to manage contact
+            information and follow up;
+          </li>
+          <li>Vercel, which hosts this website.</li>
+        </ul>
         <p>
           We may also share information if required by law, to protect our rights or the safety
           of others, or as part of a business transfer such as a merger or acquisition.
@@ -112,6 +174,7 @@ export default function PrivacyPage() {
           of transmission over the internet or electronic storage is completely secure, and we
           cannot guarantee absolute security. We keep submitted information only as long as
           reasonably needed for the purposes described in this policy or as required by law.
+          Providers that receive a rental inquiry keep their own records of it.
         </p>
       </section>
 
@@ -125,11 +188,26 @@ export default function PrivacyPage() {
       </section>
 
       <section>
-        <h2>Your choices</h2>
+        <h2>Marketing messages and opting out</h2>
         <p>
-          You can ask us to access, correct or delete information you have submitted by
-          contacting us. Depending on where you live, you may have additional rights under
-          applicable law.
+          If we send you marketing emails, you can unsubscribe using the link in the message or by
+          emailing us. If you agreed to receive text messages from us, you can reply STOP to any
+          message to opt out. We may still contact you about an inquiry or application you
+          submitted. To stop messages from a rental provider, contact that provider.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your privacy rights</h2>
+        <p>
+          You can ask us to access, correct or delete the personal information you have submitted
+          by emailing <PrivacyEmail />. Depending on where you live, you may have additional rights
+          under applicable law, such as opting out of certain uses or sharing of your information.
+        </p>
+        <p>
+          We may need to confirm your identity before acting on a request. Some requests may be
+          limited by law, and we may keep information we need for legal, security or
+          record-keeping reasons.
         </p>
       </section>
 
@@ -145,8 +223,7 @@ export default function PrivacyPage() {
       <section>
         <h2>Contact us</h2>
         <p>
-          Questions about this policy or your information? Reach us through our{" "}
-          <Link href="/contact">contact page</Link>.
+          For questions about this policy, or to make a privacy request, email <PrivacyEmail />.
         </p>
       </section>
     </LegalPage>
