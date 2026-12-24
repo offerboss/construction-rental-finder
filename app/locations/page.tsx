@@ -118,10 +118,11 @@ export default function LocationsHubPage() {
       </section>
 
       <CtaBanner
-        title="Browse Every Equipment Category"
-        text="Compare excavators, loaders, lifts, forklifts, generators and more."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        title="Need Help Finding Equipment?"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="locations_hub_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );

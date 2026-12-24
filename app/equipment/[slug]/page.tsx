@@ -7,6 +7,7 @@ import CategoryCard from "../../components/CategoryCard";
 import CtaBanner from "../../components/CtaBanner";
 import FaqSection from "../../components/FaqSection";
 import LocationCard from "../../components/LocationCard";
+import RentalInquiryPrompt from "../../components/RentalInquiryPrompt";
 import SectionHeading from "../../components/SectionHeading";
 import { equipmentCategories, getCategories, getCategory } from "../../lib/categories";
 import { categoryContent, rentalDurationConsideration } from "../../lib/category-content";
@@ -159,6 +160,10 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
               </Link>
             </p>
           )}
+          <RentalInquiryPrompt
+            placement="equipment_page_cta"
+            text={`Need ${category.name.toLowerCase()} for a project? Send one request with your jobsite and dates.`}
+          />
         </div>
       </section>
 
@@ -226,9 +231,10 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
 
       <CtaBanner
         title={`Find ${category.singular} Rentals Near You`}
-        text="Choose your state and city to find local rental options for your project."
-        buttonLabel="Browse Locations"
-        buttonHref="/locations"
+        text="Tell us the jobsite and your dates to request rental options, or choose your state to browse local companies."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="equipment_page_cta"
+        secondary={{ label: "Browse locations", href: "/locations" }}
       />
     </>
   );

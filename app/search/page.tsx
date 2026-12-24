@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight, MapPin, Search, Wrench } from "lucide-react";
 import Link from "next/link";
 import PageHeader from "../components/PageHeader";
+import RentalInquiryPrompt from "../components/RentalInquiryPrompt";
 import SectionHeading from "../components/SectionHeading";
 import { equipmentCategories } from "../lib/categories";
 import { allCities, getState, states } from "../lib/locations";
@@ -147,6 +148,11 @@ export default async function SearchPage({ searchParams }: PageProps<"/search">)
               <ArrowRight aria-hidden className="size-6 shrink-0 text-yellow transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
+
+          <RentalInquiryPrompt
+            placement="search_page_cta"
+            text="Can't find what you need? Tell us the equipment, the jobsite and your dates."
+          />
 
           <p className="mt-8 flex items-center gap-2 text-sm text-steel">
             <Search aria-hidden className="size-4" />

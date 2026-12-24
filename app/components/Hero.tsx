@@ -1,4 +1,5 @@
 import {
+  ArrowRight,
   HardHat,
   LayoutGrid,
   MapPin,
@@ -8,6 +9,8 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import heroImage from "@/public/images/construction rental finder hero image.png";
+import { primaryCta } from "../lib/navigation";
+import RentalInquiryLink from "./RentalInquiryLink";
 
 const trustItems = [
   { label: "Local Rental Providers", icon: MapPin },
@@ -55,6 +58,13 @@ export default function Hero() {
             generators and more. Compare options, get in touch, and keep your
             project moving.
           </p>
+          <RentalInquiryLink
+            placement="homepage_primary_cta"
+            className="mt-7 inline-flex items-center gap-2 rounded-sm bg-yellow px-8 py-4 font-heading text-lg font-bold text-navy transition-colors hover:bg-yellow-dark"
+          >
+            {primaryCta.label}
+            <ArrowRight aria-hidden className="size-5" />
+          </RentalInquiryLink>
         </div>
 
         <form
@@ -102,10 +112,10 @@ export default function Hero() {
           </div>
           <button
             type="submit"
-            className="inline-flex h-13 items-center justify-center gap-2 rounded-sm bg-yellow px-7 sm:col-span-2 lg:col-span-1 font-heading text-base font-bold text-navy transition-colors hover:bg-yellow-dark focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:outline-none"
+            className="inline-flex h-13 items-center justify-center gap-2 rounded-sm bg-navy px-7 sm:col-span-2 lg:col-span-1 font-heading text-base font-bold text-white transition-colors hover:bg-navy-deep focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:outline-none"
           >
             <Search aria-hidden className="size-5" />
-            Find Rentals
+            Search
           </button>
         </form>
 

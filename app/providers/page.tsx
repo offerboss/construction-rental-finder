@@ -2,6 +2,7 @@ import { ArrowRight, Info } from "lucide-react";
 import Link from "next/link";
 import CtaBanner from "../components/CtaBanner";
 import PageHeader from "../components/PageHeader";
+import RentalInquiryPrompt from "../components/RentalInquiryPrompt";
 import SectionHeading from "../components/SectionHeading";
 import RegionAccordions from "../components/providers/RegionAccordions";
 import { equipmentCategories } from "../lib/categories";
@@ -73,6 +74,10 @@ export default function ProvidersPage() {
             Listings are compiled from public business information. Confirm equipment availability,
             rates, delivery and operator requirements directly with each company.
           </p>
+          <RentalInquiryPrompt
+            placement="directory_general_cta"
+            text="Would you rather not call around? Send one request with your equipment, jobsite and dates."
+          />
         </div>
       </section>
 

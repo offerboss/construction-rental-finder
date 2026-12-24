@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { primaryCta, primaryNav } from "../lib/navigation";
 import Logo from "./Logo";
+import RentalInquiryLink from "./RentalInquiryLink";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -41,12 +42,12 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link
-            href={primaryCta.href}
+          <RentalInquiryLink
+            placement="header_cta"
             className="hidden rounded-sm bg-yellow px-5 py-2.5 font-heading text-sm font-bold text-navy transition-colors hover:bg-yellow-dark sm:inline-flex"
           >
             {primaryCta.label}
-          </Link>
+          </RentalInquiryLink>
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
@@ -79,13 +80,13 @@ export default function Header() {
             </li>
           ))}
           <li className="pt-4 pb-2">
-            <Link
-              href={primaryCta.href}
+            <RentalInquiryLink
+              placement="header_cta"
               onClick={closeMenu}
               className="flex justify-center rounded-sm bg-yellow px-5 py-3 font-heading font-bold text-navy hover:bg-yellow-dark"
             >
               {primaryCta.label}
-            </Link>
+            </RentalInquiryLink>
           </li>
         </ul>
       </nav>

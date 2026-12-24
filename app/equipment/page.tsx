@@ -64,9 +64,10 @@ export default function EquipmentHubPage() {
 
       <CtaBanner
         title="Ready to Find Equipment Near Your Jobsite?"
-        text="Browse our launch markets in Colorado, Arizona, Texas, Wyoming and Utah to find local rental options."
-        buttonLabel="Browse Locations"
-        buttonHref="/locations"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="equipment_hub_cta"
+        secondary={{ label: "Browse locations", href: "/locations" }}
       />
     </>
   );

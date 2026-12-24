@@ -18,6 +18,7 @@ export default function PrivacyPage() {
         { name: "Home", href: "/" },
         { name: "Privacy", href: "/privacy" },
       ]}
+      lastUpdated="December 24, 2026"
       intro="This policy explains what information Construction Rental Finder collects, how we use it and the choices you have."
     >
       <section>
@@ -33,6 +34,7 @@ export default function PrivacyPage() {
         <h2>Information you choose to submit</h2>
         <p>We collect information you provide directly, such as when you:</p>
         <ul>
+          <li>request rental options (the equipment you need, jobsite location, dates, any project notes, and your name, email address and phone number);</li>
           <li>send us a message through our contact form (name, email address, subject and message);</li>
           <li>apply for featured placement as a rental company or jobsite service provider (company and contact details, service area, service categories and any other information the form requests);</li>
           <li>enter an equipment type or location into the site search.</li>
@@ -45,6 +47,7 @@ export default function PrivacyPage() {
         <p>We use the information you submit to:</p>
         <ul>
           <li>respond to your questions and requests;</li>
+          <li>help match rental requests with rental providers, which may include sharing your request and contact details with relevant providers so they can contact you;</li>
           <li>review applications from rental companies and follow up about directory listings;</li>
           <li>operate, maintain and improve the directory;</li>
           <li>protect the site against spam, fraud and misuse.</li>
@@ -59,6 +62,11 @@ export default function PrivacyPage() {
           standard technical information when you visit, such as your IP address, browser type,
           device information, pages visited and the date and time of your visit. This is used to
           deliver the site, keep it secure and troubleshoot problems.
+        </p>
+        <p>
+          When you follow a link to our rental request form, your browser stores which page and
+          link you came from. If you submit the form, that is included with your request so we
+          know which parts of the site are useful.
         </p>
         <p>
           We may use analytics tools or cookies in the future to understand how visitors use the
@@ -76,10 +84,11 @@ export default function PrivacyPage() {
           behalf only as needed to provide their services to us.
         </p>
         <p>
-          The featured placement application on our For Rental Companies page is provided by a
-          third-party form and customer relationship management service. Information you submit
-          there is collected and stored by that service on our behalf, and the embedded form may
-          use cookies needed for it to function.
+          The rental request form on our Find Rentals page and the featured placement application
+          on our For Rental Companies page are provided by a third-party form and customer
+          relationship management service. Information you submit there is collected and stored by
+          that service on our behalf, and the embedded forms may use cookies needed for them to
+          function.
         </p>
         <p>
           We may also share information if required by law, to protect our rights or the safety

@@ -6,6 +6,7 @@ import CtaBanner from "../../components/CtaBanner";
 import FaqSection from "../../components/FaqSection";
 import PageHeader from "../../components/PageHeader";
 import SectionHeading from "../../components/SectionHeading";
+import RentalInquiryPrompt from "../../components/RentalInquiryPrompt";
 import RegionCards from "../../components/RegionCards";
 import RegionAccordions from "../../components/providers/RegionAccordions";
 import { getCategories } from "../../lib/categories";
@@ -172,6 +173,10 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
           <div className="mt-8">
             <RegionAccordions stateSlug={directoryState} />
           </div>
+          <RentalInquiryPrompt
+            placement="directory_general_cta"
+            text={`Would you rather not call around? Send one request for your ${state.name} project.`}
+          />
         </div>
       </section>
 
@@ -179,9 +184,10 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
 
       <CtaBanner
         title={`Find Construction Equipment Rentals in ${state.name}`}
-        text="Start with the equipment you need, then connect with local providers."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="state_page_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );

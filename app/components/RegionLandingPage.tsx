@@ -9,6 +9,7 @@ import CtaBanner from "./CtaBanner";
 import FaqSection from "./FaqSection";
 import PageHeader from "./PageHeader";
 import RegionCards from "./RegionCards";
+import RentalInquiryPrompt from "./RentalInquiryPrompt";
 import SectionHeading from "./SectionHeading";
 import ProviderListing from "./providers/ProviderListing";
 
@@ -84,6 +85,12 @@ export default function RegionLandingPage({ page, state }: { page: RegionPage; s
               </ul>
             </div>
           )}
+
+          <RentalInquiryPrompt
+            placement="directory_general_cta"
+            text={`Would you rather not call around? Send one request for your project in ${name}.`}
+            className="mt-8"
+          />
         </div>
       </section>
 
@@ -162,9 +169,10 @@ export default function RegionLandingPage({ page, state }: { page: RegionPage; s
 
       <CtaBanner
         title={`Find Construction Equipment Rentals in ${name}`}
-        text="Browse equipment categories to find the right machine for your project."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="region_page_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );

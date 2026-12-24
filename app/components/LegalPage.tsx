@@ -8,16 +8,18 @@ type LegalPageProps = {
   title: string;
   breadcrumbs: Crumb[];
   intro: string;
+  /** Set when one policy changes on its own */
+  lastUpdated?: string;
   children: React.ReactNode;
 };
 
 /** Shared layout for policy pages. Children should be <section> blocks with an <h2>. */
-export default function LegalPage({ eyebrow, title, breadcrumbs, intro, children }: LegalPageProps) {
+export default function LegalPage({ eyebrow, title, breadcrumbs, intro, lastUpdated = LEGAL_LAST_UPDATED, children }: LegalPageProps) {
   return (
     <>
       <PageHeader eyebrow={eyebrow} title={title} breadcrumbs={breadcrumbs}>
         <p>{intro}</p>
-        <p className="text-sm text-white/65">Last updated: {LEGAL_LAST_UPDATED}</p>
+        <p className="text-sm text-white/65">Last updated: {lastUpdated}</p>
       </PageHeader>
       <div className="bg-white py-12 sm:py-16">
         <div className="container-page">

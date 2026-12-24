@@ -117,9 +117,10 @@ export default function ResourcesPage() {
 
       <CtaBanner
         title="Ready to Find Equipment?"
-        text="Browse all 12 equipment categories with rental considerations and FAQs for each."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="resources_hub_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );

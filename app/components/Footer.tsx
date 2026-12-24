@@ -1,6 +1,9 @@
 import Link from "next/link";
-import { footerNav } from "../lib/navigation";
+import { footerNav, primaryCta } from "../lib/navigation";
+import RentalInquiryLink from "./RentalInquiryLink";
 import Wordmark from "./Wordmark";
+
+const linkClass = "text-sm text-white/80 transition-colors hover:text-yellow";
 
 export default function Footer() {
   return (
@@ -21,9 +24,15 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               {group.links.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/80 transition-colors hover:text-yellow">
-                    {link.label}
-                  </Link>
+                  {link === primaryCta ? (
+                    <RentalInquiryLink placement="footer_cta" className={linkClass}>
+                      {link.label}
+                    </RentalInquiryLink>
+                  ) : (
+                    <Link href={link.href} className={linkClass}>
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

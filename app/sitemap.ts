@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { equipmentCategories } from "./lib/categories";
 import { states } from "./lib/locations";
 import { allRegionPages } from "./lib/region-pages";
+import { RENTAL_INQUIRY_PATH } from "./lib/rental-inquiry";
 import { guides } from "./lib/resources";
 import { absoluteUrl } from "./lib/site";
 
@@ -14,6 +15,7 @@ function entry(path: string, changeFrequency: Entry["changeFrequency"], priority
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("/", "weekly", 1),
+    entry(RENTAL_INQUIRY_PATH, "monthly", 0.8),
     entry("/equipment", "weekly", 0.9),
     ...equipmentCategories.map((category) => entry(`/equipment/${category.slug}`, "monthly", 0.8)),
     entry("/locations", "weekly", 0.9),

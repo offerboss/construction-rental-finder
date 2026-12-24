@@ -295,9 +295,10 @@ function RichCityPage({ city, state }: { city: City; state: State }) {
 
       <CtaBanner
         title={`Find Construction Equipment Rentals in ${city.name}`}
-        text="Browse equipment categories to find the right machine for your project."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="city_page_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );
@@ -415,9 +416,10 @@ export default async function CityPage({ params }: PageProps<"/locations/[state]
 
       <CtaBanner
         title={`Find Construction Equipment Rentals in ${city.name}`}
-        text="Browse equipment categories to find the right machine for your project."
-        buttonLabel="Browse Equipment"
-        buttonHref="/equipment"
+        text="Tell us the equipment, the jobsite and your dates, and request rental options for your project."
+        buttonLabel="Request Rental Options"
+        inquiryPlacement="city_page_cta"
+        secondary={{ label: "Browse equipment types", href: "/equipment" }}
       />
     </>
   );

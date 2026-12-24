@@ -1,3 +1,5 @@
+import { RENTAL_INQUIRY_PATH } from "./rental-inquiry";
+
 export type NavLink = {
   label: string;
   href: string;
@@ -10,10 +12,10 @@ export const primaryNav: NavLink[] = [
   { label: "For Rental Companies", href: "/for-rental-companies" },
 ];
 
-/** Primary consumer CTA in the header and mobile menu. */
+/** Primary consumer CTA in the header, mobile menu and footer. Render it with RentalInquiryLink. */
 export const primaryCta: NavLink = {
   label: "Find Rentals",
-  href: "/equipment",
+  href: RENTAL_INQUIRY_PATH,
 };
 
 /** Provider-acquisition path: featured placement application (GHL form). */
@@ -28,6 +30,7 @@ export const footerNav: { heading: string; links: NavLink[] }[] = [
   {
     heading: "Explore",
     links: [
+      primaryCta,
       { label: "Browse Equipment", href: "/equipment" },
       { label: "Locations", href: "/locations" },
       { label: "Providers", href: "/providers" },

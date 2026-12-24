@@ -1,6 +1,7 @@
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { getCityPageProviders } from "../../lib/provider-directory";
+import RentalInquiryPrompt from "../RentalInquiryPrompt";
 import SectionHeading from "../SectionHeading";
 import ProviderListing from "./ProviderListing";
 
@@ -80,6 +81,11 @@ export default function CityProviderSection({ stateSlug, citySlug, cityName }: C
             </ul>
           </>
         )}
+
+        <RentalInquiryPrompt
+          placement="directory_general_cta"
+          text={`Would you rather not call around? Send one request for your project in ${cityName}.`}
+        />
 
         <Link
           href={directoryHref}

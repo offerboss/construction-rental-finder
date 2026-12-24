@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import PageHeader from "../components/PageHeader";
+import RentalInquiryLink from "../components/RentalInquiryLink";
 import SectionHeading from "../components/SectionHeading";
 import ContactForm from "../components/forms/ContactForm";
 import { pageMetadata } from "../lib/seo";
@@ -11,6 +12,8 @@ export const metadata = pageMetadata({
     "Get in touch with Construction Rental Finder with questions about the directory, listing your rental business, or feedback on the site.",
   path: "/contact",
 });
+
+const shortcutLink = "mt-3 inline-flex items-center gap-2 font-heading text-sm font-bold text-navy hover:underline";
 
 const shortcuts = [
   { title: "Rental companies", text: "Interested in featured placement for your company?", href: "/for-rental-companies", cta: "Get Featured on Construction Rental Finder" },
@@ -43,12 +46,20 @@ export default function ContactPage() {
                 <li key={item.title} className="rounded-md border border-navy/10 bg-white p-5">
                   <h3 className="font-heading font-bold text-navy">{item.title}</h3>
                   <p className="mt-1 text-ink/75">{item.text}</p>
-                  <Link href={item.href} className="mt-3 inline-flex items-center gap-2 font-heading text-sm font-bold text-navy hover:underline">
+                  <Link href={item.href} className={shortcutLink}>
                     {item.cta}
                     <ArrowRight aria-hidden className="size-4" />
                   </Link>
                 </li>
               ))}
+              <li className="rounded-md border border-navy/10 bg-white p-5">
+                <h3 className="font-heading font-bold text-navy">Need rental options?</h3>
+                <p className="mt-1 text-ink/75">Tell us the equipment, the jobsite and your dates.</p>
+                <RentalInquiryLink placement="contact_page_cta" className={shortcutLink}>
+                  Request Rental Options
+                  <ArrowRight aria-hidden className="size-4" />
+                </RentalInquiryLink>
+              </li>
             </ul>
           </div>
           <ContactForm />
