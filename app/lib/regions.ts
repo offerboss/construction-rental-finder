@@ -154,6 +154,11 @@ export const cityPageRegions: Record<string, RegionSlug> = {
   "texas/murphy": "dfw-metro",
   "texas/ennis": "dfw-metro",
   "texas/seagoville": "dfw-metro",
+  "texas/saginaw": "dfw-metro",
+  "texas/terrell": "dfw-metro",
+  "texas/anna": "dfw-metro",
+  "texas/highland-village": "dfw-metro",
+  "texas/red-oak": "dfw-metro",
 };
 
 export function getRegion(slug: string) {
