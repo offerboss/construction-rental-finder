@@ -8,6 +8,7 @@ export type NavLink = {
 export const primaryNav: NavLink[] = [
   { label: "Browse Equipment", href: "/equipment" },
   { label: "Locations", href: "/locations" },
+  { label: "Providers", href: "/providers" },
   { label: "Resources", href: "/resources" },
   { label: "For Rental Companies", href: "/for-rental-companies" },
 ];

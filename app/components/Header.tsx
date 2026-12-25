@@ -2,12 +2,20 @@
 
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { primaryCta, primaryNav } from "../lib/navigation";
 import Logo from "./Logo";
 import RentalInquiryLink from "./RentalInquiryLink";
 
+/** "page" on the section's own page, true on pages beneath it (e.g. /locations/utah). */
+function currentState(pathname: string, href: string): "page" | true | undefined {
+  if (pathname === href) return "page";
+  return pathname.startsWith(`${href}/`) ? true : undefined;
+}
+
 export default function Header() {
+  const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -27,12 +35,13 @@ export default function Header() {
         <Logo className="w-[128px] sm:w-[148px] lg:w-[160px]" />
 
         <nav aria-label="Primary" className="hidden lg:block">
-          <ul className="flex items-center gap-8">
+          <ul className="flex items-center gap-6 xl:gap-8">
             {primaryNav.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-[0.95rem] font-semibold text-ink decoration-yellow decoration-2 underline-offset-8 transition-colors hover:text-navy hover:underline"
+                  aria-current={currentState(pathname, link.href)}
+                  className="text-[0.95rem] font-semibold whitespace-nowrap text-ink decoration-yellow decoration-2 underline-offset-8 transition-colors hover:text-navy hover:underline aria-[current]:text-navy aria-[current]:underline"
                 >
                   {link.label}
                 </Link>
@@ -73,7 +82,8 @@ export default function Header() {
               <Link
                 href={link.href}
                 onClick={closeMenu}
-                className="block border-b border-navy/10 py-3.5 font-semibold text-navy hover:bg-sand"
+                aria-current={currentState(pathname, link.href)}
+                className="block border-b border-navy/10 py-3.5 font-semibold text-navy decoration-yellow decoration-2 underline-offset-8 hover:bg-sand aria-[current]:underline"
               >
                 {link.label}
               </Link>

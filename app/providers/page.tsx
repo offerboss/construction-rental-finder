@@ -12,13 +12,7 @@ import { groupProvidersByRegion, providerCountByState, providers } from "../lib/
 import type { StateSlug } from "../lib/regions";
 import { pageMetadata } from "../lib/seo";
 
-export const metadata = pageMetadata({
-  title: "Construction Equipment Rental Providers",
-  description: `Browse ${providers.length} construction equipment rental companies in Arizona, Colorado, Texas, Wyoming and Utah by region, with phone numbers, websites and the equipment each company rents.`,
-  path: "/providers",
-});
-
-const directoryStates = states.map((state) => {
+const directoryStates = [...states].sort((a, b) => a.name.localeCompare(b.name)).map((state) => {
   const stateSlug = state.slug as StateSlug;
   return {
     state,
@@ -28,34 +22,41 @@ const directoryStates = states.map((state) => {
   };
 });
 
+const stateNames = new Intl.ListFormat("en-US", { type: "conjunction" }).format(
+  directoryStates.map(({ state }) => state.name),
+);
+
+export const metadata = pageMetadata({
+  title: "Construction Equipment Rental Providers by State",
+  description: `Browse ${providers.length} construction equipment rental companies by state in ${stateNames}, with phone numbers, websites and equipment categories.`,
+  path: "/providers",
+});
+
 export default function ProvidersPage() {
   return (
     <>
       <PageHeader
         eyebrow="Provider Directory"
-        title="Construction Equipment Rental Providers"
+        title="Browse Construction Equipment Rental Providers"
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "Providers", href: "/providers" },
         ]}
       >
         <p>
-          Browse {providers.length} construction equipment rental companies across Arizona, Colorado,
-          Texas, Wyoming and Utah, organized by region. Each listing shows the company&apos;s location, phone
-          number, website and the equipment categories it rents.
+          Find construction equipment rental companies by state. Choose your location to explore
+          available providers, equipment categories, and contact information.
         </p>
       </PageHeader>
 
       <section aria-labelledby="states-nav-heading" className="bg-sand py-10 sm:py-12">
         <div className="container-page">
-          <h2 id="states-nav-heading" className="font-heading text-sm font-bold tracking-wide text-navy uppercase">
-            Browse by state
-          </h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <SectionHeading id="states-nav-heading" eyebrow="Browse by State" title="Choose Your State" />
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {directoryStates.map(({ state, total, regionCount }) => (
               <li key={state.slug}>
-                <a
-                  href={`#${state.slug}`}
+                <Link
+                  href={`/locations/${state.slug}`}
                   className="group flex h-full items-center justify-between gap-4 rounded-md border border-navy/10 bg-white px-5 py-4 shadow-sm transition hover:border-navy/25 hover:shadow-md"
                 >
                   <span>
@@ -64,8 +65,8 @@ export default function ProvidersPage() {
                       {total} companies · {regionCount} regions
                     </span>
                   </span>
-                  <ArrowRight aria-hidden className="size-5 shrink-0 rotate-90 text-steel transition group-hover:text-navy" />
-                </a>
+                  <ArrowRight aria-hidden className="size-5 shrink-0 text-steel transition group-hover:translate-x-0.5 group-hover:text-navy" />
+                </Link>
               </li>
             ))}
           </ul>
