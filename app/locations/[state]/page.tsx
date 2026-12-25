@@ -149,7 +149,7 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
       </section>
       )}
 
-      <section aria-labelledby="state-providers-heading" className="bg-sand py-14 sm:py-16 lg:py-20">
+      <section id="providers" aria-labelledby="state-providers-heading" className="scroll-mt-18 bg-sand sm:scroll-mt-20 py-14 sm:py-16 lg:py-20">
         <div className="container-page">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading

@@ -56,7 +56,7 @@ export default function ProvidersPage() {
             {directoryStates.map(({ state, total, regionCount }) => (
               <li key={state.slug}>
                 <Link
-                  href={`/locations/${state.slug}`}
+                  href={`/locations/${state.slug}#providers`}
                   className="group flex h-full items-center justify-between gap-4 rounded-md border border-navy/10 bg-white px-5 py-4 shadow-sm transition hover:border-navy/25 hover:shadow-md"
                 >
                   <span>

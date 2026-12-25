@@ -1,7 +1,7 @@
 import LegalPage from "../components/LegalPage";
 import { pageMetadata } from "../lib/seo";
 
-/** Published on the privacy page of Rental Growth Systems, the network this site belongs to. */
+/** Privacy contact for Rental Growth Systems, LLC, which operates this site. */
 const PRIVACY_EMAIL = "adam@rentalgrowthsystems.com";
 
 function PrivacyEmail() {
@@ -32,7 +32,7 @@ export default function PrivacyPage() {
         <p>
           Construction Rental Finder (&ldquo;we,&rdquo; &ldquo;us&rdquo; or &ldquo;our&rdquo;) is an online directory and
           referral service that helps connect people with construction equipment rental providers.
-          We are part of the Rental Growth Systems network. We are not the company that supplies
+          It is operated by Rental Growth Systems, LLC. We are not the company that supplies
           the equipment: rentals are arranged directly between you and the provider. This policy
           applies to this website and the forms on it.
         </p>
