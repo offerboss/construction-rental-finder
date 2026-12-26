@@ -51,3 +51,4 @@ next-env.d.ts
 /data/atlas-import/**/pkg_*/
 # research exports delivered without a package folder
 /data/atlas-import/**/CRF_*.csv
+/data/atlas-import/**/CRF_*_Launch_*/

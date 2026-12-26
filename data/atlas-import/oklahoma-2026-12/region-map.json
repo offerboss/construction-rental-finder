@@ -1,0 +1,67 @@
+{
+  "_about": "Oklahoma town -> directory region slug (see app/lib/regions.ts). Covers every yard town and every published service town, or the import fails. This grouping is a proposal for owner review.",
+  "OK": {
+    "Oklahoma City": "oklahoma-city-metro",
+    "Guthrie": "oklahoma-city-metro",
+    "Nicoma Park": "oklahoma-city-metro",
+    "Norman": "oklahoma-city-metro",
+    "Newalla": "oklahoma-city-metro",
+    "Edmond": "oklahoma-city-metro",
+    "Chickasha": "oklahoma-city-metro",
+    "Tulsa": "tulsa-northeast-oklahoma",
+    "Owasso": "tulsa-northeast-oklahoma",
+    "Broken Arrow": "tulsa-northeast-oklahoma",
+    "Bixby": "tulsa-northeast-oklahoma",
+    "Catoosa": "tulsa-northeast-oklahoma",
+    "Claremore": "tulsa-northeast-oklahoma",
+    "Grove": "tulsa-northeast-oklahoma",
+    "Muskogee": "tulsa-northeast-oklahoma",
+    "Sand Springs": "tulsa-northeast-oklahoma",
+    "Sapulpa": "tulsa-northeast-oklahoma",
+    "Tahlequah": "tulsa-northeast-oklahoma",
+    "Lawton": "southern-oklahoma",
+    "Altus": "southern-oklahoma",
+    "Duncan": "southern-oklahoma",
+    "Durant": "southern-oklahoma",
+    "Broken Bow": "southern-oklahoma",
+    "Idabel": "southern-oklahoma",
+    "Anadarko": "southern-oklahoma"
+  },
+  "_decisions": [
+    {
+      "cities": [
+        "Chickasha"
+      ],
+      "region": "oklahoma-city-metro",
+      "basis": "Grady County is part of the Oklahoma City metropolitan area. Documented service town only; no listed company is based there."
+    },
+    {
+      "cities": [
+        "Grove",
+        "Muskogee",
+        "Tahlequah"
+      ],
+      "region": "tulsa-northeast-oklahoma",
+      "basis": "Outside the Tulsa metropolitan area but in northeast Oklahoma, which the region name covers."
+    },
+    {
+      "cities": [
+        "Altus",
+        "Lawton",
+        "Duncan",
+        "Durant",
+        "Broken Bow",
+        "Idabel"
+      ],
+      "region": "southern-oklahoma",
+      "basis": "Three separate clusters across the south of the state. Six listings meets the four a region page needs, and the page describes the clusters separately."
+    },
+    {
+      "cities": [
+        "Anadarko"
+      ],
+      "region": "southern-oklahoma",
+      "basis": "Southwest Oklahoma, nearest the Lawton cluster. Documented service town only."
+    }
+  ]
+}

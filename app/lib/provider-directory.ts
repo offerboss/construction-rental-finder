@@ -1,5 +1,6 @@
 import type { CategorySlug } from "./categories";
 import { providerData } from "./provider-data.generated";
+import { oklahomaProviderData } from "./provider-data-oklahoma.generated";
 import { utahProviderData } from "./provider-data-utah.generated";
 import { wyomingProviderData } from "./provider-data-wyoming.generated";
 import { cityPageRegions, getRegion, getRegionsByState, type RegionSlug, type StateSlug } from "./regions";
@@ -18,7 +19,7 @@ export type Provider = {
   street?: string;
   city: string;
   stateSlug: StateSlug;
-  stateCode: "AZ" | "CO" | "TX" | "WY" | "UT";
+  stateCode: "AZ" | "CO" | "TX" | "WY" | "UT" | "OK";
   zip?: string;
   /** Hand-reviewed description; only present when it adds information beyond the listing fields */
   description?: string;
@@ -35,7 +36,7 @@ export type Provider = {
   serviceTowns?: { town: string; regionSlug: RegionSlug }[];
 };
 
-export const providers: Provider[] = [...providerData, ...wyomingProviderData, ...utahProviderData];
+export const providers: Provider[] = [...providerData, ...wyomingProviderData, ...utahProviderData, ...oklahomaProviderData];
 
 export type ProviderFilter = {
   state?: StateSlug;

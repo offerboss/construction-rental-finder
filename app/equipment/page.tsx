@@ -52,7 +52,7 @@ export default function EquipmentHubPage() {
       <section aria-labelledby="equipment-locations-heading" className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page">
           <SectionHeading id="equipment-locations-heading" eyebrow="Browse by Location" title="Find Equipment Where You Need It" />
-          <ul className="mt-10 grid gap-5 lg:grid-cols-3 xl:grid-cols-5">
+          <ul className="mt-10 grid gap-5 lg:grid-cols-3">
             {states.map((state) => (
               <li key={state.slug}>
                 <LocationCard state={state} />

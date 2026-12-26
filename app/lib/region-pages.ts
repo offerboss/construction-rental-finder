@@ -228,6 +228,81 @@ const regionPageContent: RegionPage[] = [
       answer: "Often, but ask first. The two areas meet at the Point of the Mountain on I-15, so jobs in Lehi may be in range for both. Compare the delivery charge and response time for repairs with a Utah County yard.",
     },
   },
+  {
+    slug: "oklahoma-city-metro",
+    stateSlug: "oklahoma",
+    shortDescription: "Oklahoma City, Edmond, Norman, Guthrie and the east side of the metro.",
+    metaDescription:
+      "Compare construction equipment rental companies in the Oklahoma City metro, including Edmond, Norman, Guthrie and Nicoma Park, by town and equipment type.",
+    intro: [
+      "The Oklahoma City metro has the largest group of Oklahoma rental companies in our directory, and most of them are in Oklahoma City itself.",
+      "The mix runs from national branches to dealers and family-owned yards. Use the equipment lists below to narrow it down before you call.",
+    ],
+    context: [
+      "Several Oklahoma City branches list every category in our directory, which helps when one job needs earthmoving, lifts and power. Other companies focus on one line, such as forklifts and lifts, trenchers or compact machines.",
+      "Outside the city, Edmond, Norman, Guthrie, Nicoma Park and Newalla have local options. If your site is at the edge of the metro, get a price from the nearest yard and from a larger Oklahoma City branch, with delivery included in both.",
+    ],
+    considerations: [
+      { title: "Clay after rain", text: "Red clay sites can turn slick quickly. Ask about tracked machines and ground mats, and plan where a delivery truck can turn around without sinking." },
+      { title: "Wind and lifts", text: "Open sites here can be windy. Every boom and scissor lift has a maximum wind speed, and some are rated for indoor use only, so ask for the rating when you book." },
+      { title: "A spread-out metro", text: "Guthrie and Norman are about 50 miles apart, with Oklahoma City between them. Give the exact site address so delivery is quoted correctly." },
+    ],
+    spotlight: "wheel-loader-rental",
+    localFaq: {
+      question: "Should I rent in Oklahoma City for a job in Norman, Edmond or Guthrie?",
+      answer: "Compare both. Each of those cities has at least one listed company, and a shorter haul can cost less. Oklahoma City has more companies and more machine types, so it may be the better source for large equipment or a multi-machine order.",
+    },
+  },
+  {
+    slug: "tulsa-northeast-oklahoma",
+    stateSlug: "oklahoma",
+    shortDescription: "Tulsa and its suburbs, plus Muskogee, Tahlequah, Claremore and Grove.",
+    metaDescription:
+      "Find construction equipment rentals in Tulsa and Northeast Oklahoma. Compare companies in Owasso, Broken Arrow, Muskogee, Tahlequah and Grove by equipment.",
+    intro: [
+      "Tulsa and the cities around it have most of this region's listed rental companies. Muskogee, Tahlequah and Grove each have a local option farther out.",
+      "Many of these are independent rental yards, and their equipment lists differ. Check the categories below before you call.",
+    ],
+    context: [
+      "Around Tulsa, companies in Broken Arrow, Bixby, Owasso, Catoosa, Claremore, Sand Springs and Sapulpa are close enough to compare for most metro jobs. Let the machine and total price decide, then use distance as the tie-breaker.",
+      "Muskogee, Tahlequah and Grove are separate markets. The listed company in each one carries a broad range of equipment, so start there for local work and look to Tulsa when you need a larger machine or a second quote.",
+    ],
+    considerations: [
+      { title: "Rock near the surface", text: "Some sites in this part of the state have shallow rock. If you plan to trench or dig footings, ask about rock teeth, a breaker or a larger machine." },
+      { title: "Hills and lake lots", text: "Sloped and wooded lots are common toward Tahlequah and Grand Lake. Share the grade and access width, and ask for the machine's slope limits." },
+      { title: "Delivery limits", text: "Some independent yards rent only within a set distance. Confirm that your address is covered before you plan around a machine." },
+    ],
+    spotlight: "forklift-rental",
+    localFaq: {
+      question: "Can I rent from a Tulsa company for a job in Muskogee, Tahlequah or Grove?",
+      answer: "Possibly, but check the local company first. Each of those cities has a listed rental company with a wide equipment list. If you also want a Tulsa quote, ask whether the company delivers to your address and include that charge in the comparison.",
+    },
+  },
+  {
+    slug: "southern-oklahoma",
+    stateSlug: "oklahoma",
+    shortDescription: "Three separate markets: Lawton, Duncan and Altus; Durant; and Idabel and Broken Bow.",
+    metaDescription:
+      "Compare construction equipment rental companies in Southern Oklahoma. See who rents what in Lawton, Duncan, Altus, Durant, Idabel and Broken Bow.",
+    intro: [
+      "Southern Oklahoma is three separate rental markets: Lawton, Duncan and Altus in the southwest, Durant near the Texas line, and Idabel and Broken Bow in the southeast corner.",
+      "Each town has one listed company. Start with the group nearest your site, because the far ends of this region are more than 200 miles apart.",
+    ],
+    context: [
+      "In the southwest, Lawton, Duncan and Altus give you three companies to compare. Their lists differ: the Lawton and Altus companies rent earthmoving equipment, while the Duncan company lists generators, telehandlers and boom lifts.",
+      "Durant has one listed company, focused on earthmoving and trenching. Idabel and Broken Bow are close together, so compare both for work in McCurtain County. The Idabel company lists the wider range, including lifts and forklifts.",
+    ],
+    considerations: [
+      { title: "One yard per town", text: "With a single listed company in each town, a machine may already be out. Reserve early and ask what happens if it comes back late from another job." },
+      { title: "Timber and hills", text: "Sites around Broken Bow can be steep, wooded and wet. Ask about tracked machines, and check that a delivery truck can reach the site and turn around." },
+      { title: "Across the state line", text: "Durant is close to North Texas, so a Texas branch may be within reach. Ask whether it delivers into Oklahoma and what the trip adds to the price." },
+    ],
+    spotlight: "boom-lift-rental",
+    localFaq: {
+      question: "Where can I rent equipment for a job in Ardmore, Ada or McAlester?",
+      answer: "We don't list a company in those cities yet. Ask the companies in Duncan, Durant or the Oklahoma City metro whether they deliver to your address, and compare the full cost with delivery included.",
+    },
+  },
 ];
 
 export function getRegionPages(stateSlug: string) {

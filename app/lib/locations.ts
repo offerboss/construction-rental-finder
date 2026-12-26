@@ -360,6 +360,34 @@ export const states: State[] = [
       { question: "Who do I call before digging in Utah?", answer: "Call 811 or submit a request through Blue Stakes of Utah before you dig, and wait for utilities to be marked. This applies to small rental machines such as trenchers and mini excavators too." },
     ],
   },
+  {
+    name: "Oklahoma",
+    abbreviation: "OK",
+    slug: "oklahoma",
+    // Neutral brand photo until an Oklahoma state image is supplied.
+    image: "/images/resources/what-size-excavator-do-i-need.webp",
+    imageAlt: "Three excavators, from mini to full-size, lined up on a graded dirt site with homes in the distance",
+    description:
+      "From Oklahoma City and Tulsa to Lawton, Durant and Idabel, compare rental companies by region and the equipment they list.",
+    intro:
+      "Find construction equipment rentals in Oklahoma, from Oklahoma City and Tulsa to Lawton, Durant and the southeast corner of the state. Compare local companies by region and the equipment they rent.",
+    overview: [
+      "Most of the Oklahoma rental companies in our directory are around Oklahoma City and Tulsa, where you can compare national branches, equipment dealers and local yards for the same machine. Smaller cities such as Muskogee, Tahlequah, Lawton and Durant usually have one listed company each.",
+      "If your job is outside the two big metros, start with the closest yard and check what it carries. When you need a machine it doesn't list, ask a metro company whether it delivers to your address and what the haul adds to the total.",
+    ],
+    terrainTip:
+      "Red clay is common in much of Oklahoma. It can be hard when dry and slick after rain, so ask about tracked machines, ground mats and padfoot rollers for clay.",
+    seasonTip:
+      "Spring brings severe storms, and wind can stop lift work in any season. Check the forecast and ask how weather delays affect your rental charges.",
+    cities: [],
+    featuredPlaces: ["Oklahoma City", "Tulsa", "Lawton"],
+    faqs: [
+      { question: "Where in Oklahoma can I rent construction equipment?", answer: "Our directory lists companies in the Oklahoma City metro, Tulsa and northeast Oklahoma, and southern Oklahoma. The Oklahoma City area has the most listings. Expand a region on this page to see each company's town, contact details and equipment categories." },
+      { question: "Do you list rental companies in Enid, Stillwater or western Oklahoma?", answer: "Not yet. Our Oklahoma listings currently cover the Oklahoma City area, the northeast and the south. For a job in Enid, Stillwater, Woodward or Elk City, ask a listed company whether it has a branch near your site or can deliver there." },
+      { question: "How does red clay affect equipment choice?", answer: "Wet clay can be slick and soft, so tracked machines often get better traction than wheeled ones. Padfoot rollers are commonly used to compact clay. Describe the soil and recent weather to the rental company before you choose a machine." },
+      { question: "Who do I call before digging in Oklahoma?", answer: "Contact OKIE811 by calling 811 before you dig, and wait for utilities to be marked. This applies to small rental machines such as trenchers and mini excavators too." },
+    ],
+  },
 ];
 
 /** Place names for state cards and metadata. */

@@ -9,7 +9,7 @@ import { pageMetadata } from "../lib/seo";
 export const metadata = pageMetadata({
   title: "Request Construction Equipment Rental Options",
   description:
-    "Tell us what construction equipment you need, where the jobsite is and when you need it. Request rental options in Arizona, Colorado, Texas, Utah and Wyoming.",
+    "Tell us what construction equipment you need, where the jobsite is and when you need it. Request rental options in Arizona, Colorado, Oklahoma, Texas, Utah and Wyoming.",
   path: RENTAL_INQUIRY_PATH,
 });
 

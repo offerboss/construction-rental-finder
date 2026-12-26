@@ -52,7 +52,7 @@ export default function ProvidersPage() {
       <section aria-labelledby="states-nav-heading" className="bg-sand py-10 sm:py-12">
         <div className="container-page">
           <SectionHeading id="states-nav-heading" eyebrow="Browse by State" title="Choose Your State" />
-          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {directoryStates.map(({ state, total, regionCount }) => (
               <li key={state.slug}>
                 <Link

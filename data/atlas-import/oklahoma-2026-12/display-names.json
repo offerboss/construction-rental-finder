@@ -1,0 +1,25 @@
+{
+  "_about": "Public display names, keyed by source record_id. Same rules as wyoming-2026-12/display-names.json: drop internal chain branch/store numbers; keep trade-name aliases. 'from' must equal the source name or the import fails.",
+  "names": {
+    "XCRF-OK-B01-026": {
+      "from": "United Rentals - Equipment & Tool Rentals (Oklahoma City 25J)",
+      "to": "United Rentals - Equipment & Tool Rentals (Oklahoma City)",
+      "rule": "branch number removed"
+    },
+    "XCRF-OK-B01-031": {
+      "from": "Sunbelt Rentals - General Equipment & Tools (Oklahoma City #575)",
+      "to": "Sunbelt Rentals - General Equipment & Tools (Oklahoma City)",
+      "rule": "branch number removed"
+    },
+    "XCRF-OK-B01-034": {
+      "from": "Herc Rentals - Oklahoma City (#9460)",
+      "to": "Herc Rentals - Oklahoma City",
+      "rule": "branch number removed"
+    },
+    "XCRF-OK-B01-038": {
+      "from": "EquipmentShare - Oklahoma City (#7672)",
+      "to": "EquipmentShare - Oklahoma City",
+      "rule": "branch number removed"
+    }
+  }
+}
