@@ -477,7 +477,7 @@ export const boomLiftGuide: Guide = {
     alt: "Telescopic boom lift and scissor lift with workers at the wall of a steel-frame building on a gravel lot",
   },
   datePublished: "2026-10-08",
-  dateModified: "2026-10-08",
+  dateModified: "2026-10-09",
   keyTakeaways: [
     "Start with the working height and horizontal distance to the actual work point, not the building height. Genie's US spec sheets define working height as platform height plus 6 feet.",
     "Choose an articulating boom to reach up and over obstacles in tight spaces, a telescopic boom for the most height and straight-line outreach, and a scissor lift when the work is directly overhead on firm, level ground.",

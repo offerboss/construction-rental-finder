@@ -3084,6 +3084,7 @@ export const tempe: CityEntry = {
 export const fortCollins: CityEntry = {
   name: "Fort Collins",
   slug: "fort-collins",
+  nearbyArea: "Cheyenne is about 45 miles north on I-25. For a job toward the state line, also compare [rental companies in Southeast Wyoming](/locations/wyoming/southeast-wyoming) and ask whether they deliver into Colorado.",
   region: "Northern Colorado",
   shortDescription: "Fort Collins is a Northern Colorado city and home to Colorado State University.",
   metaDescription:
@@ -4645,6 +4646,7 @@ export const terrell: CityEntry = {
 export const anna: CityEntry = {
   name: "Anna",
   slug: "anna",
+  nearbyArea: "US-75 continues north across the Red River to Durant. For a job on the Oklahoma side, see [who rents equipment in Southern Oklahoma](/locations/oklahoma/southern-oklahoma).",
   region: "the Dallas–Fort Worth area",
   shortDescription:
     "Anna is on State Highway 5 and Farm Road 455 about eleven miles northeast of McKinney in north central Collin County.",

@@ -7,6 +7,7 @@ import CtaBanner from "../../../components/CtaBanner";
 import FaqSection from "../../../components/FaqSection";
 import PageHeader from "../../../components/PageHeader";
 import RegionLandingPage from "../../../components/RegionLandingPage";
+import RichText from "../../../components/RichText";
 import SectionHeading from "../../../components/SectionHeading";
 import CityProviderSection from "../../../components/providers/CityProviderSection";
 import { getCategories, getCategory } from "../../../lib/categories";
@@ -121,6 +122,11 @@ function NearbySection({ city, state, title }: { city: City; state: State; title
             </li>
           ))}
         </ul>
+        {city.nearbyArea && (
+          <p className="mt-6 max-w-3xl leading-relaxed text-ink/85">
+            <RichText text={city.nearbyArea} />
+          </p>
+        )}
         <Link
           href={`/locations/${state.slug}`}
           className="mt-6 inline-flex items-center gap-2 font-heading text-sm font-bold text-navy hover:underline"

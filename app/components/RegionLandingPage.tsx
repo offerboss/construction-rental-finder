@@ -10,6 +10,7 @@ import FaqSection from "./FaqSection";
 import PageHeader from "./PageHeader";
 import RegionCards from "./RegionCards";
 import RentalInquiryPrompt from "./RentalInquiryPrompt";
+import RichText from "./RichText";
 import SectionHeading from "./SectionHeading";
 import ProviderListing from "./providers/ProviderListing";
 
@@ -144,7 +145,9 @@ export default function RegionLandingPage({ page, state }: { page: RegionPage; s
             {page.considerations.map((item) => (
               <li key={item.title} className="rounded-md border border-navy/10 border-l-4 border-l-yellow bg-white p-5 shadow-sm sm:p-6">
                 <h3 className="font-heading text-lg font-bold text-navy">{item.title}</h3>
-                <p className="mt-2 leading-relaxed text-ink/80">{item.text}</p>
+                <p className="mt-2 leading-relaxed text-ink/80">
+                  <RichText text={item.text} />
+                </p>
               </li>
             ))}
           </ul>
@@ -153,7 +156,14 @@ export default function RegionLandingPage({ page, state }: { page: RegionPage; s
 
       <section aria-labelledby="other-regions-heading" className="bg-sand py-14 sm:py-16">
         <div className="container-page">
-          <SectionHeading id="other-regions-heading" eyebrow="Nearby Regions" title={`More ${state.name} Locations`} />
+          <SectionHeading id="other-regions-heading" eyebrow="Beyond This Region" title={`More ${state.name} Locations`} />
+          <div className="mt-5 max-w-3xl space-y-3 leading-relaxed text-ink/85">
+            {page.nearby.map((paragraph) => (
+              <p key={paragraph}>
+                <RichText text={paragraph} />
+              </p>
+            ))}
+          </div>
           {otherRegions.length > 0 && <RegionCards pages={otherRegions} />}
           <Link
             href={`/locations/${state.slug}`}

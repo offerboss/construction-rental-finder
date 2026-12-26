@@ -13,6 +13,8 @@ import { equipmentCategories, getCategories, getCategory } from "../../lib/categ
 import { categoryContent, rentalDurationConsideration } from "../../lib/category-content";
 import { states } from "../../lib/locations";
 import { filterProviders } from "../../lib/provider-directory";
+import { getRegionPages } from "../../lib/region-pages";
+import { getRegion } from "../../lib/regions";
 import { getGuidesForCategory } from "../../lib/resources";
 import { pageMetadata } from "../../lib/seo";
 
@@ -45,6 +47,15 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
   const related = getCategories(content.related);
   const providerCount = filterProviders({ category: category.slug }).length;
   const guides = getGuidesForCategory(category.slug);
+  // Regional pages with at least one company listing this equipment.
+  const regionalListings = states
+    .map((state) => ({
+      state,
+      regions: getRegionPages(state.slug)
+        .map((page) => ({ page, count: filterProviders({ region: page.slug, category: category.slug }).length }))
+        .filter(({ count }) => count > 0),
+    }))
+    .filter(({ regions }) => regions.length > 0);
 
   return (
     <>
@@ -151,6 +162,34 @@ export default async function CategoryPage({ params }: PageProps<"/equipment/[sl
               </li>
             ))}
           </ul>
+          {regionalListings.length > 0 && (
+            <div className="mt-10">
+              <h3 className="font-heading text-xl font-extrabold text-navy">{`Regions With Listed ${category.name}`}</h3>
+              <p className="mt-2 max-w-3xl leading-relaxed text-ink/80">
+                In these states, regional pages group companies by town. The number is how many companies there list{" "}
+                {category.name.toLowerCase()}.
+              </p>
+              <dl className="mt-5 grid gap-5 sm:grid-cols-3">
+                {regionalListings.map(({ state, regions }) => (
+                  <div key={state.slug}>
+                    <dt className="font-heading font-bold text-navy">{state.name}</dt>
+                    <dd>
+                      <ul className="mt-2 space-y-1.5">
+                        {regions.map(({ page, count }) => (
+                          <li key={page.slug}>
+                            <Link href={`/locations/${page.stateSlug}/${page.slug}`} className="font-semibold text-navy hover:underline">
+                              {getRegion(page.slug)!.name}
+                            </Link>{" "}
+                            <span className="text-sm text-steel">({count})</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
           {providerCount > 0 && (
             <p className="mt-8 leading-relaxed text-ink/80">
               {providerCount} rental companies in our directory list {category.name.toLowerCase()}.{" "}

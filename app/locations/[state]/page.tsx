@@ -7,6 +7,7 @@ import FaqSection from "../../components/FaqSection";
 import PageHeader from "../../components/PageHeader";
 import SectionHeading from "../../components/SectionHeading";
 import RentalInquiryPrompt from "../../components/RentalInquiryPrompt";
+import RichText from "../../components/RichText";
 import RegionCards from "../../components/RegionCards";
 import RegionAccordions from "../../components/providers/RegionAccordions";
 import { getCategories } from "../../lib/categories";
@@ -66,7 +67,9 @@ export default async function StatePage({ params }: PageProps<"/locations/[state
           <SectionHeading id="overview-heading" eyebrow="Overview" title={`Renting Equipment in ${state.name}`} />
           <div className="max-w-3xl space-y-5 text-lg leading-relaxed text-ink/85">
             {state.overview.map((paragraph) => (
-              <p key={paragraph.slice(0, 32)}>{paragraph}</p>
+              <p key={paragraph.slice(0, 32)}>
+                <RichText text={paragraph} />
+              </p>
             ))}
           </div>
         </div>

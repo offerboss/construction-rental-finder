@@ -114,6 +114,8 @@ export type City = {
   faqs?: Faq[];
   /** Same-state city slugs for the nearby block. Without it, the page lists every other city in the state. */
   nearbyCities?: string[];
+  /** Out-of-state area worth checking, shown with the nearby cities. Inline [label](/path) links allowed. */
+  nearbyArea?: string;
   /** 3:2 hero (1080x720 WebP) shown beside the H1 and used as the share image */
   heroImage?: { src: string; alt: string };
   /** Planned or published guides to link from this city */
@@ -130,7 +132,7 @@ export type State = {
   description: string;
   /** Page header intro */
   intro: string;
-  /** State overview paragraphs */
+  /** State overview paragraphs. Text may contain inline [label](/path) links to published pages. */
   overview: string[];
   /** Site-condition tip reused on city pages */
   terrainTip: string;
@@ -140,6 +142,8 @@ export type State = {
   cities: City[];
   /** Places named on state cards and in metadata when the state has no city pages */
   featuredPlaces?: string[];
+  /** ISO date the state page's copy or listings last changed meaningfully. Set by hand; it feeds the sitemap's lastmod. */
+  contentUpdated?: string;
   faqs: Faq[];
 };
 
@@ -170,7 +174,7 @@ export const states: State[] = [
       { name: "Denver", slug: "denver", region: "the Denver metro area", shortDescription: "Denver is Colorado's capital and largest city, at the center of the Front Range." },
       { name: "Colorado Springs", slug: "colorado-springs", region: "the Pikes Peak region", shortDescription: "Colorado Springs sits at the base of Pikes Peak along the southern Front Range." },
       fortCollins,
-      { name: "Greeley", slug: "greeley", region: "Northern Colorado", shortDescription: "Greeley is the Weld County seat, east of the Front Range in Northern Colorado." },
+      { name: "Greeley", slug: "greeley", nearbyArea: "US-85 runs north from Greeley to Cheyenne. For work in northern Weld County, [Cheyenne-area companies](/locations/wyoming/southeast-wyoming) may be worth a call too.", region: "Northern Colorado", shortDescription: "Greeley is the Weld County seat, east of the Front Range in Northern Colorado." },
       { name: "Grand Junction", slug: "grand-junction", region: "the Western Slope", shortDescription: "Grand Junction is the largest city on Colorado's Western Slope." },
     ]),
     faqs: [
@@ -308,6 +312,7 @@ export const states: State[] = [
     name: "Wyoming",
     abbreviation: "WY",
     slug: "wyoming",
+    contentUpdated: "2026-12-26",
     // Neutral brand photo until a Wyoming state image is supplied.
     image: "/images/construction rental finder hero image.png",
     imageAlt: "Yellow wheel loader on a construction site at sunset",
@@ -318,6 +323,7 @@ export const states: State[] = [
     overview: [
       "Wyoming's rental companies are spread across a large state with long distances between towns. Cheyenne has the most options in our directory, while many other towns have one or two companies, so it pays to check what each one rents before you plan around a machine.",
       "Delivery is often a bigger part of the decision here than in a large metro. Share your exact site address, road access and dates when you call, and ask about nearby companies in the same region if the first one doesn't have what you need.",
+      "The machine you need can point you to a region. [Southeast Wyoming](/locations/wyoming/southeast-wyoming) has the most companies for most equipment types. Along I-80 in [the southwest](/locations/wyoming/southwest-wyoming), excavators, skid steers and compactors are the most common listings, and every listed company in [the Casper, Douglas, Riverton and Lander area](/locations/wyoming/central-wyoming) rents skid steers and mini excavators. [Gillette, Buffalo and Sheridan](/locations/wyoming/northeast-wyoming) have shorter equipment lists, and the Jackson, Cody and Worland listings don't include trenchers, boom lifts, forklifts or generators, so ask about those early.",
     ],
     terrainTip:
       "Wyoming sites can include rocky or frozen ground, steep grades and strong wind. Ask about tracked machines, frost or rock attachments and wind limits for aerial lifts.",
@@ -336,6 +342,7 @@ export const states: State[] = [
     name: "Utah",
     abbreviation: "UT",
     slug: "utah",
+    contentUpdated: "2026-12-26",
     // Neutral brand photo until a Utah state image is supplied.
     image: "/images/resources/short-term-vs-long-term-rentals.webp",
     imageAlt: "Telehandler, boom lift and mini excavator beside a steel building frame at sunset",
@@ -346,6 +353,7 @@ export const states: State[] = [
     overview: [
       "Most of the Utah rental companies in our directory sit along I-15 on the Wasatch Front. The Salt Lake City area has the largest group, with smaller groups around Ogden and in Utah County. Logan, Park City and Heber City are separate markets reached through canyons.",
       "That layout makes the yard's location worth checking. A company 20 miles away on I-15 may be easier to work with than one on the far side of a canyon, so share your exact site address and ask how delivery is priced before you compare daily rates.",
+      "What you need can also decide where to look. The [Salt Lake City metro](/locations/utah/salt-lake-city-metro) has the most companies for every equipment type. [Utah County](/locations/utah/provo-utah-county) is well covered for skid steers, forklifts and telehandlers, while [the Ogden area](/locations/utah/ogden-metro) has excavators and skid steers but few lifts. In [Cache Valley](/locations/utah/logan-cache-valley), compact machines and lifts are easier to find than full-size excavators.",
     ],
     terrainTip:
       "Utah sites range from soft lakebed clay on the valley floors to rocky, steep benches near the mountains. Ask about tracked machines, rock buckets or breakers and the slope limits for each machine.",
@@ -364,6 +372,7 @@ export const states: State[] = [
     name: "Oklahoma",
     abbreviation: "OK",
     slug: "oklahoma",
+    contentUpdated: "2026-12-26",
     // Neutral brand photo until an Oklahoma state image is supplied.
     image: "/images/resources/what-size-excavator-do-i-need.webp",
     imageAlt: "Three excavators, from mini to full-size, lined up on a graded dirt site with homes in the distance",
@@ -374,6 +383,7 @@ export const states: State[] = [
     overview: [
       "Most of the Oklahoma rental companies in our directory are around Oklahoma City and Tulsa, where you can compare national branches, equipment dealers and local yards for the same machine. Smaller cities such as Muskogee, Tahlequah, Lawton and Durant usually have one listed company each.",
       "If your job is outside the two big metros, start with the closest yard and check what it carries. When you need a machine it doesn't list, ask a metro company whether it delivers to your address and what the haul adds to the total.",
+      "Equipment lists vary by region too. Both [the Oklahoma City metro](/locations/oklahoma/oklahoma-city-metro) and [Tulsa and the northeast](/locations/oklahoma/tulsa-northeast-oklahoma) have listings for every equipment type in our directory. [The south](/locations/oklahoma/southern-oklahoma) is thinner: skid steers and excavators are common, but scissor lifts and forklifts are listed only in Altus and Idabel, and wheel loaders only in Durant.",
     ],
     terrainTip:
       "Red clay is common in much of Oklahoma. It can be hard when dry and slick after rain, so ask about tracked machines, ground mats and padfoot rollers for clay.",

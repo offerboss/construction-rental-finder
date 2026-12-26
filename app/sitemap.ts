@@ -8,8 +8,12 @@ import { absoluteUrl } from "./lib/site";
 
 type Entry = MetadataRoute.Sitemap[number];
 
-function entry(path: string, changeFrequency: Entry["changeFrequency"], priority: number): Entry {
-  return { url: absoluteUrl(path), changeFrequency, priority };
+/**
+ * `lastModified` is a hand-maintained content date, never a build or deploy time.
+ * Leave it out when a page has no trustworthy date; the entry then has no <lastmod>.
+ */
+function entry(path: string, changeFrequency: Entry["changeFrequency"], priority: number, lastModified?: string): Entry {
+  return { url: absoluteUrl(path), changeFrequency, priority, ...(lastModified && { lastModified }) };
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -19,13 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/equipment", "weekly", 0.9),
     ...equipmentCategories.map((category) => entry(`/equipment/${category.slug}`, "monthly", 0.8)),
     entry("/locations", "weekly", 0.9),
-    ...states.map((state) => entry(`/locations/${state.slug}`, "monthly", 0.8)),
+    ...states.map((state) => entry(`/locations/${state.slug}`, "monthly", 0.8, state.contentUpdated)),
     ...states.flatMap((state) =>
       state.cities.map((city) => entry(`/locations/${state.slug}/${city.slug}`, "monthly", 0.7)),
     ),
-    ...allRegionPages.map((page) => entry(`/locations/${page.stateSlug}/${page.slug}`, "monthly", 0.7)),
+    ...allRegionPages.map((page) => entry(`/locations/${page.stateSlug}/${page.slug}`, "monthly", 0.7, page.contentUpdated)),
     entry("/resources", "weekly", 0.6),
-    ...guides.map((guide) => entry(`/resources/${guide.slug}`, "monthly", 0.6)),
+    ...guides.map((guide) => entry(`/resources/${guide.slug}`, "monthly", 0.6, guide.dateModified)),
     entry("/providers", "monthly", 0.6),
     entry("/for-rental-companies", "monthly", 0.5),
     entry("/contact", "yearly", 0.3),
