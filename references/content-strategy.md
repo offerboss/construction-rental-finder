@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-24 (Batch 12 published on top of the Utah launch; Batch 13 + Resource Run 12 with heroes)
 
+## Operating model from January 4, 2027 (approved by Adam Chandler, Dec 30, 2026)
+- There is no weekly page-count target. Success means completing the prioritized SEO items in Drax's weekly brief, each reported as done, partly done or not done with its URL, commit and publish date, plus Drax's 2-, 4- and 8-week ranking, traffic and lead results.
+- Drax's Monday 6:00 AM MT SEO brief decides each production day's work. The directory day only picks the repo: PTF Monday, RDF Tuesday, ERF Wednesday, CRF Thursday, QA Friday. When a day has no brief item, improve existing priority-metro pages instead of creating new ones.
+- Priority markets: Denver Metro and the Colorado Front Range, Greater Houston, Dallas–Fort Worth, Austin Metro, San Antonio, El Paso, Tucson and Phoenix. Refresh existing pages before adding new ones.
+- New pages, consolidations, redirects, noindex changes and anything touching a protected provider placement need Adam's specific approval. The protected placements are Throne Ranger on PTF Houston, No Bull Waste Solutions on RDF East Houston/Baytown, and Old Pueblo.
+- suburb pages chosen by population (e.g. Sunnyvale) are deferred unless Drax's analysis justifies them.
+
 ## Goal
 
 Build a small number of genuinely local city pages that answer what a contractor or DIYer renting equipment in that
